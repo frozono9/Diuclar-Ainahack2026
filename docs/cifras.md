@@ -4,7 +4,7 @@ Todas las cifras que salen en el pitch se copian de aquí, y cada una dice de qu
 
 ## GPU-h en MN5
 
-Tope duro: 40 GPU-h ([benchmark.md](benchmark.md#presupuesto-de-gpu-h)). Después de cada job: `sacct -j <job> -X --format=JobID,JobName,Elapsed,AllocTRES%50`. GPU-h = horas transcurridas × GPU asignadas.
+Tope duro: 40 GPU-h. Después de cada job: `sacct -j <job> -X --format=JobID,JobName,Elapsed,AllocTRES%50`. GPU-h = horas transcurridas × GPU asignadas.
 
 | Fecha | Job | Qué | GPU | Tiempo | GPU-h | Acumulado |
 |---|---|---|---:|---|---:|---:|
