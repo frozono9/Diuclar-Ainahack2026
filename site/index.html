@@ -171,6 +171,10 @@ svg text{font-family:"Open Sans",sans-serif}
  @keyframes dot{0%,100%{opacity:.25}40%{opacity:1}}
 }
 @media print{@page{size:1920px 1080px;margin:0}html,body{height:auto;overflow:visible}#stage{position:static;transform:none!important;height:auto;overflow:visible}.s,.s[hidden]{display:block!important;position:relative;inset:auto;width:1920px;height:1080px;overflow:hidden;break-after:page;print-color-adjust:exact;-webkit-print-color-adjust:exact}#ctl,#notes,#clock{display:none!important}}
+.video-slide{background:#000}
+.video-slide video{display:block;width:100%;height:100%;object-fit:contain}
+#stage.with-video #ctl{top:26px;bottom:auto}
+@media print{.video-slide,.video-slide[hidden]{display:none}}
 </style>
 </head>
 <body>
@@ -192,6 +196,10 @@ svg text{font-family:"Open Sans",sans-serif}
 <p class="lead rise" style="--d:150">L’agent de veu que resol consultes i t’acompanya en els tràmits del <b>012</b>.</p>
 <svg class="wave" id="cw" viewBox="0 0 1728 170" aria-hidden="true"></svg>
 <div class="team"><span>Hugo Juanola · Nicolas Rosales · Alex Latorre · Robert Ostrozhinskiy</span><span>12 de desembre de 2026</span></div>
+</section>
+
+<section class="s video-slide" aria-label="Vídeo de presentació de Diuclar" data-t="72" data-n="Vídeo de presentació de Diuclar. En acabar, comencen les diapositives.">
+<video id="intro-demo" src="media/diuclar-demo-short.mp4" controls playsinline preload="none" aria-label="Diuclar Demo Short"></video>
 </section>
 
 <section class="s prob" data-p data-t="15" data-n="L’any passat, el 012 va atendre més de dos milions de trucades. Les atenen 350 agents, a sis euros la trucada. I a les deu de la nit, o en festiu, no contesta ningú.">
@@ -308,13 +316,17 @@ svg text{font-family:"Open Sans",sans-serif}
 <div class="team">Equip 10 · Hugo Juanola · Nicolas Rosales · Alex Latorre · Robert Ostrozhinskiy</div>
 </section>
 
+<section class="s video-slide" aria-label="Demostracions de Diuclar" data-t="132" data-n="Demostracions de Diuclar després de la presentació.">
+<video src="media/demos.mp4" controls playsinline preload="none" aria-label="Demostracions de Diuclar"></video>
+</section>
+
 <div id="clock" hidden></div>
 <aside id="notes" hidden><b id="nt"></b><p id="np"></p></aside>
 <div id="ctl"><button type="button" id="pv" aria-label="Anterior">‹</button><button type="button" id="nx" aria-label="Següent">›</button><button type="button" id="nb" aria-label="Notes del ponent">N</button></div>
 </main>
 <script>
 const $=q=>document.querySelector(q),stage=$("#stage"),S=[...document.querySelectorAll(".s")];
-const NS="http://www.w3.org/2000/svg",TOTAL=145;
+const NS="http://www.w3.org/2000/svg",TOTAL=S.reduce((sum,slide)=>sum+Number(slide.dataset.t),0);
 const el=(p,n,a={},t)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;p.appendChild(e);return e};
 function rng(seed){let s=seed;return()=>(s=(s*1664525+1013904223)>>>0)/4294967296}
 
@@ -370,14 +382,29 @@ function tick(){const c=$("#clock"),s=t0?(Date.now()-t0)/1000:0;c.hidden=!clock;
 const fmt=n=>String(Math.round(n)).replace(/\B(?=(\d{3})+$)/g,".");
 function count(s){if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;s.querySelectorAll("[data-count]").forEach(e=>{const to=+e.dataset.count,a=performance.now(),d=1100;
  (function f(n){const u=Math.min(1,(n-a)/d);e.textContent=fmt(to*(1-(1-u)**3));if(u<1&&!s.hidden)requestAnimationFrame(f);else e.textContent=fmt(to)})(a)})}
-function show(n,push=true){i=Math.max(0,Math.min(S.length-1,n));if(i&&!t0)t0=Date.now();S.forEach((s,k)=>{s.hidden=k!==i;s.classList.remove("on")});void S[i].offsetWidth;S[i].classList.add("on");count(S[i]);
+let activeVideo=null;
+function playSlideVideo(slide){
+ const video=slide.querySelector("video");
+ if(video===activeVideo)return;
+ activeVideo?.pause();
+ activeVideo=video;
+ stage.classList.toggle("with-video",Boolean(video));
+ if(!video)return;
+ if(video.ended)video.currentTime=0;
+ // Native controls stay available if the browser blocks playback with sound.
+ video.play().catch(()=>{});
+}
+function show(n,push=true){i=Math.max(0,Math.min(S.length-1,n));if(i&&!t0)t0=Date.now();S.forEach((s,k)=>{s.hidden=k!==i;s.classList.remove("on")});void S[i].offsetWidth;S[i].classList.add("on");count(S[i]);playSlideVideo(S[i]);
  const end=S.slice(0,i+1).reduce((a,s)=>a+ +s.dataset.t,0);$("#nt").textContent=+S[i].dataset.t?`${S[i].dataset.t} s · acaba a ${mm(end)} de ${mm(TOTAL)}`:"Fora del temps";$("#np").textContent=S[i].dataset.n;
  if(push)history.replaceState(null,"",location.pathname+location.search+"#"+(i+1));tick()}
+$("#intro-demo").addEventListener("ended",()=>{
+ if(S[i].contains($("#intro-demo")))show(i+1);
+});
 const notes=()=>$("#notes").hidden=!$("#notes").hidden;
 $("#pv").onclick=()=>show(i-1);$("#nx").onclick=()=>show(i+1);$("#nb").onclick=notes;
 addEventListener("resize",fit);addEventListener("hashchange",()=>show((parseInt(location.hash.slice(1))||1)-1,false));
 addEventListener("keydown",e=>{if(e.altKey||e.ctrlKey||e.metaKey)return;const k=e.key;
- if((k===" "||k==="Enter")&&e.target.closest("a,button"))return;
+ if((k===" "||k==="Enter")&&e.target.closest("a,button,video"))return;
  if(["ArrowRight","ArrowDown","PageDown"," "].includes(k)){e.preventDefault();show(i+1)}
  else if(["ArrowLeft","ArrowUp","PageUp"].includes(k)){e.preventDefault();show(i-1)}
  else if(k==="Home"){t0=0;show(0)}else if(k==="End")show(S.length-1);
