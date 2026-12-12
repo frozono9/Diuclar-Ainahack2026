@@ -309,15 +309,15 @@ svg text{font-family:"Open Sans",sans-serif}
 <p class="sub rise" id="ls" style="--d:200">Un telèfon i una trucada, <b>en directe</b>.</p>
 </section>
 
+<section class="s video-slide" aria-label="Demostracions de Diuclar" data-t="132" data-n="Demostracions de Diuclar abans del tancament.">
+<video src="media/demos.mp4" controls playsinline preload="none" aria-label="Demostracions de Diuclar"></video>
+</section>
+
 <section class="s thanks" data-t="0" data-n="[Després de la demo.] Demanem un pilot petit, només de consultes. Moltes gràcies.">
 <div class="wm rise" role="img" aria-label="diuclar:"><span>diuclar</span><i></i></div>
 <h1 class="rise" style="--d:150">Moltes gràcies.</h1>
 <p class="lead rise" style="--d:300">Demanem un pilot petit, només de consultes.</p>
 <div class="team">Equip 10 · Hugo Juanola · Nicolas Rosales · Alex Latorre · Robert Ostrozhinskiy</div>
-</section>
-
-<section class="s video-slide" aria-label="Demostracions de Diuclar" data-t="132" data-n="Demostracions de Diuclar després de la presentació.">
-<video src="media/demos.mp4" controls playsinline preload="none" aria-label="Demostracions de Diuclar"></video>
 </section>
 
 <div id="clock" hidden></div>
@@ -397,8 +397,10 @@ function playSlideVideo(slide){
 function show(n,push=true){i=Math.max(0,Math.min(S.length-1,n));if(i&&!t0)t0=Date.now();S.forEach((s,k)=>{s.hidden=k!==i;s.classList.remove("on")});void S[i].offsetWidth;S[i].classList.add("on");count(S[i]);playSlideVideo(S[i]);
  const end=S.slice(0,i+1).reduce((a,s)=>a+ +s.dataset.t,0);$("#nt").textContent=+S[i].dataset.t?`${S[i].dataset.t} s · acaba a ${mm(end)} de ${mm(TOTAL)}`:"Fora del temps";$("#np").textContent=S[i].dataset.n;
  if(push)history.replaceState(null,"",location.pathname+location.search+"#"+(i+1));tick()}
-$("#intro-demo").addEventListener("ended",()=>{
- if(S[i].contains($("#intro-demo")))show(i+1);
+stage.querySelectorAll(".video-slide video").forEach(video=>{
+ video.addEventListener("ended",()=>{
+  if(S[i].contains(video))show(i+1);
+ });
 });
 const notes=()=>$("#notes").hidden=!$("#notes").hidden;
 $("#pv").onclick=()=>show(i-1);$("#nx").onclick=()=>show(i+1);$("#nb").onclick=notes;
