@@ -43,7 +43,11 @@ vllm serve BSC-LT/salamandra-7b-fc-2607 \
   --enable-auto-tool-choice --tool-call-parser hermes
 ```
 
-Aquest exemple serveix el **model base públic**. Els resultats del pitch amb **LoRA v2** corresponen al nostre checkpoint ajustat, que no s’inclou al repositori. Si disposes d'un checkpoint compatible o d'un servidor remot, configura `LLM_URL`, `LLM_MODEL` i, si escau, `LLM_API_KEY`.
+El [Salamandra 7B FC](https://huggingface.co/BSC-LT/salamandra-7b-fc-2607) requereix aprovació per descarregar els pesos. Demana accés a la fitxa del model i autentica't amb `hf auth login` a la màquina que executa vLLM. Els resultats del pitch amb **LoRA v2** corresponen al nostre checkpoint ajustat, que no s’inclou al repositori.
+
+Per provar el circuit amb un model que es pot descarregar sense aprovació, canvia el nom dels pesos a `Qwen/Qwen2.5-7B-Instruct` i posa `--served-model-name qwen2.5-7b`. A `.env`, posa `LLM_MODEL=qwen2.5-7b`. Els arguments de crida d'eines són els mateixos. [Documentació de Qwen](https://qwenlm.github.io/blog/qwen2.5/)
+
+També pots apuntar a un servidor compatible amb `LLM_URL`, `LLM_MODEL` i, si escau, `LLM_API_KEY`.
 
 **3. Arrenca el servei de veu** en un altre terminal.
 
