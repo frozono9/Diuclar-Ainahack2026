@@ -21,10 +21,10 @@ L'script instal·la les versions d'`uv.lock`, descarrega els tres conjunts de da
 
 ### Trucada de prova sense un LLM
 
-Aquesta prova fa servir un ciutadà sintètic, **un model amb guió**, l'MCP real, Whisper i Matxa. Descarrega els pesos de veu la primera vegada i desa els resultats a `out/e2e/`.
+Aquesta prova fa servir un ciutadà sintètic, **un model amb guió**, l'MCP real, Whisper i Matxa. Descarrega els pesos de veu la primera vegada i desa els resultats a `out/e2e/`. La prova comprova el recorregut tècnic amb un guió sintètic. Fes servir el model real per avaluar les respostes.
 
 ```sh
-MCP_RETRIEVER=bm25 uv run --locked --extra voz python -m eval.voz.e2e_local --out out/e2e
+MCP_RETRIEVER=bm25 uv run --locked --extra voz python -m eval.voz.e2e_local --stt Systran/faster-whisper-small --out out/e2e
 ```
 
 ### Telèfon, assistent i consola
