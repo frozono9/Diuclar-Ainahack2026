@@ -1,8 +1,24 @@
 # Architecture
 
-The assistant helps users find and navigate public services in Catalan. The web app accepts Catalan and Spanish questions and returns a short Catalan answer, a source card and follow-up chips when available. The text API is the current entry point for future voice and telephony work.
+Diuclar has a telephone prototype with an operator console and a web chat for public services. Both use the public catalogue and MCP tools. Each has its own conversation flow.
 
-## Request flow
+## Telephone and operator console
+
+```mermaid
+flowchart LR
+    Caller["Web phone"] <-->|"Audio over WebSocket"| Pipeline["Pipecat / FastAPI"]
+    Pipeline --> Whisper["Whisper"]
+    Whisper --> Agent["Tool-calling agent"]
+    Agent <--> MCP["Telephone MCP"]
+    MCP --> Sources["Official procedures and datasets"]
+    Agent --> Voice["Matxa or remote TTS"]
+    Voice --> Pipeline
+    Pipeline <-->|"Call events and handoff audio"| Console["Operator console"]
+```
+
+[The voice pipeline](../gencat/voz/pipeline.py) streams recognition and playback. The agent calls [the telephone MCP](../gencat/telefon_mcp.py) and reads the returned facts. The console receives the call with the conversation and tool activity. The operator can take over the same call. See [the run guide](run.md) for the model endpoints, local setup and test interfaces.
+
+## Web chat request flow
 
 ```mermaid
 flowchart TD
@@ -43,12 +59,11 @@ flowchart TD
 
 ## Execution and observability
 
-With the two MN5 vLLM endpoints forwarded locally, use the fine-tuned 7B for answers and base 7B for MCP and planning. See the [MN5 runbook](../mn5/README.md) for Slurm and tunnelling.
+Reuse the local OpenAI-compatible model from the [README](../README.md), replacing the identifier with the one served by your endpoint.
 
 ```sh
-export GENCAT_LLM='openai:http://127.0.0.1:8002/v1|ft-7b'
-export GENCAT_MCP_LLM='openai:http://127.0.0.1:8001/v1|base-7b'
-uv run uvicorn gencat.server:app --host 127.0.0.1 --port 8080
+export GENCAT_LLM='openai:http://127.0.0.1:8000/v1|salamandra-7b-fc'
+uv run --locked uvicorn gencat.server:app --host 127.0.0.1 --port 8080
 ```
 
 `GENCAT_PLANNER_LLM` overrides the planner model. The planner otherwise uses the MCP model if set and falls back to the answer model. `GENCAT_EMBEDDER` selects the dense retriever, with `bge-m3` as the default. `GET /health` reports the configured models and local snapshot.
@@ -61,4 +76,4 @@ uv run uvicorn gencat.inspector:app --host 127.0.0.1 --port 8081
 
 Its trace uses the shared web router and shows the decision path, official source candidates and tool calls. Catalogue turns report planning, retrieval, answer generation and validation as separate timings. The first token measures internal generation and the first sentence is measured when the final text is ready to be sent. Some direct routes have fewer stages. The inspector has separate in-memory sessions.
 
-The [Salamandra results](results.md) document the current HTTP regression run and earlier direct-engine evaluations.
+See the [evaluation results](cifras.md) and [municipal benchmark](benchmarks.md) for historical measurements.

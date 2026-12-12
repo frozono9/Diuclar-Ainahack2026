@@ -83,6 +83,7 @@ MCP_RETRIEVER=bm25 uv run --locked --extra voz python -m gencat.telefon_mcp --sm
 | [gencat/mcp_server.py](gencat/mcp_server.py) | MCP general de lectura de fonts públiques |
 | [eval/](eval/) | Orquestració, proves i scripts d’avaluació |
 | [site/](site/) | Presentació HTML autònoma amb un assaig gravat |
+| [docs/architecture.md](docs/architecture.md) | Flux de veu, eines, consola i xat web |
 | [docs/cifras.md](docs/cifras.md) | Resultats històrics de l’avaluació del prototip |
 
 El [pitch públic](https://frozono9.github.io/Diuclar-Ainahack2026/) és estàtic. **← / →** passen de diapositiva, **N** obre el guió, **T** el rellotge, **F** la pantalla completa i **R** l’assaig amb àudio. L’opció de consola en viu requereix el servidor local de veu. També pots obrir [site/index.html](site/index.html) directament.

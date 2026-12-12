@@ -1,6 +1,6 @@
 # MCP del teléfono (`gencat.telefon_mcp`): contrato
 
-Es el MCP que usan el agente telefónico y el benchmark. Vive en el paquete `gencat` junto al `mcp_server` de Àlex y reutiliza sus funciones, pero es otro servidor: pocas herramientas, estado por sesión y escrituras simuladas. El plan completo está en [plan-trabajo.md](plan-trabajo.md).
+Es el MCP que usan el agente telefónico y el benchmark. Vive en el paquete `gencat` junto al `mcp_server` de Àlex y reutiliza sus funciones, pero es otro servidor: pocas herramientas, estado por sesión y escrituras simuladas. El plan completo está en [plan-trabajo.md](architecture.md).
 
 Lo usan tres clientes:
 - **El agente de voz** (Pipecat `MCPClient`, streamable HTTP).

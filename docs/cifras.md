@@ -198,7 +198,7 @@ Cada modelo hizo las 44 tareas de dev en dos subagentes de 22, con el mismo prom
 | alia-40b-fc | 36,4 % | 36,4 % | 40,9 % | +4,5 | 2.068 ms |
 | salamandra-7b-fc | 36,4 % | 34,1 % | 36,4 % | — | 922 ms |
 
-- **Regla de elección (benchmark.md):** Salamandra no gana: mistral-small-3.2 le saca 13,6 puntos al LoRA. Pero el LoRA da la primera frase 12 veces antes (152 ms frente a 1,9 s), que en voz es la diferencia entre conversación y espera.
+- **Regla de elección (benchmarks.md):** Salamandra no gana: mistral-small-3.2 le saca 13,6 puntos al LoRA. Pero el LoRA da la primera frase 12 veces antes (152 ms frente a 1,9 s), que en voz es la diferencia entre conversación y espera.
 - **Ruido:** con k=1, el mismo modelo varía hasta ~10 puntos entre pasadas y modos. El test (66 + 10 de transfer, k=4) es lo que vale.
 - **Sin el orquestador,** el LoRA de salamandra se queda sin contexto en 10 de 44 llamadas; con él, en 0.
 
@@ -380,7 +380,7 @@ Script: `eval/asr/capa_b.py`; frases: `eval/asr/frases.py`. Resultados: `eval/re
 
 ## Carga: llamadas por GPU y coste
 
-Colab, 28/11, fuera de las GPU-h de MN5: 21,3 CU de un tope de 25. Diseño, SLO y detalle en [carga.md](carga.md). Resultados: `eval/results/carga/colab-*/` (fuera de git).
+Colab, 28/11, fuera de las GPU-h de MN5: 21,3 CU de un tope de 25. Diseño, SLO y detalle en [carga.md](run.md). Resultados: `eval/results/carga/colab-*/` (fuera de git).
 
 **SLO** (fijado antes de medir): del fin del habla al primer audio, p95 ≤ 1,5 s y 0 errores. Sin TTS, p95 ≤ 1,2 s (se reservan 0,3 s para el TTS). Agente con el aviso al primer token de la herramienta (`760890b`) y ASR faster-whisper 3370h con haz 1 y 4 a la vez.
 
@@ -416,7 +416,7 @@ Lo que **no** incluye el coste: el TTS (Matxa en CPU no cumple el SLO), la CPU d
 
 - **Veredicto: el v2 no pasa.** El prompt por defecto sigue siendo el v1; el v2 queda en el código (`--prompt v2`) para el LoRA v3.
 - **Dónde falla:** respuestas repetidas (8 de 40 llamadas con el v2; 10 con el v1), no deriva a una persona cuando toca (la queja de dev-f-10, 0 de 4 en los dos prompts) y no dice dónde ir en la vida laboral (dev-f-04, 0 de 4).
-- **Siguiente paso, según la regla:** LoRA v3 con trayectorias fuera de ámbito y con ruido de ASR, siempre sobre tareas de train (nunca de dev). Plan y regla en [benchmark.md](benchmark.md).
+- **Siguiente paso, según la regla:** LoRA v3 con trayectorias fuera de ámbito y con ruido de ASR, siempre sobre tareas de train (nunca de dev). Plan y regla en [benchmark.md](benchmarks.md).
 - **Datos del v3 (29/11):** 548 conversaciones (494 de train y 54 para la pérdida de validación): las 380 del v2, 145 de train-fora y 29 por voz (de 117: por voz aprueban pocas). Todas con el prompt v1 de sistema.
 
 ## LoRA v3 (jobs 49501163, 49501164, 49507238 y 49510586, 28–29/11)
