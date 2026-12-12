@@ -1,0 +1,594 @@
+{
+  "id": "21221",
+  "titol": {
+    "ca": "Renda garantida de ciutadania (persones no activables)",
+    "es": "Renta garantizada de ciudadanía (personas no activables)"
+  },
+  "font": {
+    "dataset": "mpt8-vn6c",
+    "data_snapshot": "2026-11-26",
+    "idioma": [
+      "ca",
+      "es"
+    ]
+  },
+  "modalitat": 1,
+  "prefix_registre": "RGC",
+  "oficina_tipus": "oac",
+  "canal_real": {
+    "ca": "Sol·licitud en línia amb idCAT Mòbil o certificat digital a ciutada.esocial.gencat.cat, a una oficina d'atenció ciutadana amb cita prèvia (gen.cat/citaprevia o 012) o per videoatenció",
+    "es": "Solicitud en línea con idCAT Mòbil o certificado digital en ciutada.esocial.gencat.cat, en una oficina de atención ciudadana con cita previa (gen.cat/citaprevia o 012) o por videoatención"
+  },
+  "termini_resolucio": {
+    "mesos": 8,
+    "text": {
+      "ca": "Rebràs la resposta en un màxim de 8 mesos des que presentes la sol·licitud.",
+      "es": "Recibirás la respuesta en un plazo máximo de 8 meses desde que presentas la solicitud."
+    },
+    "font_camp": "pas_descripcio[3]"
+  },
+  "silenci_fitxa": [
+    {
+      "sentit": "positiu",
+      "aplica": {
+        "ca": "Renda garantida de ciutadania",
+        "es": "Renta garantizada de ciudadanía"
+      },
+      "text": {
+        "ca": "Si passats 8 mesos no has rebut cap resposta, la sol·licitud s'entén aprovada.",
+        "es": "Si pasados 8 meses no has recibido ninguna respuesta, la solicitud se entiende aprobada."
+      },
+      "font_camp": "pas_descripcio[3]"
+    },
+    {
+      "sentit": "negatiu",
+      "aplica": {
+        "ca": "Prestació complementària",
+        "es": "Prestación complementaria"
+      },
+      "text": {
+        "ca": "Si passats 7 mesos no has rebut cap resposta, la sol·licitud s'entén denegada.",
+        "es": "Si pasados 7 meses no has recibido ninguna respuesta, la solicitud se entiende denegada."
+      },
+      "font_camp": "pas_descripcio[3]"
+    }
+  ],
+  "requisits": [
+    {
+      "id": "edat_o_discapacitat",
+      "text": {
+        "ca": "Tenir més de 65 anys o una discapacitat reconeguda igual o superior al 65%.",
+        "es": "Tener más de 65 años o una discapacidad reconocida igual o superior al 65%."
+      },
+      "font_camp": "modalitat_requisits"
+    },
+    {
+      "id": "empadronament",
+      "text": {
+        "ca": "Estar empadronat a Catalunya en el moment de presentar la sol·licitud.",
+        "es": "Estar empadronado en Catalunya en el momento de presentar la solicitud."
+      },
+      "font_camp": "modalitat_requisits"
+    },
+    {
+      "id": "residencia",
+      "text": {
+        "ca": "Haver residit de manera continuada i efectiva a Catalunya durant els 2 anys anteriors a la sol·licitud.",
+        "es": "Haber residido de manera continuada y efectiva en Catalunya durante los 2 años anteriores a la solicitud."
+      },
+      "font_camp": "modalitat_requisits"
+    },
+    {
+      "id": "no_treballar",
+      "text": {
+        "ca": "No estar treballant.",
+        "es": "No estar trabajando."
+      },
+      "excepcio": {
+        "ca": "Sí que hi tens accés si és una família monoparental o nombrosa, encara que una altra persona de la unitat treballi, o si una altra persona treballa a temps parcial, té 55 anys o més i és aturada de llarga durada.",
+        "es": "Sí tienes acceso si es una familia monoparental o numerosa, aunque otra persona de la unidad trabaje, o si otra persona trabaja a tiempo parcial, tiene 55 años o más y es desempleada de larga duración."
+      },
+      "font_camp": "modalitat_requisits"
+    },
+    {
+      "id": "altres_prestacions",
+      "text": {
+        "ca": "Acreditar que s'han demanat les altres prestacions, ajuts o pensions a què es pugui tenir dret, com l'ingrés mínim vital, subsidis, prestacions d'atur o pensions d'aliments.",
+        "es": "Acreditar que se han solicitado las otras prestaciones, ayudas o pensiones a las que se pueda tener derecho, como el ingreso mínimo vital, subsidios, prestaciones por desempleo o pensiones de alimentos."
+      },
+      "font_camp": "modalitat_requisits"
+    },
+    {
+      "id": "patrimoni",
+      "text": {
+        "ca": "No tenir patrimoni immobiliari, excepte l'habitatge habitual.",
+        "es": "No disponer de patrimonio inmobiliario, excepto la vivienda habitual."
+      },
+      "font_camp": "modalitat_requisits"
+    },
+    {
+      "id": "servei_residencial",
+      "text": {
+        "ca": "No estar en cap servei residencial social, sanitari o sociosanitari, públic o privat.",
+        "es": "No encontrarse en ningún servicio residencial social, sanitario o sociosanitario, público o privado."
+      },
+      "excepcio": {
+        "ca": "Excepte si segueixes un itinerari d'inserció laboral per assolir la independència econòmica en un màxim de 12 mesos.",
+        "es": "Excepto si sigues un itinerario de inserción laboral para alcanzar la independencia económica en un máximo de 12 meses."
+      },
+      "font_camp": "modalitat_requisits"
+    },
+    {
+      "id": "centre_penitenciari",
+      "text": {
+        "ca": "No estar internat en un centre penitenciari en règim ordinari o tancat.",
+        "es": "No estar internado en un centro penitenciario en régimen ordinario o cerrado."
+      },
+      "font_camp": "modalitat_requisits"
+    },
+    {
+      "id": "ingressos",
+      "text": {
+        "ca": "No tenir ingressos superiors a aquests imports durant els 2 mesos anteriors a la sol·licitud: 1 persona, 1.603,70 EUR; 2 persones, 2.405,54 EUR; 3 persones, 2.646,10 EUR; 4 persones, 2.886,66 EUR; 5 o més, 2.918,72 EUR.",
+        "es": "No tener ingresos superiores a estos importes durante los 2 meses anteriores a la solicitud: 1 persona, 1.603,70 EUR; 2 personas, 2.405,54 EUR; 3 personas, 2.646,10 EUR; 4 personas, 2.886,66 EUR; 5 o más, 2.918,72 EUR."
+      },
+      "font_camp": "modalitat_requisits"
+    }
+  ],
+  "documents": [
+    {
+      "id": "dni_nie",
+      "obligatori": true,
+      "text": {
+        "ca": "DNI o NIE, per identificar-te.",
+        "es": "DNI o NIE, para identificarte."
+      },
+      "font_camp": "modalitat_documentacio"
+    },
+    {
+      "id": "imv",
+      "obligatori": true,
+      "text": {
+        "ca": "Document que demostra que has sol·licitat l'ingrés mínim vital.",
+        "es": "Documento que acredita que has solicitado el ingreso mínimo vital."
+      },
+      "font_camp": "modalitat_documentacio"
+    },
+    {
+      "id": "compte_bancari",
+      "obligatori": true,
+      "text": {
+        "ca": "Número del compte bancari on vols rebre la prestació, del qual has de ser titular.",
+        "es": "Número de la cuenta bancaria donde quieres recibir la prestación, de la que debes ser titular."
+      },
+      "font_camp": "modalitat_documentacio"
+    },
+    {
+      "id": "extractes",
+      "obligatori": true,
+      "text": {
+        "ca": "Extractes bancaris dels últims 2 mesos de tots els comptes de tots els membres de la unitat familiar.",
+        "es": "Extractos bancarios de los últimos 2 meses de todas las cuentas de todos los miembros de la unidad familiar."
+      },
+      "font_camp": "modalitat_documentacio"
+    },
+    {
+      "id": "ciutada_ue",
+      "obligatori": false,
+      "condicio": {
+        "ca": "Si tens la nacionalitat d'un país de la Unió Europea.",
+        "es": "Si tienes la nacionalidad de un país de la Unión Europea."
+      },
+      "text": {
+        "ca": "Certificat d'inscripció al Registre central d'estrangers i passaport o document d'identitat del país d'origen.",
+        "es": "Certificado de inscripción en el Registro Central de Extranjeros y pasaporte o documento de identidad del país de origen."
+      },
+      "font_camp": "modalitat_documentacio"
+    },
+    {
+      "id": "ciutada_no_ue",
+      "obligatori": false,
+      "condicio": {
+        "ca": "Si tens la nacionalitat d'un país que no és de la Unió Europea.",
+        "es": "Si tienes la nacionalidad de un país que no es de la Unión Europea."
+      },
+      "text": {
+        "ca": "Permís de residència vigent (NIE), certificat de la Direcció General de la Policia amb els períodes de residència legal i passaport.",
+        "es": "Permiso de residencia vigente (NIE), certificado de la Dirección General de la Policía con los períodos de residencia legal y pasaporte."
+      },
+      "font_camp": "modalitat_documentacio"
+    },
+    {
+      "id": "incapacitacio",
+      "obligatori": false,
+      "condicio": {
+        "ca": "Si estàs incapacitat legalment.",
+        "es": "Si estás incapacitado legalmente."
+      },
+      "text": {
+        "ca": "Sentència d'incapacitació i d'acceptació del càrrec de tutor.",
+        "es": "Sentencia de incapacitación y de aceptación del cargo de tutor."
+      },
+      "font_camp": "modalitat_documentacio"
+    },
+    {
+      "id": "refugi",
+      "obligatori": false,
+      "condicio": {
+        "ca": "Si ets una persona refugiada.",
+        "es": "Si eres una persona refugiada."
+      },
+      "text": {
+        "ca": "Documentació que ho acrediti.",
+        "es": "Documentación que lo acredite."
+      },
+      "font_camp": "modalitat_documentacio"
+    },
+    {
+      "id": "reagrupament",
+      "obligatori": false,
+      "condicio": {
+        "ca": "Si ets una dona i has perdut el permís de residència per reagrupament familiar per divorci o separació.",
+        "es": "Si eres una mujer y has perdido el permiso de residencia por reagrupación familiar por divorcio o separación."
+      },
+      "text": {
+        "ca": "Resolució de denegació de la renovació del permís de residència.",
+        "es": "Resolución de denegación de la renovación del permiso de residencia."
+      },
+      "font_camp": "modalitat_documentacio"
+    },
+    {
+      "id": "violencia_genere",
+      "obligatori": false,
+      "condicio": {
+        "ca": "Si ets víctima de violència de gènere.",
+        "es": "Si eres víctima de violencia de género."
+      },
+      "text": {
+        "ca": "Sentència judicial, ordre de protecció, denúncia o informe del Ministeri Fiscal; també serveix un informe dels serveis socials o del centre d'acollida.",
+        "es": "Sentencia judicial, orden de protección, denuncia o informe del Ministerio Fiscal; también sirve un informe de los servicios sociales o del centro de acogida."
+      },
+      "font_camp": "modalitat_documentacio"
+    },
+    {
+      "id": "nomines",
+      "obligatori": false,
+      "condicio": {
+        "ca": "Si tu o algú de la unitat familiar heu treballat els últims 2 mesos.",
+        "es": "Si tú o alguien de la unidad familiar habéis trabajado en los últimos 2 meses."
+      },
+      "text": {
+        "ca": "Nòmines dels últims 2 mesos, o declaracions trimestrals (models 130 o 131) si és treballador autònom.",
+        "es": "Nóminas de los últimos 2 meses, o declaraciones trimestrales (modelos 130 o 131) si es trabajador autónomo."
+      },
+      "font_camp": "modalitat_documentacio"
+    },
+    {
+      "id": "incapacitat_temporal",
+      "obligatori": false,
+      "condicio": {
+        "ca": "Si algú de la unitat familiar està en incapacitat temporal.",
+        "es": "Si alguien de la unidad familiar está en incapacidad temporal."
+      },
+      "text": {
+        "ca": "Certificat de l'entitat pagadora (empresa, INSS o mútua).",
+        "es": "Certificado de la entidad pagadora (empresa, INSS o mutua)."
+      },
+      "font_camp": "modalitat_documentacio"
+    },
+    {
+      "id": "pensions_altres",
+      "obligatori": false,
+      "condicio": {
+        "ca": "Si algú rep pensions d'altres països o d'un organisme privat.",
+        "es": "Si alguien recibe pensiones de otros países o de un organismo privado."
+      },
+      "text": {
+        "ca": "Document amb l'import mensual i el nombre de pagaments anuals.",
+        "es": "Documento con el importe mensual y el número de pagos anuales."
+      },
+      "font_camp": "modalitat_documentacio"
+    },
+    {
+      "id": "separacio",
+      "obligatori": false,
+      "condicio": {
+        "ca": "En cas de separació o divorci.",
+        "es": "En caso de separación o divorcio."
+      },
+      "text": {
+        "ca": "Sentència i conveni regulador.",
+        "es": "Sentencia y convenio regulador."
+      },
+      "font_camp": "modalitat_documentacio"
+    },
+    {
+      "id": "bens_mobles",
+      "obligatori": false,
+      "condicio": {
+        "ca": "Si teniu béns mobles.",
+        "es": "Si tenéis bienes muebles."
+      },
+      "text": {
+        "ca": "Documents de titularitat de vehicles, plans d'estalvi, plans de pensions, fons d'inversió, etc.",
+        "es": "Documentos de titularidad de vehículos, planes de ahorro, planes de pensiones, fondos de inversión, etc."
+      },
+      "font_camp": "modalitat_documentacio"
+    },
+    {
+      "id": "deutes",
+      "obligatori": false,
+      "condicio": {
+        "ca": "Si teniu deutes pendents.",
+        "es": "Si tenéis deudas pendientes."
+      },
+      "text": {
+        "ca": "Documentació que acrediti els deutes.",
+        "es": "Documentación que acredite las deudas."
+      },
+      "font_camp": "modalitat_documentacio"
+    },
+    {
+      "id": "discapacitat_fora",
+      "obligatori": false,
+      "condicio": {
+        "ca": "Si tens una discapacitat reconeguda fora de Catalunya.",
+        "es": "Si tienes una discapacidad reconocida fuera de Catalunya."
+      },
+      "text": {
+        "ca": "Certificat de reconeixement de la discapacitat.",
+        "es": "Certificado de reconocimiento de la discapacidad."
+      },
+      "font_camp": "modalitat_documentacio"
+    },
+    {
+      "id": "monoparental_fora",
+      "obligatori": false,
+      "condicio": {
+        "ca": "Si tens el títol de família monoparental reconegut fora de Catalunya.",
+        "es": "Si tienes el título de familia monoparental reconocido fuera de Catalunya."
+      },
+      "text": {
+        "ca": "Carnet de família monoparental.",
+        "es": "Carné de familia monoparental."
+      },
+      "font_camp": "modalitat_documentacio"
+    }
+  ],
+  "formulari": [
+    {
+      "camp": "nom",
+      "tipus": "text",
+      "obligatori": true,
+      "etiqueta": {
+        "ca": "Nom",
+        "es": "Nombre"
+      },
+      "font_camp": "modalitat_documentacio"
+    },
+    {
+      "camp": "cognoms",
+      "tipus": "text",
+      "obligatori": true,
+      "etiqueta": {
+        "ca": "Cognoms",
+        "es": "Apellidos"
+      },
+      "font_camp": "modalitat_documentacio"
+    },
+    {
+      "camp": "dni_nie",
+      "tipus": "dni_nie",
+      "obligatori": true,
+      "etiqueta": {
+        "ca": "DNI o NIE",
+        "es": "DNI o NIE"
+      },
+      "font_camp": "modalitat_documentacio"
+    },
+    {
+      "camp": "data_naixement",
+      "tipus": "date",
+      "obligatori": true,
+      "passat": true,
+      "edat_min": 18,
+      "etiqueta": {
+        "ca": "Data de naixement",
+        "es": "Fecha de nacimiento"
+      },
+      "font_camp": "modalitat_requisits"
+    },
+    {
+      "camp": "motiu_no_activable",
+      "tipus": "enum",
+      "valors": [
+        "major_65",
+        "discapacitat_65"
+      ],
+      "obligatori": true,
+      "edat_si_valor": {
+        "valor": "major_65",
+        "camp": "data_naixement",
+        "edat_min": 65,
+        "text": {
+          "ca": "Amb menys de 65 anys cal tenir una discapacitat reconeguda del 65% o més.",
+          "es": "Con menos de 65 años hay que tener una discapacidad reconocida del 65% o más."
+        }
+      },
+      "etiqueta": {
+        "ca": "Motiu pel qual no pots treballar",
+        "es": "Motivo por el que no puedes trabajar"
+      },
+      "font_camp": "modalitat_requisits"
+    },
+    {
+      "camp": "telefon",
+      "tipus": "phone",
+      "obligatori": true,
+      "etiqueta": {
+        "ca": "Telèfon",
+        "es": "Teléfono"
+      },
+      "font_camp": "canal_internet_platdep_url"
+    },
+    {
+      "camp": "adreca",
+      "tipus": "text",
+      "obligatori": true,
+      "etiqueta": {
+        "ca": "Adreça d'empadronament",
+        "es": "Dirección de empadronamiento"
+      },
+      "font_camp": "modalitat_requisits"
+    },
+    {
+      "camp": "codi_postal",
+      "tipus": "postal_code",
+      "obligatori": true,
+      "etiqueta": {
+        "ca": "Codi postal",
+        "es": "Código postal"
+      },
+      "font_camp": "modalitat_requisits"
+    },
+    {
+      "camp": "municipi",
+      "tipus": "text",
+      "obligatori": true,
+      "etiqueta": {
+        "ca": "Municipi",
+        "es": "Municipio"
+      },
+      "font_camp": "modalitat_requisits"
+    },
+    {
+      "camp": "anys_residencia_catalunya",
+      "tipus": "int",
+      "obligatori": true,
+      "min": 0,
+      "max": 120,
+      "avis_menor": {
+        "valor": 2,
+        "text": {
+          "ca": "Cal haver residit de manera continuada a Catalunya durant els 2 anys anteriors a la sol·licitud.",
+          "es": "Hay que haber residido de manera continuada en Catalunya durante los 2 años anteriores a la solicitud."
+        }
+      },
+      "etiqueta": {
+        "ca": "Anys de residència a Catalunya",
+        "es": "Años de residencia en Catalunya"
+      },
+      "font_camp": "modalitat_requisits"
+    },
+    {
+      "camp": "situacio_laboral",
+      "tipus": "enum",
+      "valors": [
+        "sense_feina",
+        "temps_parcial",
+        "treballant"
+      ],
+      "obligatori": true,
+      "avis_valors": {
+        "valors": [
+          "temps_parcial",
+          "treballant"
+        ],
+        "text": {
+          "ca": "Si treballes no hi tens dret; només s'admet que treballi una altra persona de la unitat en les excepcions dels requisits.",
+          "es": "Si trabajas no tienes derecho; solo se admite que trabaje otra persona de la unidad en las excepciones de los requisitos."
+        }
+      },
+      "etiqueta": {
+        "ca": "Situació laboral",
+        "es": "Situación laboral"
+      },
+      "font_camp": "modalitat_requisits"
+    },
+    {
+      "camp": "membres_unitat_familiar",
+      "tipus": "int",
+      "obligatori": true,
+      "min": 1,
+      "max": 20,
+      "etiqueta": {
+        "ca": "Membres de la unitat familiar",
+        "es": "Miembros de la unidad familiar"
+      },
+      "font_camp": "modalitat_requisits"
+    },
+    {
+      "camp": "ingressos_2_mesos",
+      "tipus": "int",
+      "obligatori": true,
+      "min": 0,
+      "max": 1000000,
+      "llindar_per_membres": {
+        "camp": "membres_unitat_familiar",
+        "imports": [
+          1603.7,
+          2405.54,
+          2646.1,
+          2886.66,
+          2918.72
+        ],
+        "text": {
+          "ca": "Els ingressos dels últims 2 mesos superen el límit per a aquesta unitat familiar.",
+          "es": "Los ingresos de los últimos 2 meses superan el límite para esta unidad familiar."
+        }
+      },
+      "etiqueta": {
+        "ca": "Ingressos de la unitat familiar dels últims 2 mesos (EUR)",
+        "es": "Ingresos de la unidad familiar de los últimos 2 meses (EUR)"
+      },
+      "font_camp": "modalitat_requisits"
+    },
+    {
+      "camp": "imv_sollicitat",
+      "tipus": "enum",
+      "valors": [
+        "si",
+        "no"
+      ],
+      "obligatori": true,
+      "avis_valors": {
+        "valors": [
+          "no"
+        ],
+        "text": {
+          "ca": "Cal haver demanat abans l'ingrés mínim vital i aportar-ne el justificant.",
+          "es": "Hay que haber solicitado antes el ingreso mínimo vital y aportar el justificante."
+        }
+      },
+      "etiqueta": {
+        "ca": "Has demanat l'ingrés mínim vital?",
+        "es": "¿Has solicitado el ingreso mínimo vital?"
+      },
+      "font_camp": "modalitat_documentacio"
+    },
+    {
+      "camp": "iban",
+      "tipus": "iban",
+      "obligatori": true,
+      "etiqueta": {
+        "ca": "IBAN del compte on cobrar",
+        "es": "IBAN de la cuenta donde cobrar"
+      },
+      "font_camp": "modalitat_documentacio"
+    }
+  ],
+  "propers_passos": [
+    {
+      "ca": "Rebràs la resolució en un màxim de 8 mesos; si no reps resposta, la renda garantida s'entén aprovada.",
+      "es": "Recibirás la resolución en un máximo de 8 meses; si no recibes respuesta, la renta garantizada se entiende aprobada."
+    },
+    {
+      "ca": "Pots consultar l'estat a l'Àrea privada, a Estat de les meves gestions o al 012 amb el número de registre.",
+      "es": "Puedes consultar el estado en el Área privada, en Estado de mis gestiones o en el 012 con el número de registro."
+    },
+    {
+      "ca": "Si no hi estàs d'acord, tens un mes per presentar recurs des de l'endemà de la notificació.",
+      "es": "Si no estás de acuerdo, tienes un mes para presentar recurso desde el día siguiente a la notificación."
+    }
+  ]
+}

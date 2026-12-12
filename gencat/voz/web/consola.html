@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="ca" data-repte="012">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>diuclar: la trucada</title>
+<link rel="icon" type="image/svg+xml" href="web/diuclar.svg">
+<link rel="stylesheet" href="web/gencat.css">
+<style>
+  html, body { margin: 0; height: 100%; background: var(--page); color: var(--ink); overflow: hidden; }
+  body { font: 400 1rem/1.5 var(--font); -webkit-font-smoothing: antialiased; display: grid;
+         grid-template-rows: auto auto auto auto minmax(0, 1fr); }
+  header { grid-row: 1; } #handoff { grid-row: 2; } #takeover-status { grid-row: 3; }
+  .banner { grid-row: 4; } main { grid-row: 5; }
+  /* inside the dashboard's right pane (?incrustat=1): no logo or breadcrumb, the list is right there */
+  html.incrustat { font-size: clamp(9px, min(1.1vw, 1.4815vh), 32px); }
+  .incrustat header .brand { display: none; }
+  .incrustat header { padding: .9rem 1.5rem; gap: 1rem; } .incrustat .state { margin: 0 auto 0 0; }
+  .incrustat .banner { padding: .8rem 1.5rem; } .incrustat main { padding: 1.25rem 1.5rem 1.5rem; gap: 1.25rem; }
+  .incrustat main.solo { grid-template-columns: minmax(0, 1fr); }
+  /* ---------------------------------------------------------------- operator banner: a warning notice, full width */
+  .banner { display: flex; align-items: center; gap: 1.1rem; padding: .9rem 2.5rem; background: var(--warn-bg);
+            box-shadow: inset .375rem 0 0 var(--warn), 0 1px 0 var(--line); font: 600 1.5rem/1.2 var(--font); }
+  .banner > svg { color: var(--warn); flex: none; width: 1.75rem; height: 1.75rem; }
+  .banner .mic { display: flex; align-items: center; gap: .6rem; margin-left: auto; font: 600 1.1rem/1 var(--font); color: var(--muted); }
+
+  /* ---------------------------------------------------------------- layout */
+  main { display: grid; grid-template-columns: 1.75fr 1.1fr; gap: 1.5rem; padding: 1.5rem 2.5rem 2rem; min-height: 0; }
+  section { background: var(--surface); border: 1px solid var(--line); border-radius: .75rem; box-shadow: var(--shadow);
+            display: flex; flex-direction: column; min-height: 0; overflow: hidden; }
+  section > h2 { margin: 0; padding: 1.1rem 1.5rem 1rem; display: flex; align-items: center; gap: .9rem; border-bottom: 1px solid var(--line);
+                 font: 700 1.35rem/1.2 var(--font); letter-spacing: -.02em; color: var(--ink); }
+  section > h2 .colon { margin-left: -.8rem; }  /* the colon hugs its word; the gap is for what follows */
+  section > h2 .count { margin-left: auto; min-width: 1.9rem; padding: .25rem .55rem; border-radius: .25rem; background: var(--tag-grey);
+                        font: 600 .95rem/1 var(--mono); text-align: center; }
+  section > h2 .count:empty { display: none; }
+  main.debug { grid-template-columns: 1.75fr 1.1fr 1fr; }
+  /* only what the call has: no procedure and no notice yet, the conversation alone in the middle */
+  main.solo { grid-template-columns: minmax(0, 80rem); justify-content: center; }
+  main.debug.solo { grid-template-columns: 1.6fr 1fr; justify-content: stretch; }
+  .right:has(> section:first-child[hidden]):has(> section:last-child:not([hidden])) { grid-template-rows: 1fr; }
+  .right:has(> section:last-child[hidden]) { grid-template-rows: auto; align-content: start; }
+  /* for debugging only: latencies and the pipeline's own notices (verifier, barge-in, merged turns) */
+  main:not(.debug) .msg .lat, main:not(.debug) #alerts li.tech, main:not(.debug) .msg.filler, main:not(.debug) .proc small { display: none; }
+  #debug-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  section > h2 .dbg { padding: .2rem .5rem; border-radius: .25rem; background: var(--tag-purple); font: 600 .85rem/1 var(--font); }
+  .btn.ghost { border-color: transparent; background: transparent; color: var(--muted); padding-inline: 1rem; }
+  .btn.ghost:hover:not(:disabled), .btn.ghost[aria-pressed="true"] { background: var(--hover); color: var(--ink); border-color: var(--line); }
+  .btn .count { padding: .2rem .45rem; border-radius: .25rem; background: var(--tag-grey); color: var(--ink); font: 600 .9rem/1 var(--mono); }
+  .btn .count:empty { display: none; }
+  .scroll { flex: 1; overflow-y: auto; min-height: 0; scrollbar-width: none; }
+  .scroll::-webkit-scrollbar { display: none; }
+  .right { display: grid; grid-template-rows: auto 1fr; gap: 1.5rem; min-height: 0; }
+  [data-repte="4"] main { grid-template-columns: 1.5fr 1.35fr; }
+  [data-repte="4"] main.debug { grid-template-columns: 1.5fr .85fr 1.35fr; }
+  [data-repte="4"] .right { grid-template-rows: minmax(0, 3fr) minmax(0, 1fr); }
+  [data-repte="012"] .repte-quatre, [data-repte="4"] .repte-dotze { display: none; }
+
+  /* ---------------------------------------------------------------- transcript */
+  #talk { padding: 1.5rem 1.75rem 2rem; display: flex; flex-direction: column; gap: 1.1rem; }
+  .who { display: flex; gap: 1.5rem; margin-left: auto; font: 600 1rem/1 var(--font); }
+  .who span { display: flex; align-items: center; gap: .5rem; color: var(--muted); }
+  .who span i { width: .7rem; height: .7rem; border-radius: 50%; background: var(--line); transition: background .1s, box-shadow .1s; }
+  .who span.c.on i { background: var(--ink); box-shadow: 0 0 0 .25rem rgba(51,51,51,.15); }
+  .who span.d.on i { background: var(--red); box-shadow: 0 0 0 .25rem rgba(192,0,0,.15); }
+  .msg { max-width: 88%; display: flex; flex-direction: column; gap: .35rem; animation: in .25s ease-out; }
+  @keyframes in { from { opacity: 0; transform: translateY(.5rem); } }
+  .msg .tag { font: 600 .95rem/1 var(--font); color: var(--ink); display: flex; gap: .7rem; align-items: baseline; }
+  .msg .tag time { font: 400 .95rem/1 var(--mono); color: var(--muted); }
+  .msg .text { font: 400 1.65rem/1.42 var(--font); padding: .85rem 1.2rem; border-radius: .75rem; overflow-wrap: anywhere; }
+  .msg.c { align-self: flex-start; }
+  .msg.c .text { background: var(--page); border-top-left-radius: .25rem; }
+  .msg.d { align-self: flex-end; align-items: flex-end; }
+  .msg.d .tag > span:first-child { font-weight: 700; letter-spacing: -.02em; }  /* «Diuclar:», with the brand's colon */
+  .msg.d .text { background: var(--surface); border: 1px solid var(--line); border-top-right-radius: .25rem; }
+  .msg.filler .text { font-size: 1.3rem; color: var(--muted); font-style: italic; background: transparent; border: 1px dashed var(--field); }
+  .msg.op { align-self: flex-end; align-items: flex-end; }
+  .msg.op .text { background: var(--warn-bg); box-shadow: inset -.25rem 0 0 var(--warn); font-size: 1.35rem; font-style: italic; }
+  .msg .keys { font: 600 1.6rem/1 var(--mono); letter-spacing: .12em; }
+  .msg .lat { font: 400 .9rem/1 var(--mono); color: var(--muted); }
+  .sys { align-self: center; font: 600 1.05rem/1.3 var(--font); color: var(--muted); padding: .35rem .9rem; border-radius: .25rem; background: var(--surface); border: 1px solid var(--line); }
+  .sys.op { color: var(--ink); background: var(--tag-orange); border-color: transparent; }
+  .empty { margin: auto; text-align: center; color: var(--muted); display: flex; flex-direction: column; gap: .9rem; align-items: center; padding: 2rem; }
+  .empty svg { width: 3rem; height: 3rem; color: var(--ink); }
+  .empty b { font: 600 2rem/1.3 var(--font); color: var(--ink); letter-spacing: -.02em; }
+  .empty span { font-size: 1.25rem; }
+
+  /* ---------------------------------------------------------------- tools */
+  #tools { list-style: none; margin: 0; padding: 0 0 1.5rem; }
+  #tools li { display: grid; grid-template-columns: 4.2rem 1fr; gap: .25rem 1rem; padding: 1rem 1.5rem; border-bottom: 1px solid var(--line);
+              animation: in .25s ease-out; transition: background .2s; }
+  #tools li:hover { background: var(--hover); }
+  #tools time { font: 400 1rem/1.5 var(--mono); color: var(--muted); grid-row: span 2; }
+  #tools .name { display: flex; align-items: center; gap: .75rem; font: 600 1.25rem/1.3 var(--mono); min-width: 0; }
+  #tools .name code { font: inherit; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  #tools .args { font: 400 1.1rem/1.45 var(--font); color: var(--muted); overflow-wrap: anywhere; }
+  #tools .args q { quotes: "«" "»"; }
+  #tools .why.err { background: var(--err-bg); box-shadow: inset .25rem 0 0 var(--err); font-family: var(--mono); }
+  #tools .why { font: 400 1rem/1.4 var(--font); color: var(--ink); grid-column: 2; margin-top: .35rem; padding: .5rem .75rem;
+                background: var(--warn-bg); box-shadow: inset .25rem 0 0 var(--warn); border-radius: 0 .5rem .5rem 0; }
+  .chip { margin-left: auto; flex: none; display: inline-flex; align-items: center; gap: .45rem; padding: .3rem .7rem; border-radius: .25rem;
+          font: 600 .95rem/1 var(--font); white-space: nowrap; color: var(--ink); background: var(--tag-grey); }
+  .chip.run { background: var(--tag-blue); } .chip.ok { background: var(--tag-green); } .chip.err { background: var(--tag-red); } .chip.block { background: var(--tag-orange); }
+  .chip.run::before { content: ""; width: .6rem; height: .6rem; border-radius: 50%; border: 2px solid currentColor; border-right-color: transparent; animation: spin .8s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  /* ---------------------------------------------------------------- file */
+  [data-repte="012"] #file { padding: 1.25rem 1.5rem 1.5rem; display: flex; flex-direction: column; gap: 1rem; }
+  #dades { padding: 1.15rem 1.5rem 1.5rem; }
+  #dades p { margin: 0 0 .85rem; }
+  #dades table { width: 100%; border-collapse: collapse; margin-bottom: 1rem; text-align: left; }
+  #dades th, #dades td { padding: .8rem .35rem; border-bottom: 1px solid var(--line); }
+  #dades th { color: var(--muted); font-weight: 500; }
+  #dades td { font-size: 1.3rem; }
+  #dades th:last-child, #dades td:last-child { text-align: right; }
+  #dades td:last-child { font-variant-numeric: tabular-nums; color: var(--ink); }
+  #dades .dades-avís { color: var(--warn); font-size: 1rem; }
+  #dades a { color: var(--info); text-underline-offset: .2em; }
+  .proc { font: 600 1.5rem/1.3 var(--font); letter-spacing: -.01em; }
+  .proc.none { color: var(--muted); font-weight: 400; font-size: 1.2rem; letter-spacing: 0; }
+  .proc small { display: block; width: fit-content; margin-top: .5rem; padding: .2rem .55rem; border: 1px solid var(--line); border-radius: .25rem;
+                font: 500 .95rem/1.2 var(--mono); color: var(--ink); letter-spacing: 0; }
+  .kv { display: grid; grid-template-columns: auto 1fr; gap: .55rem 1.25rem; margin: 0; font-size: 1.15rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  #file > .kv:first-child { padding-top: 0; border-top: 0; }
+  .kv dt { color: var(--muted); }
+  .kv dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+  .kv dd.mono { font: 500 1.1rem/1.5 var(--mono); }
+  .fields { display: flex; flex-wrap: wrap; gap: .45rem; }
+  .field { font: 600 .95rem/1 var(--font); padding: .38rem .65rem; border-radius: .25rem; background: var(--tag-grey); }
+  .field.ok { background: var(--tag-green); }
+  .field.miss { background: var(--surface); border: 1px dashed var(--field); color: var(--muted); padding: calc(.38rem - 1px) calc(.65rem - 1px); }
+  .field.bad { background: var(--tag-red); }
+  .reg { display: inline-block; padding: .3rem .6rem; border-radius: .25rem; background: var(--tag-green); font: 600 1.3rem/1.1 var(--mono); }
+
+  /* ---------------------------------------------------------------- alerts: gencat notices (tint + 4 px bar + icon) */
+  #alerts { list-style: none; margin: 0; padding: 1rem 1.25rem 1.25rem; display: flex; flex-direction: column; gap: .75rem; }
+  #alerts li { --c: var(--faint); --bg: var(--page); display: grid; grid-template-columns: 1.5rem 1fr auto; gap: .2rem .75rem;
+               padding: .85rem 1rem .85rem 1.1rem; border-radius: 0 .75rem .75rem 0; background: var(--bg); box-shadow: inset .25rem 0 0 var(--c);
+               animation: in .25s ease-out; }
+  #alerts li::before { content: ""; grid-row: span 2; width: 1.5rem; height: 1.5rem; margin-top: .05rem; background: var(--c);
+                       -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat; }
+  #alerts b { font: 600 1.15rem/1.3 var(--font); }
+  #alerts time { font: 400 .95rem/1.5 var(--mono); color: var(--muted); }
+  #alerts span { grid-column: 2 / 4; font-size: 1.05rem; line-height: 1.45; overflow-wrap: anywhere; }
+  #alerts li { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9.5'/%3E%3Cpath d='M12 11v6M12 7.5v.01'/%3E%3C/svg%3E"); }
+  #alerts .crisi, #alerts .dni, #alerts .derivacio { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3.5 2.5 20h19z'/%3E%3Cpath d='M12 10v4.5M12 17.2v.01'/%3E%3C/svg%3E"); }
+  #alerts .crisi { --c: var(--err); --bg: var(--err-bg); }
+  #alerts .crisi b { color: var(--err); }
+  #alerts .dni, #alerts .derivacio { --c: var(--warn); --bg: var(--warn-bg); }
+  #alerts .teclat, #alerts .interrupcio { --c: var(--info); --bg: var(--info-bg); }
+  #alerts .verificador { --c: var(--violet); --bg: var(--page); }
+  #alerts .fora_abast, #alerts .fusio { --c: var(--faint); --bg: var(--page); }
+  #handoff { display: flex; align-items: center; gap: 1.25rem; padding: 1rem 1.5rem;
+             background: var(--err-bg); box-shadow: inset .25rem 0 0 var(--err); }
+  #handoff > div { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+  #handoff h2 { margin: 0; padding: 0; color: var(--err); border: 0; background: none; }
+  #handoff p { margin: .25rem 0 0; }
+  #takeover-status { margin: 0; padding: .65rem 1.5rem; color: var(--err); background: var(--surface); }
+  #takeover-status:empty { display: none; }
+  #handoff[hidden] { display: none; }
+  #alerts .idle { color: var(--muted); font-size: 1.1rem; padding: .25rem; background: none; box-shadow: none; display: block; }
+  #alerts .idle::before { display: none; }
+  @media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><a class="wordmark" href="trucades" title="Torna a les trucades">diuclar<i class="colon"></i></a><span class="sep"></span>
+    <span class="title">Consola de l'operador<small class="repte-dotze">Atenció ciutadana 012</small>
+      <small class="repte-quatre">Dades obertes per veu</small>
+      <nav class="crumb" aria-label="Ruta"><a href="trucades" id="back">Trucades</a><span aria-hidden="true">›</span><code id="call-id">—</code></nav>
+    </span></div>
+  <div class="state" id="state"><span class="dot"></span><span id="state-text">Sense trucada</span><span class="clock" id="clock" hidden>00:00</span></div>
+  <div class="actions">
+    <button class="btn ghost" id="debug" aria-pressed="false" title="Mostra les eines (depuració)">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg>
+      <span id="debug-text">Mostra les eines</span><span class="count" id="tool-badge"></span>
+    </button>
+    <button class="btn" id="audio" title="Les dues veus de la trucada pels altaveus de la sala">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.2L12 5.5v13l-4.8-4H4z" fill="currentColor"/><path d="M16 9a4.2 4.2 0 0 1 0 6M19 6.2a8.2 8.2 0 0 1 0 11.6"/></svg>
+      <span id="audio-text">Activa l'àudio</span>
+      <span class="meters" id="room-meter" hidden><i></i><i></i><i></i><i></i></span>
+    </button>
+    <button class="btn primary" id="takeover" disabled>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c.9-3.6 3.7-5.6 7-5.6s6.1 2 7 5.6"/></svg>
+      Passa a una persona
+    </button>
+  </div>
+</header>
+<div id="handoff" hidden>
+  <div role="alert">
+    <h2>Cal atenció d'una persona</h2>
+    <p id="handoff-reason"></p>
+    <p id="handoff-context"></p>
+  </div>
+  <button class="btn primary" id="accept-request" disabled>Atén la trucada</button>
+</div>
+<p id="takeover-status" role="status"></p>
+<div class="banner" id="banner" tabindex="-1" hidden>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>
+  <span id="banner-text">En línia amb l'operador</span>
+  <span class="mic" id="mic-state"><span id="mic-text">Micròfon</span><span class="meters" id="mic-meter"><i></i><i></i><i></i><i></i></span></span>
+</div>
+<main id="main">
+  <section>
+    <h2>La conversa<i class="colon ink" aria-hidden="true"></i>
+      <span class="who"><span class="c" id="w-c"><i></i>Ciutadà</span><span class="d" id="w-d"><i></i>Diuclar</span></span>
+    </h2>
+    <div class="scroll" id="talk-scroll"><div id="talk"></div></div>
+  </section>
+  <section id="tools-panel" hidden>
+    <h2>Les eines<i class="colon ink" aria-hidden="true"></i> <small class="dbg">Depuració</small><span class="count" id="tool-count"></span></h2>
+    <div class="scroll" id="tools-scroll"><ol id="tools"></ol></div>
+  </section>
+  <div class="right" id="right">
+    <section id="file-panel" hidden>
+      <h2><span class="repte-dotze">Tràmit i expedient</span><span class="repte-quatre">Dades municipals</span><i class="colon ink" aria-hidden="true"></i></h2>
+      <div id="file" class="repte-dotze"></div>
+      <div id="dades" class="scroll repte-quatre" aria-live="polite"></div>
+    </section>
+    <section id="alerts-panel" hidden>
+      <h2>Els avisos<i class="colon ink" aria-hidden="true"></i> <span class="count" id="alert-count"></span></h2>
+      <div class="scroll"><ul id="alerts"></ul></div>
+    </section>
+  </div>
+</main>
+
+<script type="module">
+import { Player, capture, openMic, wsUrl, base, ulawToLin } from "./web/linia.js";
+const $ = (id) => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const mmss = (s) => { s = Math.max(0, Math.floor(s || 0)); return `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`; };
+const FILLERS = new Set(["Ho miro.", "Lo miro.", "Un moment, ho consulto.", "Un momento, lo consulto."]);
+const repte = document.documentElement.dataset.repte;
+const REASONS = {
+  peticio_usuari: "La persona que truca demana parlar amb un operador.",
+  errors_reconeixement: "Hi ha hagut errors seguits. Digui no ha entès l'últim torn.",
+  dades_invalides: "Hi ha hagut errors seguits. Digui no ha pogut llegir les últimes dades.",
+  font_no_disponible: "Hi ha hagut errors seguits. L'última consulta a la font municipal ha fallat.",
+  fora_abast: "La consulta és fora de l'àmbit de Digui.",
+  verificador: "Digui no ha pogut donar una resposta fiable.",
+  crisi: "La consulta requereix atenció prioritària.",
+  altre: "Digui no ha pogut resoldre la consulta.",
+};
+const TOOL_NAMES = { buscar_tramit: "buscar_tramit", ver_tramit: "ver_tramit", validar_formulari: "validar_formulari",
+  presentar_sollicitud: "presentar_sollicitud", oficines_properes: "oficines_properes", disponibilitat_cita: "disponibilitat_cita",
+  reservar_cita: "reservar_cita", estat_expedient: "estat_expedient", derivar_a_huma: "derivar_a_huma" };
+const FIELD_LABELS = { nom: "Nom", cognoms: "Cognoms", dni: "DNI/NIE", dni_nie: "DNI/NIE", telefon: "Telèfon", email: "Correu",
+  codi_postal: "Codi postal", cp: "Codi postal", iban: "IBAN", data_naixement: "Naixement", adreca: "Adreça", municipi: "Municipi" };
+const dmy = (d) => { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(d || ""); return m ? `${m[3]}/${m[2]}/${m[1]}` : d || ""; };  // 13/05/2026
+const count = (n) => (n > 99 ? "99+" : String(n));  // badges: three characters at most
+const DERIVA = { peticio_usuari: "Ho demana el ciutadà", fora_abast: "Fora de l'àmbit", crisi: "Crisi", dades_invalides: "Dades no vàlides" };
+const FI = { resolta: "Resolta: Diuclar s'acomiada", penjat_esperant: "El ciutadà penja abans que l'atenguin",
+  derivat: "Diuclar penja després de derivar-la", silenci: "Diuclar penja per silenci", sense_agent: "Diuclar penja: l'agent no respon",
+  error_agent: "Diuclar penja: error de l'agent" };  // how a call ended
+const label = (k) => FIELD_LABELS[k] || k.replace(/_/g, " ").replace(/^./, (c) => c.toUpperCase());
+
+// ---------------------------------------------------------------- state
+const params = new URLSearchParams(location.search);
+const EMBED = params.has("incrustat");  // in the dashboard's right pane
+if (EMBED) {
+  document.documentElement.classList.add("incrustat");
+  addEventListener("keydown", (e) => {  // Ctrl+P is the dashboard's (the demo badge), also with the focus in here
+    if (!(e.ctrlKey || e.metaKey) || e.key.toLowerCase() !== "p") return;
+    e.preventDefault();
+    try { parent.dispatchEvent(new parent.KeyboardEvent("keydown", { key: e.key, ctrlKey: e.ctrlKey, metaKey: e.metaKey })); } catch (err) { /* not the dashboard */ }
+  });
+}
+const callId = params.get("trucada") || "ultima";
+const scope = `?trucada=${encodeURIComponent(callId)}`;
+let focusAttention = params.get("atencio") === "1";
+let S, room = null, take = null, leaving = false, reviewing = false;
+function reset(snapshot = {}) {
+  document.documentElement.dataset.repte = repte;
+  S = { callId: snapshot.console_id, live: !!snapshot.en_curs, op: snapshot.estat_operador,
+    request: snapshot.traspas, reason: snapshot.motiu_atencio, crisis: snapshot.crisi_activa,
+    review: snapshot.revisable, startedAt: snapshot.rellotge == null ? null : performance.now() - snapshot.rellotge * 1000,
+    endedAt: null, tools: [], tramit: null, file: null, alerts: 0, lastTurn: null, dades: new Map() };
+  if (take && take.callId !== S.callId) stopTake(take);
+  $("call-id").textContent = S.callId || "—";
+  $("takeover-status").textContent = "";
+  $("talk").replaceChildren(empty());
+  $("tools").replaceChildren(); $("tool-count").textContent = $("tool-badge").textContent = "";
+  $("alerts").replaceChildren(el("li", "idle", "Cap avís de moment.")); $("alert-count").textContent = "";
+  renderFile(); renderDades(); renderState(); panels();
+}
+function empty() {
+  const d = el("div", "empty");
+  d.innerHTML = '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M17 7h-6a3 3 0 0 0-3 3c0 16.6 13.4 30 30 30a3 3 0 0 0 3-3v-6l-8-3-4 4c-5-2.4-9.6-7-12-12l4-4z"/><path d="M28 8a12 12 0 0 1 12 12M28 15a5 5 0 0 1 5 5" stroke-linecap="round"/></svg>';
+  const prompt = repte === "4" ? "Truca a Digui per consultar dades municipals." : "Truca al 012 des del telèfon i la conversa apareixerà aquí.";
+  d.append(el("b", null, "Esperant una trucada"), el("span", null, prompt));
+  d.id = "empty";
+  return d;
+}
+function stick(scroller, fn) {  // keep following the bottom unless the operator scrolled up
+  const at = scroller.scrollHeight - scroller.scrollTop - scroller.clientHeight < 80;
+  fn();
+  if (at) scroller.scrollTop = scroller.scrollHeight;
+}
+
+// ---------------------------------------------------------------- top bar
+function renderState() {
+  const st = $("state");
+  const attention = !!(S.request || S.reason);
+  st.classList.toggle("live", S.live && !S.op && !attention);
+  st.classList.toggle("op", S.live && !!S.op);
+  st.classList.toggle("alert", (S.live && attention && !S.op) || !!S.review);
+  $("state-text").textContent = !S.startedAt ? "Sense trucada"
+    : S.live ? (S.op === "en_linia" ? "En línia amb l'operador" : S.op ? "Passant a una persona…" : attention ? "Cal atenció" : "Trucada en curs")
+    : "Trucada finalitzada";
+  $("clock").hidden = !S.startedAt;
+  const waiting = S.live && attention && !S.op;
+  const canAnswer = waiting && !S.crisis;
+  const action = $("accept-request");
+  const disabled = !S.live || !!S.op;
+  const focused = document.activeElement;
+  const takeoverFocused = focused === $("accept-request") || focused === $("takeover");
+  $("takeover").setAttribute("aria-disabled", String(!!take || disabled || waiting));
+  $("takeover").disabled = disabled || !!waiting;
+  $("handoff").hidden = !waiting && !S.review;
+  action.hidden = !canAnswer && !S.review;
+  action.disabled = !canAnswer && !S.review;
+  action.setAttribute("aria-disabled", String(!!take || reviewing || action.disabled));
+  action.textContent = S.review ? "Marca com a revisada" : "Atén la trucada";
+  $("handoff-reason").textContent = S.request ? REASONS[S.request.motiu] || REASONS.altre : S.reason || "";
+  $("handoff-context").textContent = S.request?.resum ? `«${S.request.resum}»` : "";
+  $("banner").hidden = !(S.live && S.op);
+  $("banner-text").textContent = S.op === "en_linia" ? "En línia amb l'operador" : "Digui passa la trucada a l'operador…";
+  $("mic-state").hidden = !take?.approved;
+  $("mic-text").textContent = S.op === "en_linia" ? "Micròfon en línia" : "Micròfon preparat";
+  if (focusAttention && (canAnswer || S.review)) {
+    focusAttention = false;
+    $("accept-request").focus();
+  } else if (S.op && takeoverFocused) {
+    $("banner").focus();
+  } else if ((focused === action && action.hidden) || (focused === $("banner") && !S.op)) {
+    (canAnswer || S.review ? action : $("back")).focus();
+  }
+  tickClock();
+}
+function tickClock() {
+  if (!S.startedAt) return;
+  const end = S.live ? performance.now() : (S.endedAt || performance.now());
+  $("clock").textContent = mmss((end - S.startedAt) / 1000);
+}
+setInterval(tickClock, 500);
+
+// ---------------------------------------------------------------- transcript
+function say(cls, who, text, s, extra) {
+  const e = $("empty"); if (e) e.remove();
+  const m = el("div", `msg ${cls}`);
+  const name = el("span", null, who);
+  if (who === "Diuclar") name.append(Object.assign(el("i", "colon"), { ariaHidden: "true" }));
+  const tag = el("div", "tag"); tag.append(name, el("time", null, mmss(s)));
+  if (extra) tag.append(extra);
+  m.append(tag, el("div", "text", text));
+  stick($("talk-scroll"), () => $("talk").append(m));
+  return m;
+}
+function sys(text, cls = "") {
+  const e = $("empty"); if (e) e.remove();
+  stick($("talk-scroll"), () => $("talk").append(el("div", `sys ${cls}`, text)));
+}
+
+// ---------------------------------------------------------------- tools
+function argsSummary(name, args) {
+  if (!args || typeof args !== "object") return "";
+  const parts = [];
+  for (const [k, v] of Object.entries(args)) {
+    if (k === "idioma") continue;
+    if (k === "dades" && v && typeof v === "object") { parts.push(`dades: ${Object.keys(v).map(label).join(", ")}`); continue; }
+    if (k === "confirmat") { parts.push(v ? "confirmat ✓" : "sense confirmar"); continue; }
+    if (typeof v === "string") parts.push(k === "q" || k === "resum" ? `«${v.length > 90 ? v.slice(0, 88) + "…" : v}»` : `${k}: ${v}`);
+    else if (v != null) parts.push(`${k}: ${JSON.stringify(v)}`);
+  }
+  return parts.join(" · ");
+}
+function toolStart(ev, s) {
+  const li = el("li");
+  const name = el("div", "name"); name.append(el("code", null, ev.name), el("span", "chip run", "En curs"));
+  li.append(el("time", null, mmss(s)), name, el("div", "args", argsSummary(ev.name, ev.args)));
+  stick($("tools-scroll"), () => $("tools").append(li));
+  S.tools.push({ name: ev.name, li, done: false });
+  $("tool-count").textContent = $("tool-badge").textContent = count(S.tools.length);
+}
+function toolEnd(ev, s) {
+  let t = S.tools.find((x) => !x.done && x.name === ev.name);
+  if (!t) { toolStart(ev, s); t = S.tools[S.tools.length - 1]; }
+  t.done = true;
+  const chip = t.li.querySelector(".chip");
+  if (ev.error_code === "BLOCAT_ORQUESTRADOR") {
+    chip.className = "chip block"; chip.textContent = "Bloquejada";
+    t.li.append(el("div", "why", "Bloquejada per l'orquestrador: cal la confirmació del ciutadà o no és la fase."));
+  } else if (ev.pendent) { chip.className = "chip block"; chip.textContent = "Pendent"; }
+  else if (ev.ok) { chip.className = "chip ok"; chip.textContent = "Correcta"; }
+  else { chip.className = "chip err"; chip.textContent = "Error"; if (ev.error_code) t.li.append(el("div", "why err", `Codi: ${ev.error_code}`)); }
+}
+
+function renderDades(consulta) {
+  const panel = $("dades");
+  panel.replaceChildren();
+  if (!consulta) {
+    panel.append(el("p", "proc none", "Les dades de la trucada apareixeran aquí."));
+    return;
+  }
+  for (const row of consulta.resultats) S.dades.set(JSON.stringify([row.municipi, row.any]), row);
+  const table = el("table");
+  const headings = table.createTHead().insertRow();
+  for (const label of ["Municipi", "Any", "Recollida selectiva"]) {
+    const th = el("th", null, label);
+    th.scope = "col";
+    headings.append(th);
+  }
+  const body = table.createTBody();
+  const decimal = (value) => value.replace(".", ",");
+  const messages = { cal_municipi: "Municipi per concretar", font_no_disponible: "Font no disponible" };
+  for (const row of S.dades.values()) {
+    const tr = body.insertRow();
+    tr.insertCell().textContent = row.municipi;
+    tr.insertCell().textContent = row.any;
+    const value = tr.insertCell();
+    if (row.percentatge != null) value.textContent = `${decimal(row.percentatge)} %`;
+    else value.append(el("span", "dades-avís", messages[row.estat] || "Sense dades publicades"));
+  }
+  panel.append(table);
+  if (consulta.diferencia_punts_percentuals != null) {
+    const [primer, segon] = consulta.resultats;
+    panel.append(el("p", null, `${primer.municipi} i ${segon.municipi} · ${decimal(consulta.diferencia_punts_percentuals)} punts percentuals de diferència`));
+  }
+  const source = el("a", null, "Font · Agència de Residus de Catalunya");
+  source.href = consulta.font;
+  source.target = "_blank";
+  source.rel = "noopener noreferrer";
+  panel.append(source);
+}
+
+// ---------------------------------------------------------------- procedure and file
+function renderFile() {
+  const f = $("file"); f.replaceChildren();
+  if ($("alerts-panel")) panels();
+  const t = S && S.tramit;
+  const proc = el("div", "proc" + (t ? "" : " none"), t ? (t.titol || t.id) : "Cap tràmit identificat encara");
+  if (t) proc.append(el("small", null, `${t.id}${t.candidat ? " · candidat" : ""}`));
+  if (t || !(S && S.file)) f.append(proc);  // with a result and no procedure (a booked appointment), no placeholder
+  const file = S && S.file;
+  if (!file) return;
+  const v = file.validacio;
+  if (v) {
+    const fields = el("div", "fields");  // only what still needs doing: the fields to fill in or to fix
+    const errs = new Set((v.errors || []).map((e) => e.camp));
+    for (const k of errs) fields.append(el("span", "field bad", label(k)));
+    for (const k of v.falten || []) fields.append(el("span", "field miss", label(k)));
+    const dl = el("dl", "kv");
+    dl.append(el("dt", null, "Formulari"), el("dd", null, v.ok ? "complet i vàlid" : `${(v.falten || []).length} per omplir · ${(v.errors || []).length} errors`));
+    for (const [k, val] of Object.entries(v.dades || {})) if (/dni|nie|iban/.test(k)) dl.append(el("dt", null, label(k)), el("dd", "mono", String(val)));
+    f.append(dl);
+    if (fields.childElementCount) f.append(fields);
+  }
+  for (const s of file.sollicituds || []) {
+    const dl = el("dl", "kv");
+    const reg = el("dd"); reg.append(el("span", "reg", s.numero_registre));
+    dl.append(el("dt", null, "Sol·licitud"), reg, el("dt", null, "Data"), el("dd", null, dmy(s.data)));
+    f.append(dl);
+  }
+  for (const c of file.cites || []) {
+    const dl = el("dl", "kv");
+    const m = /^(\d{4})(\d{2})(\d{2})-(\d{2})(\d{2})$/.exec(c.franja_id || "");
+    dl.append(el("dt", null, "Cita"), el("dd", "mono", c.codi_cita || ""), el("dt", null, "Quan"),
+              el("dd", null, m ? `${m[3]}/${m[2]}/${m[1]}, ${m[4]}:${m[5]}` : c.franja_id || ""));
+    f.append(dl);
+  }
+  for (const d of file.derivacions || []) {
+    const dl = el("dl", "kv");
+    dl.append(el("dt", null, "Derivació"), el("dd", null, d.resum || DERIVA[d.motiu] || d.motiu));
+    f.append(dl);
+  }
+}
+
+// ---------------------------------------------------------------- alerts
+const TECH = new Set(["verificador", "interrupcio", "fusio"]);  // the pipeline's own notices: for debugging
+function alert(a, s) {
+  if (!S.alerts) $("alerts").replaceChildren();
+  S.alerts++;
+  const li = el("li", `${a.tipus}${TECH.has(a.tipus) ? " tech" : ""}`);
+  li.append(el("b", null, a.titol), el("time", null, mmss(s)), el("span", null, a.detall || ""));
+  $("alerts").prepend(li);  // newest first: what just happened is at the top
+  panels();
+}
+function panels() {  // a panel shows up once it has something; with neither, the conversation takes the middle
+  const dbg = $("main").classList.contains("debug");
+  const shown = [...$("alerts").children].filter((li) => !li.classList.contains("idle") && (dbg || !li.classList.contains("tech"))).length;
+  $("alert-count").textContent = shown ? count(shown) : "";
+  $("alerts-panel").hidden = !shown;
+  $("file-panel").hidden = !(S && (S.tramit || S.file || S.dades.size));
+  $("right").hidden = $("alerts-panel").hidden && $("file-panel").hidden;
+  $("main").classList.toggle("solo", $("right").hidden);
+}
+
+// ---------------------------------------------------------------- the feed
+function handle(ev) {
+  const s = ev.s;
+  if ("rellotge" in ev) {
+    reset(ev);
+    return;
+  }
+  if (ev.tipus === "trucada") {
+    sys(repte === "4" ? "Trucada entrant a Digui" : "Trucada entrant al 012"); return;
+  }
+  if (ev.tipus === "penjada") {
+    S.live = false;
+    S.endedAt = S.startedAt + s * 1000;
+    if (take) stopTake(take);
+    sys("Fi de la trucada"); renderState(); return;
+  }
+  if ("estat_operador" in ev) {
+    const released = S.op && !ev.estat_operador;
+    S.op = ev.estat_operador;
+    S.request = ev.traspas;
+    S.reason = ev.motiu_atencio;
+    S.crisis = ev.crisi_activa;
+    S.review = ev.revisable;
+    if (released && take) stopTake(take, "S'ha interromput el traspàs. Pots tornar a agafar la trucada.");
+    renderState();
+    return;
+  }
+  if (ev.ciutada) { say("c", "Ciutadà", ev.ciutada, s); return; }
+  if (ev.agent) {
+    const m = say(FILLERS.has(ev.agent) ? "d filler" : "d", "Diuclar", ev.agent, s);
+    S.lastTurn = m; return;
+  }
+  if (ev.teclat !== undefined) {
+    const m = say("c", "Ciutadà · teclat", "", s);
+    m.querySelector(".text").replaceChildren(el("span", "keys", ev.teclat || "—"));
+    return;
+  }
+  if (ev.eina) { (ev.eina.fase === "inici" ? toolStart : toolEnd)(ev.eina, s); return; }
+  if (ev.dades_municipals) {
+    document.documentElement.dataset.repte = "4";
+    renderDades(ev.dades_municipals);
+    panels();
+    return;
+  }
+  if (ev.torn) {
+    if (S.lastTurn && ev.torn.first_sentence_ms != null)
+      S.lastTurn.querySelector(".tag").append(el("span", "lat", `1a frase ${(ev.torn.first_sentence_ms / 1000).toFixed(1)} s`));
+    return;
+  }
+  if (ev.tramit !== undefined) { S.tramit = ev.tramit; renderFile(); return; }
+  if (ev.expedient) { S.file = ev.expedient; renderFile(); return; }
+  if (ev.avis) { alert(ev.avis, s); return; }
+  if (ev.operador === "demanat") { sys("L'operador ha acceptat la trucada", "op"); return; }
+  if (ev.operador === "en_linia") { sys("En línia amb l'operador", "op"); return; }
+  if (ev.interrupcio) { sys("El ciutadà interromp: Digui calla"); return; }
+  if (ev.curta) {
+    const t = ev.curta.text, a = ev.curta.accio;
+    sys(a === "descartada" ? `Soroll sobre Diuclar, no talla: «${t}»` : a === "ajornada"
+      ? `Resposta curta sobre Diuclar: «${t}», es respon quan acabi` : `Diuclar respon «${t}»`);
+    return;
+  }
+  if (ev.fi) { sys(FI[ev.fi] || (ev.fi.startsWith("crisi:") ? "Acaba amb la resposta de crisi" : `Acaba: ${ev.fi}`)); return; }
+}
+
+// ---------------------------------------------------------------- the tools: for debugging, hidden unless asked for
+function debug(on) {
+  $("main").classList.toggle("debug", on); $("tools-panel").hidden = !on;
+  $("debug").setAttribute("aria-pressed", String(on)); $("debug-text").textContent = on ? "Amaga les eines" : "Mostra les eines";
+  $("debug").title = on ? "Amaga les eines" : "Mostra les eines (depuració)";
+  try { localStorage.setItem("diuclar-eines", on ? "1" : ""); } catch (e) { /* private mode */ }
+  panels();
+}
+let dbg = false; try { dbg = !!localStorage.getItem("diuclar-eines"); } catch (e) { /* private mode */ }
+debug(dbg);
+$("debug").onclick = () => debug($("main").classList.contains("debug") ? false : true);
+
+// ---------------------------------------------------------------- audio in the room, microphone out
+function meter(node, peak) {
+  const bars = node.children, n = bars.length;
+  for (let i = 0; i < n; i++) bars[i].style.height = `${Math.max(20, Math.min(100, peak * 260 - i * 18))}%`;
+}
+function levelOf(u) { let p = 0; for (let i = 0; i < u.length; i += 4) p = Math.max(p, Math.abs(ulawToLin(u[i]))); return p / 32768; }
+
+async function startAudio() {
+  if (!room) {
+    const ctx = new (window.AudioContext || window.webkitAudioContext)();
+    const out = ctx.createGain(); out.gain.value = 1; out.connect(ctx.destination);
+    room = { ctx, citizen: new Player(ctx, { lead: 0.15, maxAhead: 0.8, dest: out }),
+      agent: new Player(ctx, { lead: 0.15, maxAhead: 1.5, dest: out }), ws: null, lit: { c: 0, d: 0 } };
+    connectAudio();
+  }
+  await room.ctx.resume();
+  $("audio").classList.add("on"); $("audio-text").textContent = "Àudio actiu"; $("room-meter").hidden = false;
+}
+
+function connectAudio() {
+  const ws = room.ws = new WebSocket(wsUrl(`consola/audio${scope}`));
+  room.connected = new Promise((resolve) => {
+    ws.addEventListener("open", () => resolve(ws), { once: true });
+    ws.addEventListener("close", () => resolve(null), { once: true });
+  });
+  ws.binaryType = "arraybuffer";
+  ws.onmessage = (e) => {
+    if (!(e.data instanceof ArrayBuffer)) return;
+    const b = new Uint8Array(e.data), leg = b[0], u = b.subarray(1);
+    if (leg === 0 || leg === 3) {
+      room.agent.clear();
+      if (leg === 3) room.citizen.clear();
+      return;
+    }
+    (leg === 1 ? room.citizen : room.agent).push(u);
+    const p = levelOf(u);
+    if (p > 0.04) room.lit[leg === 1 ? "c" : "d"] = performance.now() + 250;
+    meter($("room-meter"), p);
+  };
+  ws.onclose = () => {
+    room.agent.clear();
+    room.citizen.clear();
+    if (take?.ws === ws) stopTake(take, "S'ha perdut la connexió d'àudio. Torna-ho a provar.");
+    if (!leaving) setTimeout(() => { if (!leaving && room.ws === ws) connectAudio(); }, 1000);
+  };
+}
+
+setInterval(() => {
+  const now = performance.now();
+  $("w-c").classList.toggle("on", !!room && room.lit.c > now);
+  $("w-d").classList.toggle("on", !!room && room.lit.d > now);
+}, 100);
+
+async function within(promise, error) {
+  let timer;
+  try {
+    return await Promise.race([promise, new Promise((_, reject) => {
+      timer = setTimeout(() => reject(new Error(error)), 6000);
+    })]);
+  } finally { clearTimeout(timer); }
+}
+
+function stopTake(attempt, error = "") {
+  if (!attempt) return;
+  attempt.mic?.stop();
+  attempt.stream?.getTracks().forEach((track) => track.stop());
+  if (attempt.sent && attempt.ws?.readyState === WebSocket.OPEN) attempt.ws.close();
+  if (take !== attempt) return;
+  take = null;
+  $("takeover-status").textContent = error;
+  renderState();
+}
+
+async function claimCall(attempt, probe) {
+  const ws = attempt.ws;
+  let received;
+  try {
+    const response = new Promise((resolve) => {
+      received = (event) => {
+        if (typeof event.data !== "string") return;
+        const message = JSON.parse(event.data);
+        if (message.agafa === attempt.callId) resolve(message.ok);
+      };
+      ws.addEventListener("message", received);
+    });
+    ws.send(JSON.stringify({ agafa: attempt.callId }));
+    attempt.sent = true;
+    ws.send(probe);
+    const ok = await within(response, "La consola no ha confirmat la presa de la trucada.");
+    if (!ok) {
+      attempt.sent = false;
+      throw new Error("La trucada ja no està disponible. Comprova l'estat i torna-ho a provar.");
+    }
+  } finally { ws.removeEventListener("message", received); }
+}
+
+async function takeCall() {
+  if (!S.live || S.op || take || S.crisis) return;
+  const attempt = take = { callId: S.callId, approved: false };
+  $("takeover-status").textContent = "";
+  renderState();
+  const audioError = "No s'ha pogut connectar l'àudio de la consola.";
+  const micError = "Cal un micròfon actiu per agafar la trucada. Comprova els permisos i torna-ho a provar.";
+  try {
+    const mic = Promise.resolve().then(openMic).then((stream) => {
+      if (take === attempt) attempt.stream = stream;
+      else stream.getTracks().forEach((track) => track.stop());
+      return stream;
+    }, () => { throw new Error(micError); });
+    // Start both from the click. No microphone audio leaves the browser during the permission check.
+    const [, stream] = await Promise.all([startAudio(), mic]);
+    if (take !== attempt) return stopTake(attempt);
+    const track = stream.getAudioTracks()[0];
+    if (!track || track.readyState !== "live") throw new Error(micError);
+    track.addEventListener("ended", () => stopTake(attempt, micError), { once: true });
+    let ready;
+    const firstFrame = new Promise((resolve) => { ready = resolve; });
+    attempt.mic = await capture(room.ctx, stream, (frame) => {
+      ready(frame);
+      if (attempt.approved && take === attempt && S.callId === attempt.callId &&
+          S.op === "en_linia" && attempt.ws.readyState === WebSocket.OPEN) attempt.ws.send(frame);
+    }, (peak) => meter($("mic-meter"), peak));
+    if (take !== attempt) return stopTake(attempt);
+    const probe = await within(firstFrame, micError);
+    attempt.ws = await within(room.connected, audioError);
+    if (take !== attempt) return stopTake(attempt);
+    if (!S.live || S.callId !== attempt.callId || S.op) throw new Error("La trucada ja no està disponible.");
+    if (!attempt.ws || attempt.ws.readyState !== WebSocket.OPEN) throw new Error(audioError);
+    await claimCall(attempt, probe);
+    if (take === attempt) { attempt.approved = true; renderState(); }
+  } catch (error) { stopTake(attempt, error instanceof Error ? error.message : audioError); }
+}
+
+$("takeover").onclick = takeCall;
+$("accept-request").onclick = async () => {
+  if (!S.review) return takeCall();
+  if (reviewing) return;
+  reviewing = true;
+  renderState();
+  const id = S.callId;
+  try {
+    const response = await fetch(`${base()}consola/aten?trucada=${encodeURIComponent(id)}`, { method: "POST" });
+    if (!response.ok) throw new Error();
+    if (S.callId === id) S.review = false;
+  } catch {
+    $("takeover-status").textContent = "No s'ha pogut marcar la trucada com a revisada.";
+  } finally {
+    reviewing = false;
+    renderState();
+  }
+};
+$("audio").onclick = () => startAudio().catch(() => {
+  $("takeover-status").textContent = "No s'ha pogut activar l'àudio.";
+});
+reset();
+const feed = new EventSource(`${base()}consola/events${scope}`);
+feed.onmessage = (e) => handle(JSON.parse(e.data));
+window.addEventListener("pagehide", () => {
+  leaving = true;
+  if (take) stopTake(take);
+  room?.ws?.close();
+});
+window.addEventListener("pageshow", (e) => {
+  if (e.persisted) {
+    leaving = false;
+    if (room) connectAudio();
+  }
+});
+</script>
+</body>
+</html>

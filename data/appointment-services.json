@@ -1,0 +1,821 @@
+{
+  "data": "2026-11-25",
+  "serveis": [
+    {
+      "llengua": "ca",
+      "titol": "Denúncies Mossos d'Esquadra",
+      "url": "https://ovt.gencat.cat/gsitfc/AppJava/citpre/citpre.do?reqCode=simpleSearch&idTemaN2=29634",
+      "font": "https://web.gencat.cat/ca/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "ca",
+      "titol": "Inscripció/modificació de la demanda d'ocupació",
+      "url": "https://citaprevia.serveiocupacio.gencat.cat/citapreviacom/?codidioma=ca&cl=1559001&cabecera=1",
+      "font": "https://web.gencat.cat/ca/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "ca",
+      "titol": "Declaració permís de viatge a l'estranger menors",
+      "url": "https://ovt.gencat.cat/carpetaciutadana360/mfe-fc-app/gsitfc/AppJava/citpre/citpre.do?reqCode=simpleSearch&idTemaN2=29647",
+      "font": "https://web.gencat.cat/ca/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "ca",
+      "titol": "Títol de família nombrosa",
+      "url": "https://ovt.gencat.cat/carpetaciutadana360/mfe-fc-app/gsitfc/AppJava/citpre/citpre.do?reqCode=simpleSearch&idTemaN2=17743",
+      "font": "https://web.gencat.cat/ca/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "ca",
+      "titol": "Renda garantida de ciutadania",
+      "url": "https://ovt.gencat.cat/gsitfc/AppJava/citpre/citpre.do?reqCode=simpleSearch&idTemaN2=26049",
+      "font": "https://web.gencat.cat/ca/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "ca",
+      "titol": "Reconeixement i revisió del grau de la discapacitat",
+      "url": "https://ovt.gencat.cat/gsitfc/AppJava/citpre/citpre.do?reqCode=simpleSearch&idTemaN2=33203",
+      "font": "https://web.gencat.cat/ca/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "ca",
+      "titol": "Títol de família monoparental",
+      "url": "https://ovt.gencat.cat/carpetaciutadana360/mfe-fc-app/gsitfc/AppJava/citpre/citpre.do?reqCode=simpleSearch&idTemaN2=19985",
+      "font": "https://web.gencat.cat/ca/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "ca",
+      "titol": "Apoderaments apud acta (atorga poders de representació a un professional jurídic)",
+      "url": "https://ovt.gencat.cat/gsitfc/AppJava/citpre/citpre.do?reqCode=simpleSearch&idTemaN2=10702&idTemaN3=20463",
+      "font": "https://web.gencat.cat/ca/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "ca",
+      "titol": "Reconeixement de la situació de dependència",
+      "url": "https://ovt.gencat.cat/gsitfc/AppJava/citpre/citpre.do?reqCode=simpleSearch&idTemaN2=33164",
+      "font": "https://web.gencat.cat/ca/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "ca",
+      "titol": "Homologació de títols no universitaris estrangers",
+      "url": "https://ovt.gencat.cat/carpetaciutadana360/mfe-fc-app/gsitfc/AppJava/citpre/citpre.do?reqCode=simpleSearch&idTemaN2=29605",
+      "font": "https://web.gencat.cat/ca/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "ca",
+      "titol": "Demana cita al metge",
+      "url": "https://citasalut.gencat.cat/PPM/Access/Login",
+      "font": "https://web.gencat.cat/ca/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "ca",
+      "titol": "Demana cita a l’Agència Tributària",
+      "url": "https://atc.gencat.cat/ca/atencio/cita-previa/",
+      "font": "https://web.gencat.cat/ca/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "ca",
+      "titol": "Demana cita al SOC",
+      "url": "https://citaprevia.serveiocupacio.gencat.cat/citapreviacom/?codidioma=ca&cl=1559001&cabecera=1&entidad=SOC",
+      "font": "https://web.gencat.cat/ca/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "ca",
+      "titol": "Demana cita als Mossos d’Esquadra",
+      "url": "https://mossos.gencat.cat/ca/serveis_i_tramits/Cita_previa/index.html",
+      "font": "https://web.gencat.cat/ca/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "ca",
+      "titol": "Demana cita als registres civils",
+      "url": "https://seujudicial.gencat.cat/ca/que_cal_fer/registre-civil/index.html",
+      "font": "https://web.gencat.cat/ca/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "es",
+      "titol": "Denuncias Mossos d'Esquadra",
+      "url": "https://ovt.gencat.cat/gsitfc/AppJava/citpre/citpre.do?reqCode=simpleSearch&idTemaN2=29634",
+      "font": "https://web.gencat.cat/es/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "es",
+      "titol": "Inscripción/modificación de la demanda de empleo",
+      "url": "https://ovt.gencat.cat/gsitfc/AppJava/citpre/citpre.do?reqCode=simpleSearch&idTemaN2=29415&idTemaN3=29416",
+      "font": "https://web.gencat.cat/es/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "es",
+      "titol": "Declaración permiso de viaje al extranjero menores",
+      "url": "https://ovt.gencat.cat/carpetaciutadana360/mfe-fc-app/gsitfc/AppJava/citpre/citpre.do?reqCode=simpleSearch&idTemaN2=29647",
+      "font": "https://web.gencat.cat/es/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "es",
+      "titol": "Título de familia numerosa",
+      "url": "https://ovt.gencat.cat/carpetaciutadana360/mfe-fc-app/gsitfc/AppJava/citpre/citpre.do?reqCode=simpleSearch&idTemaN2=17743",
+      "font": "https://web.gencat.cat/es/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "es",
+      "titol": "Renta garantizada de ciudadanía",
+      "url": "https://ovt.gencat.cat/gsitfc/AppJava/citpre/citpre.do?reqCode=simpleSearch&idTemaN2=26049",
+      "font": "https://web.gencat.cat/es/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "es",
+      "titol": "Reconocimiento y revisión del grado de la discapacidad",
+      "url": "https://ovt.gencat.cat/gsitfc/AppJava/citpre/citpre.do?reqCode=simpleSearch&idTemaN2=33203",
+      "font": "https://web.gencat.cat/es/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "es",
+      "titol": "Título de familia monoparental",
+      "url": "https://ovt.gencat.cat/carpetaciutadana360/mfe-fc-app/gsitfc/AppJava/citpre/citpre.do?reqCode=simpleSearch&idTemaN2=19985",
+      "font": "https://web.gencat.cat/es/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "es",
+      "titol": "Apoderamientos apud acta (otorga poderes de representación a un profesional jurídico)",
+      "url": "https://ovt.gencat.cat/gsitfc/AppJava/citpre/citpre.do?reqCode=simpleSearch&idTemaN2=10702&idTemaN3=20463",
+      "font": "https://web.gencat.cat/es/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "es",
+      "titol": "Reconocimiento de la situación de dependencia",
+      "url": "https://ovt.gencat.cat/gsitfc/AppJava/citpre/citpre.do?reqCode=simpleSearch&idTemaN2=33164",
+      "font": "https://web.gencat.cat/es/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "es",
+      "titol": "Preinscripción de títulos no universitarios extranjeros",
+      "url": "https://ovt.gencat.cat/carpetaciutadana360/mfe-fc-app/gsitfc/AppJava/citpre/citpre.do?reqCode=simpleSearch&idTemaN2=29605",
+      "font": "https://web.gencat.cat/es/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "es",
+      "titol": "Pide cita en el médico",
+      "url": "https://citasalut.gencat.cat/PPM/es/Access/Login",
+      "font": "https://web.gencat.cat/es/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "es",
+      "titol": "Pide cita en la Agencia Tributaria",
+      "url": "https://atc.gencat.cat/es/atencio/cita-previa/index.html",
+      "font": "https://web.gencat.cat/es/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "es",
+      "titol": "Pide cita en el SOC",
+      "url": "https://citaprevia.serveiocupacio.gencat.cat/citapreviacom/?codidioma=es&cl=1559001&cabecera=1",
+      "font": "https://web.gencat.cat/es/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    },
+    {
+      "llengua": "es",
+      "titol": "Pide cita en los Mossos d'Esquadra",
+      "url": "https://mossos.gencat.cat/es/serveis_i_tramits/Cita_previa/index.html",
+      "font": "https://web.gencat.cat/es/ciutadania/atenem/demana-cita-oficina-atencio-ciutadana"
+    }
+  ],
+  "cites_atc": [
+    {
+      "llengua": "ca",
+      "titol": "Cita per rebre assistència en tributs",
+      "url": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-tributs/",
+      "font": "https://atc.gencat.cat/ca/atencio/cita-previa/",
+      "accions": []
+    },
+    {
+      "llengua": "ca",
+      "titol": "Cita per a transmissions patrimonials i actes jurídics documentats (model 600)",
+      "url": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-tributs/cita-itpajd/",
+      "font": "https://atc.gencat.cat/ca/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "portal_cita",
+          "titol": "Demana cita . Obre en una nova finestra.",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/sollicitud/desktop/pas1?tema=TPAJ",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-tributs/cita-itpajd/"
+        },
+        {
+          "tipus": "anullar",
+          "titol": "Anul·lar cita",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/anullar/",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-tributs/cita-itpajd/"
+        }
+      ]
+    },
+    {
+      "llengua": "ca",
+      "titol": "Cita per a la transmissió de vehicles i embarcacions usats  (model 620)",
+      "url": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-tributs/transmissio-vehicles/",
+      "font": "https://atc.gencat.cat/ca/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "portal_cita",
+          "titol": "Demana cita . Obre en una nova finestra.",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/sollicitud/desktop/pas1?tema=VIE",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-tributs/transmissio-vehicles/"
+        },
+        {
+          "tipus": "anullar",
+          "titol": "Anul·lar cita",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/anullar/",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-tributs/transmissio-vehicles/"
+        }
+      ]
+    },
+    {
+      "llengua": "ca",
+      "titol": "Cita per a herències i llegats (model 650)",
+      "url": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-tributs/herencies-i-llegats/",
+      "font": "https://atc.gencat.cat/ca/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "portal_cita",
+          "titol": "Demana cita . Obre en una nova finestra.",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/sollicitud/desktop/pas1?tema=SUDO",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-tributs/herencies-i-llegats/"
+        },
+        {
+          "tipus": "anullar",
+          "titol": "Anul·lar cita",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/anullar/",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-tributs/herencies-i-llegats/"
+        },
+        {
+          "tipus": "documentacio",
+          "titol": "Documentació que cal aportar a la cita prèvia per herències o llegats",
+          "url": "https://atc.gencat.cat/web/.content/documents/08_doc_cita_previa/documentacio_herencies.pdf",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-tributs/herencies-i-llegats/"
+        }
+      ]
+    },
+    {
+      "llengua": "ca",
+      "titol": "Cita per a donacions (model 651)",
+      "url": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-tributs/donacions/",
+      "font": "https://atc.gencat.cat/ca/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "portal_cita",
+          "titol": "Demana cita . Obre en una nova finestra.",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/sollicitud/desktop/pas1?tema=DVA",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-tributs/donacions/"
+        },
+        {
+          "tipus": "anullar",
+          "titol": "Anul·lar cita",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/anullar/",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-tributs/donacions/"
+        }
+      ]
+    },
+    {
+      "llengua": "ca",
+      "titol": "Cita per a assegurances sobre la vida (model 652)",
+      "url": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-tributs/assegurances-sobre-la-vida/",
+      "font": "https://atc.gencat.cat/ca/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "portal_cita",
+          "titol": "Demana cita . Obre en una nova finestra.",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/sollicitud/desktop/pas1?tema=ADV",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-tributs/assegurances-sobre-la-vida/"
+        },
+        {
+          "tipus": "anullar",
+          "titol": "Anul·lar cita",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/anullar/",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-tributs/assegurances-sobre-la-vida/"
+        }
+      ]
+    },
+    {
+      "llengua": "ca",
+      "titol": "Cita per a tràmits de l’impost sobre emissions de CO2 dels vehicles",
+      "url": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-tributs/cita-tramit-co2/",
+      "font": "https://atc.gencat.cat/ca/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "portal_cita",
+          "titol": "Demana cita",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/sollicitud/desktop/pas1?tema=CO",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-tributs/cita-tramit-co2/"
+        },
+        {
+          "tipus": "anullar",
+          "titol": "Anul·lar cita",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/anullar/",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-tributs/cita-tramit-co2/"
+        }
+      ]
+    },
+    {
+      "llengua": "ca",
+      "titol": "Cita per a la campanya de la renda",
+      "url": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-tributs/renda/",
+      "font": "https://atc.gencat.cat/ca/atencio/cita-previa/",
+      "accions": []
+    },
+    {
+      "llengua": "ca",
+      "titol": "Cita per a patrimoni",
+      "url": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-tributs/patrimoni/",
+      "font": "https://atc.gencat.cat/ca/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "anullar",
+          "titol": "Anul·lar cita",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/anullar/",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-tributs/patrimoni/"
+        }
+      ]
+    },
+    {
+      "llengua": "ca",
+      "titol": "Cita per a recaptació, embargaments o fraccionaments",
+      "url": "https://atc.gencat.cat/ca/atencio/cita-previa/recaptacio/",
+      "font": "https://atc.gencat.cat/ca/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "portal_cita",
+          "titol": "Demana cita . Obre en una nova finestra.",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/sollicitud/desktop/pas1?tema=RE",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/recaptacio/"
+        },
+        {
+          "tipus": "anullar",
+          "titol": "Anul·lar cita",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/anullar/",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/recaptacio/"
+        }
+      ]
+    },
+    {
+      "llengua": "ca",
+      "titol": "Cita per a altres tràmits",
+      "url": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-altres/",
+      "font": "https://atc.gencat.cat/ca/atencio/cita-previa/",
+      "accions": []
+    },
+    {
+      "llengua": "ca",
+      "titol": "Cita per a presentació de declaracions",
+      "url": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-altres/cita-presentacio/",
+      "font": "https://atc.gencat.cat/ca/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "portal_cita",
+          "titol": "Demana cita . Obre en una nova finestra.",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/sollicitud/desktop/pas1?tema=AATT",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-altres/cita-presentacio/"
+        },
+        {
+          "tipus": "anullar",
+          "titol": "Anul·lar cita",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/anullar/",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-altres/cita-presentacio/"
+        }
+      ]
+    },
+    {
+      "llengua": "ca",
+      "titol": "Cita per a notificacions i còpia de declaracions",
+      "url": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-altres/cita-notificacions/",
+      "font": "https://atc.gencat.cat/ca/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "portal_cita",
+          "titol": "Demana cita . Obre en una nova finestra.",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/sollicitud/desktop/pas1?tema=NTCA",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-altres/cita-notificacions/"
+        },
+        {
+          "tipus": "anullar",
+          "titol": "Anul·lar cita",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/anullar/",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-altres/cita-notificacions/"
+        }
+      ]
+    },
+    {
+      "llengua": "ca",
+      "titol": "Cita per a la Caixa General de Dipòsits delegada",
+      "url": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-altres/caixa-delegada/",
+      "font": "https://atc.gencat.cat/ca/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "portal_cita",
+          "titol": "Demana cita . Obre en una nova finestra.",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/sollicitud/desktop/pas1?tema=CGDD",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-altres/caixa-delegada/"
+        }
+      ]
+    },
+    {
+      "llengua": "ca",
+      "titol": "Informació bàsica sobre la cita i la tramitació atesa",
+      "url": "https://atc.gencat.cat/ca/atencio/cita-previa/info-basica-cita/",
+      "font": "https://atc.gencat.cat/ca/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "anullar",
+          "titol": "Anul·la la cita",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/anullar/",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/info-basica-cita/"
+        }
+      ]
+    },
+    {
+      "llengua": "ca",
+      "titol": "L'ATC us truca. Atenció telefònica o per videotrucada",
+      "url": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-telefonica/",
+      "font": "https://atc.gencat.cat/ca/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "portal_cita",
+          "titol": "Demana cita (Obre en una nova finestra.)",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/sollicitud/desktop/pas1?tema=CO",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-telefonica/"
+        },
+        {
+          "tipus": "portal_cita",
+          "titol": "Demana cita (Obre en una nova finestra.)",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/sollicitud/desktop/pas1?tema=VIE",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-telefonica/"
+        },
+        {
+          "tipus": "portal_cita",
+          "titol": "Demana cita (Obre en una nova finestra.)",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/sollicitud/desktop/pas1?tema=TPAJ",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-telefonica/"
+        },
+        {
+          "tipus": "portal_cita",
+          "titol": "Demana cita (Obre en una nova finestra.)",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/sollicitud/pas1?tema=PEPP",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-telefonica/"
+        },
+        {
+          "tipus": "portal_cita",
+          "titol": "Demana cita (Obre en una nova finestra.)",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/sollicitud/desktop/pas1?tema=DVA",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-telefonica/"
+        },
+        {
+          "tipus": "portal_cita",
+          "titol": "Demana cita (Obre en una nova finestra.)",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/sollicitud/desktop/pas1?tema=ADV",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-telefonica/"
+        }
+      ]
+    },
+    {
+      "llengua": "ca",
+      "titol": "Accés a la videoassistència",
+      "url": "https://atc.gencat.cat/ca/atencio/cita-previa/cita-telefonica/videoassistencia/",
+      "font": "https://atc.gencat.cat/ca/atencio/cita-previa/",
+      "accions": []
+    },
+    {
+      "llengua": "ca",
+      "titol": "Com anul·lar la cita",
+      "url": "https://atc.gencat.cat/ca/atencio/cita-previa/anular-cita/",
+      "font": "https://atc.gencat.cat/ca/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "anullar",
+          "titol": "Anul·la la cita",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/anullar/",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/anular-cita/"
+        },
+        {
+          "tipus": "anullar",
+          "titol": "Anul·lar la cita . Obre en una nova finestra.",
+          "url": "https://seu2.atc.gencat.cat/ca/cita-previa/anullar",
+          "font": "https://atc.gencat.cat/ca/atencio/cita-previa/anular-cita/"
+        }
+      ]
+    },
+    {
+      "llengua": "es",
+      "titol": "Cita para recibir asistencia en tributos",
+      "url": "https://atc.gencat.cat/es/atencio/cita-previa/cita-tributs/",
+      "font": "https://atc.gencat.cat/es/atencio/cita-previa/",
+      "accions": []
+    },
+    {
+      "llengua": "es",
+      "titol": "Cita para transmisiones patrimoniales y actos jurídicos documentados (modelo 600)",
+      "url": "https://atc.gencat.cat/es/atencio/cita-previa/cita-tributs/cita-itpajd/",
+      "font": "https://atc.gencat.cat/es/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "portal_cita",
+          "titol": "Pide cita . Abrir en una nueva ventana.",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/sollicitud/desktop/pas1?tema=TPAJ",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/cita-tributs/cita-itpajd/"
+        },
+        {
+          "tipus": "anullar",
+          "titol": "Anular cita",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/anullar/",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/cita-tributs/cita-itpajd/"
+        }
+      ]
+    },
+    {
+      "llengua": "es",
+      "titol": "Cita para transmisión de vehículos y embarcaciones usados (modelo 620)",
+      "url": "https://atc.gencat.cat/es/atencio/cita-previa/cita-tributs/transmissio-vehicles/",
+      "font": "https://atc.gencat.cat/es/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "portal_cita",
+          "titol": "Pide cita . Abrir en una nueva ventana.",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/sollicitud/desktop/pas1?tema=VIE",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/cita-tributs/transmissio-vehicles/"
+        },
+        {
+          "tipus": "anullar",
+          "titol": "Anular cita",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/anullar/",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/cita-tributs/transmissio-vehicles/"
+        }
+      ]
+    },
+    {
+      "llengua": "es",
+      "titol": "Cita para herencias o legados  (modelo 650)",
+      "url": "https://atc.gencat.cat/es/atencio/cita-previa/cita-tributs/herencies-i-llegats/",
+      "font": "https://atc.gencat.cat/es/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "portal_cita",
+          "titol": "Pide cita . Abrir en una nueva ventana.",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/sollicitud/desktop/pas1?tema=SUDO",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/cita-tributs/herencies-i-llegats/"
+        },
+        {
+          "tipus": "anullar",
+          "titol": "Anular cita",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/anullar/",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/cita-tributs/herencies-i-llegats/"
+        },
+        {
+          "tipus": "documentacio",
+          "titol": "Documentación a aportar a la cita previa para herencias o legados",
+          "url": "https://atc.gencat.cat/web/.content/documents/08_doc_cita_previa/documentacio_herencies_es.pdf",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/cita-tributs/herencies-i-llegats/"
+        }
+      ]
+    },
+    {
+      "llengua": "es",
+      "titol": "Cita para donaciones  (modelo 651)",
+      "url": "https://atc.gencat.cat/es/atencio/cita-previa/cita-tributs/donacions/",
+      "font": "https://atc.gencat.cat/es/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "portal_cita",
+          "titol": "Pide cita . Abrir en una nueva ventana.",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/sollicitud/desktop/pas1?tema=DVA",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/cita-tributs/donacions/"
+        },
+        {
+          "tipus": "anullar",
+          "titol": "Anular cita",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/anullar/",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/cita-tributs/donacions/"
+        }
+      ]
+    },
+    {
+      "llengua": "es",
+      "titol": "Cita para seguros sobre la vida (modelo 652)",
+      "url": "https://atc.gencat.cat/es/atencio/cita-previa/cita-tributs/assegurances-sobre-la-vida/",
+      "font": "https://atc.gencat.cat/es/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "portal_cita",
+          "titol": "Pide cita . Abrir en una nueva ventana.",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/sollicitud/desktop/pas1?tema=ADV",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/cita-tributs/assegurances-sobre-la-vida/"
+        },
+        {
+          "tipus": "anullar",
+          "titol": "Anular cita",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/anullar/",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/cita-tributs/assegurances-sobre-la-vida/"
+        }
+      ]
+    },
+    {
+      "llengua": "es",
+      "titol": "Cita para trámites del impuesto sobre emisiones de CO2 de los vehículos",
+      "url": "https://atc.gencat.cat/es/atencio/cita-previa/cita-tributs/cita-tramit-co2/",
+      "font": "https://atc.gencat.cat/es/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "portal_cita",
+          "titol": "Pide cita",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/sollicitud/desktop/pas1?tema=CO",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/cita-tributs/cita-tramit-co2/"
+        },
+        {
+          "tipus": "anullar",
+          "titol": "Anular cita",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/anullar/",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/cita-tributs/cita-tramit-co2/"
+        }
+      ]
+    },
+    {
+      "llengua": "es",
+      "titol": "Cita para la campaña de la renta",
+      "url": "https://atc.gencat.cat/es/atencio/cita-previa/cita-tributs/renda/",
+      "font": "https://atc.gencat.cat/es/atencio/cita-previa/",
+      "accions": []
+    },
+    {
+      "llengua": "es",
+      "titol": "Cita para patrimonio",
+      "url": "https://atc.gencat.cat/es/atencio/cita-previa/cita-tributs/patrimoni/",
+      "font": "https://atc.gencat.cat/es/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "anullar",
+          "titol": "Anular cita",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/anullar/",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/cita-tributs/patrimoni/"
+        }
+      ]
+    },
+    {
+      "llengua": "es",
+      "titol": "Cita para recaudación, embargos o fraccionamientos",
+      "url": "https://atc.gencat.cat/es/atencio/cita-previa/recaptacio/",
+      "font": "https://atc.gencat.cat/es/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "portal_cita",
+          "titol": "Pide cita . Abrir en una nueva ventana.",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/sollicitud/desktop/pas1?tema=RE",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/recaptacio/"
+        },
+        {
+          "tipus": "anullar",
+          "titol": "Anular cita",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/anullar/",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/recaptacio/"
+        }
+      ]
+    },
+    {
+      "llengua": "es",
+      "titol": "Cita para otros trámites",
+      "url": "https://atc.gencat.cat/es/atencio/cita-previa/cita-altres/",
+      "font": "https://atc.gencat.cat/es/atencio/cita-previa/",
+      "accions": []
+    },
+    {
+      "llengua": "es",
+      "titol": "Cita para presentación de declaraciones",
+      "url": "https://atc.gencat.cat/es/atencio/cita-previa/cita-altres/cita-presentacio/",
+      "font": "https://atc.gencat.cat/es/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "portal_cita",
+          "titol": "Pide cita . Abrir en una nueva ventana.",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/sollicitud/desktop/pas1?tema=AATT",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/cita-altres/cita-presentacio/"
+        },
+        {
+          "tipus": "anullar",
+          "titol": "Anular cita",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/anullar/",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/cita-altres/cita-presentacio/"
+        }
+      ]
+    },
+    {
+      "llengua": "es",
+      "titol": "Cita para notificaciones y copia de declaraciones",
+      "url": "https://atc.gencat.cat/es/atencio/cita-previa/cita-altres/cita-notificacions/",
+      "font": "https://atc.gencat.cat/es/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "portal_cita",
+          "titol": "Pide cita . Abrir en una nueva ventana.",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/sollicitud/desktop/pas1?tema=NTCA",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/cita-altres/cita-notificacions/"
+        },
+        {
+          "tipus": "anullar",
+          "titol": "Anular cita",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/anullar/",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/cita-altres/cita-notificacions/"
+        }
+      ]
+    },
+    {
+      "llengua": "es",
+      "titol": "Cita para la Caja General de Depósitos delegada",
+      "url": "https://atc.gencat.cat/es/atencio/cita-previa/cita-altres/caixa-delegada/",
+      "font": "https://atc.gencat.cat/es/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "portal_cita",
+          "titol": "Pide cita . Abrir en una nueva ventana.",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/sollicitud/desktop/pas1?tema=CGDD",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/cita-altres/caixa-delegada/"
+        }
+      ]
+    },
+    {
+      "llengua": "es",
+      "titol": "Información bàsica sobre la cita y la tramitación atendida",
+      "url": "https://atc.gencat.cat/es/atencio/cita-previa/info-basica-cita/",
+      "font": "https://atc.gencat.cat/es/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "anullar",
+          "titol": "Anula la cita",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/anullar/desktop/pas1",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/info-basica-cita/"
+        }
+      ]
+    },
+    {
+      "llengua": "es",
+      "titol": "L'ATC us truca. Atención telefónica o por videollamada",
+      "url": "https://atc.gencat.cat/es/atencio/cita-previa/cita-telefonica/",
+      "font": "https://atc.gencat.cat/es/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "portal_cita",
+          "titol": "Pide cita (Abrir en una nueva ventana.)",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/sollicitud/desktop/pas1?tema=CO",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/cita-telefonica/"
+        },
+        {
+          "tipus": "portal_cita",
+          "titol": "Pide cita (Abrir en una nueva ventana.)",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/sollicitud/desktop/pas1?tema=VIE",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/cita-telefonica/"
+        },
+        {
+          "tipus": "portal_cita",
+          "titol": "Pide cita (Abrir en una nueva ventana.)",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/sollicitud/desktop/pas1?tema=TPAJ",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/cita-telefonica/"
+        },
+        {
+          "tipus": "portal_cita",
+          "titol": "Pide cita (Abrir en una nueva ventana.)",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/sollicitud/pas1?tema=PEPP",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/cita-telefonica/"
+        },
+        {
+          "tipus": "portal_cita",
+          "titol": "Pide cita (Abrir en una nueva ventana.)",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/sollicitud/desktop/pas1?tema=DVA",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/cita-telefonica/"
+        },
+        {
+          "tipus": "portal_cita",
+          "titol": "Pide cita (Abrir en una nueva ventana.)",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/sollicitud/desktop/pas1?tema=ADV",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/cita-telefonica/"
+        }
+      ]
+    },
+    {
+      "llengua": "es",
+      "titol": "Acceso a la videoasistencia",
+      "url": "https://atc.gencat.cat/es/atencio/cita-previa/cita-telefonica/videoassistencia/",
+      "font": "https://atc.gencat.cat/es/atencio/cita-previa/",
+      "accions": []
+    },
+    {
+      "llengua": "es",
+      "titol": "Cómo anular la cita",
+      "url": "https://atc.gencat.cat/es/atencio/cita-previa/anular-cita/",
+      "font": "https://atc.gencat.cat/es/atencio/cita-previa/",
+      "accions": [
+        {
+          "tipus": "anullar",
+          "titol": "Anula la cita",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/anullar/desktop/pas1",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/anular-cita/"
+        },
+        {
+          "tipus": "anullar",
+          "titol": "Anular la cita . Abrir en una nueva ventana.",
+          "url": "https://seu2.atc.gencat.cat/es/cita-previa/anullar",
+          "font": "https://atc.gencat.cat/es/atencio/cita-previa/anular-cita/"
+        }
+      ]
+    }
+  ]
+}

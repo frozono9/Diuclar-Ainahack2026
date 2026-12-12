@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>diuclar: les trucades</title>
+<link rel="icon" type="image/svg+xml" href="web/diuclar.svg">
+<link rel="stylesheet" href="web/gencat.css">
+<style>
+  /* The operator's screen: on the left a flat tray, one line per call and no boxes: what needs a person («Et
+     necessiten», first come first served, nothing jumps), then what Diuclar is handling, and the last resolved ones on
+     demand; on the right, the selected call live, on the same screen (consola.html?incrustat=1). docs/design.md. */
+  html, body { margin: 0; height: 100%; background: var(--page); color: var(--ink); overflow: hidden; }
+  body { font: 400 1rem/1.5 var(--font); -webkit-font-smoothing: antialiased; display: grid; grid-template-rows: auto minmax(0, 1fr); }
+  .user { margin-left: auto; }
+  .user img { width: 2.9rem; height: 2.9rem; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 1px var(--line); }
+  main { display: grid; grid-template-columns: 30rem minmax(0, 1fr); min-height: 0; }
+
+  /* ---------------------------------------------------------------- left: a flat tray, like a mail inbox */
+  #side { display: flex; flex-direction: column; overflow-y: auto; padding-top: 1.5rem; background: var(--surface);
+          box-shadow: 1px 0 0 var(--line); scrollbar-width: thin; }
+  h1 { margin: 0; padding: 0 1.6rem; font: 700 1.6rem/1.2 var(--font); letter-spacing: -.03em; }
+  .lede { margin: .3rem 0 2rem; padding: 0 1.6rem; color: var(--muted); font-size: 1.05rem; }
+  h2 { display: flex; align-items: baseline; justify-content: space-between; margin: 0; padding: 0 1.6rem .7rem;
+       font: 700 1.1rem/1.3 var(--font); }
+  h2 .n { font: 400 1.1rem/1 var(--font); color: var(--muted); }
+  h2.red .n { font-weight: 700; color: var(--red); }
+  h2.on { margin-top: 2rem; }
+  .list { border-bottom: 1px solid var(--line); }
+  .row { display: grid; grid-template-columns: .6rem minmax(0, 1fr) auto; gap: 1rem; align-items: center;
+         width: 100%; text-align: left; color: inherit; background: transparent; border: 0;
+         padding: .8rem 1.6rem; border-top: 1px solid var(--line); cursor: pointer; }
+  .row.new { animation: in .3s ease-out; }  /* only a call that just arrived: moving the others must not replay it */
+  @keyframes in { from { opacity: 0; } }
+  .row:hover { background: var(--hover); }
+  .row.sel { background: var(--hover); box-shadow: inset 3px 0 var(--ink); }
+  .row b { display: block; font: 600 1.1rem/1.35 var(--font); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .row small { display: block; font-size: .95rem; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .row time { font: 500 .95rem/1 var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+  .row.atencio time { color: var(--red); font-weight: 600; }
+  .row.operador time { color: var(--warn); font-weight: 600; }
+  .row.quiet b { font-weight: 400; }
+  .row.quiet b.none { color: var(--muted); font-style: italic; }
+  .row.just { background: var(--ok-bg); }
+  .row.resolta b { color: var(--muted); }
+  .row.resolta .dot { background: var(--line); }
+  .row.resolta.just .dot { background: var(--ok); }
+  .dot { width: .6rem; height: .6rem; border-radius: 50%; background: var(--ok); }
+  .atencio .dot { background: var(--err); box-shadow: 0 0 0 .25rem rgba(221,4,4,.15); }
+  .atencio.penjada .dot { background: transparent; box-shadow: inset 0 0 0 2px var(--err); }
+  .operador .dot { background: var(--warn); box-shadow: 0 0 0 .25rem rgba(188,80,0,.15); }
+  .empty { padding: .8rem 1.6rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 1rem; }
+  .empty.calm { color: var(--ok); font-weight: 600; }
+  .empty.calm span { color: var(--muted); font-weight: 400; }
+  #foot { display: flex; justify-content: space-between; gap: 1rem; padding: .9rem 1.6rem 6rem; color: var(--muted); font-size: .95rem; }
+  #foot button { border: 0; background: none; padding: 0; font: inherit; color: var(--muted); cursor: pointer; }
+  #foot button:hover { color: var(--ink); text-decoration: underline; }
+  #foot button[hidden] { display: none; }
+  #done-wrap[hidden] { display: none; }
+  h2.done { margin-top: 2rem; }
+
+  /* ---------------------------------------------------------------- right: the selected call */
+  #pane { position: relative; min-width: 0; }
+  #frame { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: var(--page); }
+  #pick { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .6rem;
+          color: var(--muted); text-align: center; padding: 2rem; }
+  #pick .wordmark { font-size: 3.4rem; color: var(--ink); opacity: .9; margin-bottom: .6rem; }
+  #pick b { font: 600 1.5rem/1.3 var(--font); color: var(--ink); }
+  #pick span { font-size: 1.2rem; }
+  :root { --check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4.5 12.5 5 5 10-11'/%3E%3C/svg%3E"); }
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="consola"><span class="wordmark">diuclar<i class="colon"></i></span><span class="sep"></span>
+    <span class="title">Consola de l'operador<small>Atenció ciutadana 012</small></span></a>
+  <div class="user"><i id="initial" aria-hidden="true">M</i><span id="who">Manel</span></div>
+</header>
+<main>
+  <aside id="side">
+    <h1 id="hello" tabindex="-1">Bon dia</h1>
+    <p class="lede">Totes les trucades, en un sol lloc.</p>
+    <h2 class="red">Et necessiten<span class="n" id="n-queue"></span></h2>
+    <div class="list" id="queue" aria-live="polite"></div>
+    <h2 class="on" id="h-on">Diuclar està atenent<span class="n" id="n-on"></span></h2>
+    <div class="list" id="on-list"></div>
+    <div id="done-wrap" hidden>
+      <h2 class="done">Les últimes resoltes<span class="n" id="n-done"></span></h2>
+      <div class="list" id="done-list"></div>
+    </div>
+    <div id="foot"><span id="s-done">Encara no n'ha resolt cap</span><button id="t-done" type="button" hidden>Veure-les ›</button></div>
+  </aside>
+  <section id="pane">
+    <div id="pick"><span class="wordmark">diuclar<i class="colon"></i></span><b id="pick-title">Tria una trucada</b>
+      <span id="pick-text">Quan en triïs una a l'esquerra, la veuràs aquí.</span></div>
+    <iframe id="frame" title="La trucada" allow="microphone; autoplay" hidden></iframe>
+  </section>
+</main>
+
+<script type="module">
+import { base } from "./web/linia.js";
+const $ = (id) => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const mmss = (s) => { s = Math.max(0, Math.floor(s || 0)); return `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`; };
+const DONE_ON_BOARD = 6;  // the last calls that ended (consola.DONE_ON_BOARD)
+const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
+const params = new URLSearchParams(location.search);
+
+// ---------------------------------------------------------------- who is on duty (the login will set it; ?nom= for now)
+const PHOTOS = { manel: "web/manel.jpg" };  // StockSnap, CC0 (docs/design.md)
+let name = params.get("nom");
+try { if (name) localStorage.setItem("diuclar-operador", name); else name = localStorage.getItem("diuclar-operador") || localStorage.getItem("digui-operador"); } catch (e) { /* private mode */ }
+name = name?.trim() || "Manel";
+// the greeting goes by the time in Catalonia, whatever the laptop's clock says, and changes while the page is open
+const hourHere = () => Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Madrid", hour: "numeric", hourCycle: "h23" }).format(new Date()));
+function greet() {
+  const h = hourHere();
+  $("hello").textContent = `${h >= 6 && h < 14 ? "Bon dia" : h >= 14 && h < 21 ? "Bona tarda" : "Bona nit"}, ${name}`;
+}
+greet(); setInterval(greet, 60000);
+$("who").textContent = name; $("initial").textContent = name.trim()[0].toUpperCase();
+const photo = PHOTOS[name.trim().toLowerCase()];
+if (photo) $("initial").replaceWith(Object.assign(el("img"), { src: photo, alt: "" }));
+
+// ---------------------------------------------------------------- the last resolved ones: shown on demand, remembered
+function showDone(on) {
+  $("done-wrap").hidden = !on; $("t-done").textContent = on ? "Amaga-les" : "Veure-les ›";
+  try { localStorage.setItem("diuclar-resoltes", on ? "1" : ""); } catch (e) { /* private mode */ }
+}
+let doneOpen = false; try { doneOpen = !!localStorage.getItem("diuclar-resoltes"); } catch (e) { /* private mode */ }
+showDone(doneOpen);
+$("t-done").onclick = () => showDone($("done-wrap").hidden);
+
+// ---------------------------------------------------------------- the calls
+const calls = new Map();  // id -> { data, at (clock origin), waitAt (waiting origin), since, flagged, done, just }
+let resolved = 0, seq = 0, selected = params.get("seleccionada");
+
+const mine = (d) => d.estat === "atencio" || d.estat === "operador";
+const title = (d) => d.tramit || d.motiu || (d.en_curs ? "Escoltant què necessita…" : "Sense tràmit");
+
+function row(c, quiet) {  // one call, one line: dot, what it is (and, if it needs you, why), time
+  const d = c.data, hung = d.estat === "atencio" && !d.en_curs;
+  const n = el("button", `row ${d.estat}${hung ? " penjada" : ""}${quiet ? " quiet" : ""}${c.just ? " just" : ""}${selected === d.id ? " sel" : ""}`);
+  n.dataset.id = d.id;
+  const t = title(d), text = el("span");
+  text.append(Object.assign(el("b", d.tramit || d.motiu ? "" : "none", t), { title: t }));
+  if (!quiet) {
+    const why = d.estat === "operador" ? "Amb tu" : hung ? "Ha penjat · per revisar"
+      : d.tramit && d.motiu ? d.motiu : "En línia · espera";
+    text.append(Object.assign(el("small", null, why), { title: why }));
+  }
+  n.append(el("i", "dot"), text, el("time", d.estat === "atencio" ? "wait" : "dur"));
+  // a hung-up call is only to look at: opening it is reviewing it. A live one opens on the right, with «Atén la trucada».
+  n.onclick = () => (hung ? attend(d.id) : select(d.id));
+  n.title = hung ? "Revisa la trucada" : "";
+  return n;
+}
+const item = (c) => row(c, false), mini = (c) => row(c, true);
+
+// Puts the calls' nodes in `box` touching only what changed: a node rebuilt under the pointer would lose the click.
+function sync(box, list, make, sig, empty) {
+  if (!list.length) {
+    if (box.firstElementChild?.dataset.empty !== empty) {
+      const e = el("div", "empty"); e.dataset.empty = empty;
+      if (empty === "calm") { e.classList.add("calm"); e.append("Tot en ordre. ", el("span", null, "Diuclar porta totes les trucades.")); }
+      else e.textContent = empty;
+      box.replaceChildren(e);
+    }
+    return;
+  }
+  const cur = [...box.children], old = new Map(cur.filter((n) => n.dataset.id).map((n) => [n.dataset.id, n]));
+  const nodes = list.map((c) => {
+    const s = sig(c), was = old.get(c.data.id);
+    if (was && was.dataset.sig === s) return was;
+    const n = make(c); n.dataset.sig = s;
+    if (!was && old.size) { n.classList.add("new"); setTimeout(() => n.classList.remove("new"), 400); }
+    return n;
+  });
+  if (cur.length === nodes.length && cur.every((n, i) => n.dataset.id === nodes[i].dataset.id))
+    nodes.forEach((n, i) => { if (cur[i] !== n) box.replaceChild(n, cur[i]); });
+  else box.replaceChildren(...nodes);
+}
+
+function tick() {
+  const now = performance.now();
+  for (const n of document.querySelectorAll("[data-id]")) {
+    const c = calls.get(n.dataset.id); if (!c) continue;
+    const d = c.data, dur = n.querySelector(".dur"), wait = n.querySelector(".wait");
+    if (dur) dur.textContent = mmss(d.en_curs ? (now - c.at) / 1000 : d.s);
+    if (wait) wait.textContent = mmss(d.en_curs ? (now - c.waitAt) / 1000 : d.espera);
+  }
+}
+setInterval(tick, 500);
+
+function render() {
+  const focused = document.activeElement?.closest(".row")?.dataset.id;
+  const all = [...calls.values()];
+  // the queue: the operator's own call first, then the red ones in the order they started to wait; nothing jumps
+  const queue = all.filter((c) => mine(c.data)).sort((a, b) =>
+    (a.data.estat === "operador" ? 0 : 1) - (b.data.estat === "operador" ? 0 : 1) || a.flagged - b.flagged);
+  const on = all.filter((c) => !mine(c.data) && (c.data.en_curs || c.just)).sort((a, b) => a.since - b.since);
+  const done = all.filter((c) => !mine(c.data) && !c.data.en_curs && !c.just).sort((a, b) => b.done - a.done);
+  for (const c of done.slice(DONE_ON_BOARD)) calls.delete(c.data.id);
+
+  const sig = (c) => `${c.data.estat}|${c.data.en_curs}|${title(c.data)}|${c.data.motiu}|${c.data.revisada}|${c.just}`;
+  sync($("queue"), queue, item, sig, "calm");
+  sync($("on-list"), on, mini, sig, "Cap ara mateix.");
+  const shown = done.slice(0, DONE_ON_BOARD);
+  sync($("done-list"), shown, mini, sig, "Cap encara.");
+  if (focused && document.activeElement === document.body) {
+    const row = document.querySelector(`.row[data-id="${CSS.escape(focused)}"]`);
+    (row?.offsetWidth ? row : $("hello")).focus({ preventScroll: true });
+  }
+  const red = queue.filter((c) => c.data.estat === "atencio").length;
+  $("n-queue").textContent = queue.length || "";
+  $("n-on").textContent = on.filter((c) => c.data.en_curs).length || "";
+  $("n-done").textContent = shown.length || "";
+  $("s-done").textContent = resolved ? `${plural(resolved, "resolta", "resoltes")} per Diuclar` : "Encara no n'ha resolt cap";
+  $("t-done").hidden = !shown.length;
+  $("pick-title").textContent = red ? `${plural(red, "trucada et necessita", "trucades et necessiten")}` : "Tria una trucada";
+  document.title = red ? `(${red}) diuclar: les trucades` : "diuclar: les trucades";
+  tick();
+}
+
+// ---------------------------------------------------------------- the right pane
+function select(id) {
+  if (id === selected && !$("frame").hidden) return;
+  selected = id;
+  const url = new URL(location.href); url.searchParams.set("seleccionada", id); history.replaceState(null, "", url);
+  $("frame").src = `consola?trucada=${encodeURIComponent(id)}&incrustat=1${calls.get(id)?.data.estat === "atencio" ? "&atencio=1" : ""}`;
+  $("frame").hidden = false; $("pick").hidden = true;
+  for (const n of document.querySelectorAll("[data-id]")) n.classList.toggle("sel", n.dataset.id === id);
+}
+
+async function attend(id) {  // Only a hung-up call can be reviewed from the tray.
+  await fetch(`${base()}consola/aten?trucada=${encodeURIComponent(id)}`, { method: "POST" }).catch(() => null);
+  select(id);
+}
+if (selected) select(selected);
+
+// ---------------------------------------------------------------- the feed
+function upsert(d, live = true) {
+  let c = calls.get(d.id);
+  if (!c) { c = { since: seq++, flagged: seq, done: 0 }; calls.set(d.id, c); }
+  const was = c.data && c.data.estat;
+  c.data = d;
+  c.at = performance.now() - d.s * 1000;
+  if (d.espera != null) c.waitAt = performance.now() - d.espera * 1000;
+  if (d.estat === "atencio" && was !== "atencio") c.flagged = c.waitAt;
+  if (d.estat === "resolta" && was !== "resolta") {
+    c.done = seq++;
+    if (live && was && !d.revisada) {
+      c.just = true;  // a moment among the ones Diuclar is handling, in green, then down to the ended ones
+      setTimeout(() => { c.just = false; render(); }, 2500);
+    }
+  }
+}
+const feed = new EventSource(`${base()}consola/trucades/events`);
+feed.onmessage = (e) => {
+  const ev = JSON.parse(e.data);
+  if (ev.resoltes != null) resolved = ev.resoltes;
+  if (ev.trucades) {  // first message of every connection: the board as the server has it now
+    calls.clear();
+    for (const d of ev.trucades) upsert(d, false);
+  } else if (ev.trucada) upsert(ev.trucada);
+  render();
+};
+render();
+</script>
+</body>
+</html>

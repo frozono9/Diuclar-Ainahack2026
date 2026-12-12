@@ -1,0 +1,83 @@
+{
+  "id": "8624",
+  "titol": {"ca": "Títol de família nombrosa", "es": "Título de familia numerosa"},
+  "font": {"dataset": "mpt8-vn6c", "data_snapshot": "2026-11-26", "idioma": ["ca", "es"]},
+  "modalitat": 1,
+  "prefix_registre": "FN",
+  "oficina_tipus": "oac",
+  "canal_real": {
+    "ca": "Sol·licitud en línia a ovt.gencat.cat (servei FAM001SOLC) amb idCAT Mòbil o certificat digital, o a una oficina d'atenció ciutadana amb cita prèvia (012)",
+    "es": "Solicitud en línea en ovt.gencat.cat (servicio FAM001SOLC) con idCAT Mòbil o certificado digital, o en una oficina de atención ciudadana con cita previa (012)"
+  },
+  "termini_resolucio": {
+    "mesos": 6,
+    "text": {
+      "ca": "Per internet, rebràs un avís per correu electrònic o SMS entre 30 i 40 dies després. El termini màxim de resposta és de 6 mesos.",
+      "es": "Por internet, recibirás un aviso por correo electrónico o SMS entre 30 y 40 días después. El plazo máximo de respuesta es de 6 meses."
+    },
+    "font_camp": "pas_descripcio[3]"
+  },
+  "silenci_fitxa": [
+    {
+      "sentit": "positiu",
+      "aplica": {"ca": "Títol de família nombrosa", "es": "Título de familia numerosa"},
+      "text": {
+        "ca": "Si en un màxim de 6 mesos no has rebut cap resposta, pots considerar que la sol·licitud s'ha acceptat.",
+        "es": "Si en un máximo de 6 meses no has recibido ninguna respuesta, puedes considerar que la solicitud se ha aceptado."
+      },
+      "font_camp": "pas_descripcio[3]"
+    }
+  ],
+  "requisits": [
+    {"id": "tres_fills", "text": {"ca": "Una o dues persones progenitores amb 3 o més fills, en comú o no.", "es": "Una o dos personas progenitoras con 3 o más hijos, en común o no."}, "font_camp": "modalitat_requisits"},
+    {"id": "separats", "text": {"ca": "Persones separades o divorciades amb 3 o més fills, encara que visquin en domicilis diferents, si en depenen econòmicament.", "es": "Personas separadas o divorciadas con 3 o más hijos, aunque vivan en domicilios distintos, si dependen económicamente de ellas."},
+     "excepcio": {"ca": "Per incloure fills que no conviuen amb tu cal la resolució judicial o el conveni regulador amb la pensió d'aliments i els 6 últims rebuts de pagament.", "es": "Para incluir hijos que no conviven contigo hace falta la resolución judicial o el convenio regulador con la pensión de alimentos y los 6 últimos recibos de pago."},
+     "font_camp": "modalitat_requisits"},
+    {"id": "dos_fills", "text": {"ca": "Amb 2 fills també hi tens dret si l'altre progenitor ha mort; si almenys un fill té una discapacitat del 33% o més o està incapacitat per treballar; si tots dos progenitors tenen una discapacitat del 33% o més, o un del 65% o més, o tots dos estan incapacitats per treballar; o si ets l'única persona progenitora i tens una discapacitat del 65% o més o estàs incapacitada per treballar.", "es": "Con 2 hijos también tienes derecho si el otro progenitor ha fallecido; si al menos un hijo tiene una discapacidad del 33% o más o está incapacitado para trabajar; si ambos progenitores tienen una discapacidad del 33% o más, o uno del 65% o más, o ambos están incapacitados para trabajar; o si eres la única persona progenitora y tienes una discapacidad del 65% o más o estás incapacitada para trabajar."}, "font_camp": "modalitat_requisits"},
+    {"id": "orfes", "text": {"ca": "Dos o més germans orfes de pare i mare que convisquin amb la persona tutora o acollidora sense dependre'n econòmicament, o tres o més germans orfes majors de 18 anys que convisquin i depenguin econòmicament entre ells (dos si un té una discapacitat reconeguda).", "es": "Dos o más hermanos huérfanos de padre y madre que convivan con la persona tutora o acogedora sin depender económicamente de ella, o tres o más hermanos huérfanos mayores de 18 años que convivan y dependan económicamente entre ellos (dos si uno tiene una discapacidad reconocida)."}, "font_camp": "modalitat_requisits"},
+    {"id": "residencia", "text": {"ca": "Tots els membres de la família que donen dret al títol han de residir legalment a Espanya.", "es": "Todos los miembros de la familia que dan derecho al título deben residir legalmente en España."}, "font_camp": "modalitat_requisits"},
+    {"id": "un_sol_titol", "text": {"ca": "No es pot estar en dos títols alhora: en cas de separació o divorci, els fills han de constar en un sol títol.", "es": "No se puede estar en dos títulos a la vez: en caso de separación o divorcio, los hijos deben constar en un solo título."}, "font_camp": "modalitat_requisits"},
+    {"id": "edat_fills", "text": {"ca": "Els fills han de tenir menys de 21 anys, fins a 25 si estudien, i no hi ha límit d'edat si tenen una discapacitat del 33% o més.", "es": "Los hijos deben tener menos de 21 años, hasta 25 si estudian, y no hay límite de edad si tienen una discapacidad del 33% o más."}, "font_camp": "modalitat_requisits"},
+    {"id": "convivencia", "text": {"ca": "Els fills han de conviure amb tu i dependre econòmicament de tu. Una separació temporal de dos anys o menys, per estudis, feina o tractament mèdic, no trenca la convivència.", "es": "Los hijos deben convivir contigo y depender económicamente de ti. Una separación temporal de dos años o menos, por estudios, trabajo o tratamiento médico, no rompe la convivencia."}, "font_camp": "modalitat_requisits"},
+    {"id": "dependencia", "text": {"ca": "Els fills de 21 a 25 anys en depenen econòmicament si els seus ingressos anuals no superen els 8.400 EUR (IPREM de 2025).", "es": "Los hijos de 21 a 25 años dependen económicamente si sus ingresos anuales no superan los 8.400 EUR (IPREM de 2025)."}, "font_camp": "modalitat_requisits"}
+  ],
+  "documents": [
+    {"id": "dni_nie_membres", "obligatori": true, "text": {"ca": "DNI o NIE de tots els membres de la família. Els fills menors de 14 anys sense DNI o NIE s'identifiquen amb la targeta sanitària (TSI).", "es": "DNI o NIE de todos los miembros de la familia. Los hijos menores de 14 años sin DNI o NIE se identifican con la tarjeta sanitaria (TSI)."}, "font_camp": "modalitat_documentacio"},
+    {"id": "llibre_familia", "obligatori": false, "condicio": {"ca": "Per als fills biològics.", "es": "Para los hijos biológicos."}, "text": {"ca": "Llibre de família o certificat literal de naixement de cada fill.", "es": "Libro de familia o certificado literal de nacimiento de cada hijo."}, "font_camp": "modalitat_documentacio"},
+    {"id": "adopcio", "obligatori": false, "condicio": {"ca": "Per als fills adoptats que no constin al llibre de família.", "es": "Para los hijos adoptados que no consten en el libro de familia."}, "text": {"ca": "Sentència, acta notarial o resolució administrativa de l'adopció.", "es": "Sentencia, acta notarial o resolución administrativa de la adopción."}, "font_camp": "modalitat_documentacio"},
+    {"id": "tutela_acolliment", "obligatori": false, "condicio": {"ca": "Per als menors tutelats o acollits.", "es": "Para los menores tutelados o acogidos."}, "text": {"ca": "Resolució judicial de tutela o resolució administrativa d'acolliment familiar.", "es": "Resolución judicial de tutela o resolución administrativa de acogimiento familiar."}, "font_camp": "modalitat_documentacio"},
+    {"id": "estudis_21_25", "obligatori": false, "condicio": {"ca": "Per als fills d'entre 21 i 25 anys que estudiïn. El certificat de renda, només si no autoritzes la consulta de dades.", "es": "Para los hijos de entre 21 y 25 años que estudien. El certificado de renta, solo si no autorizas la consulta de datos."}, "text": {"ca": "Certificat o matrícula d'estudis de l'any en curs, i certificat de renda o justificant de dades fiscals de l'últim exercici.", "es": "Certificado o matrícula de estudios del año en curso, y certificado de renta o justificante de datos fiscales del último ejercicio."}, "font_camp": "modalitat_documentacio"},
+    {"id": "discapacitat_fills", "obligatori": false, "condicio": {"ca": "Per als fills amb discapacitat, si el grau és reconegut fora de Catalunya o no autoritzes la consulta.", "es": "Para los hijos con discapacidad, si el grado está reconocido fuera de Catalunya o no autorizas la consulta."}, "text": {"ca": "Certificat del grau de discapacitat.", "es": "Certificado del grado de discapacidad."}, "font_camp": "modalitat_documentacio"},
+    {"id": "certificat_convivencia", "obligatori": false, "condicio": {"ca": "Només si no autoritzes el Departament a consultar les dades.", "es": "Solo si no autorizas al Departamento a consultar los datos."}, "text": {"ca": "Certificat de convivència de la família a la data de la sol·licitud.", "es": "Certificado de convivencia de la familia en la fecha de la solicitud."}, "font_camp": "modalitat_documentacio"},
+    {"id": "historic_convivencia", "obligatori": false, "condicio": {"ca": "Per a parelles estables amb fills no comuns, si no autoritzes la consulta de dades.", "es": "Para parejas estables con hijos no comunes, si no autorizas la consulta de datos."}, "text": {"ca": "Certificat de l'històric de convivència dels últims dos anys o acta notarial.", "es": "Certificado del histórico de convivencia de los últimos dos años o acta notarial."}, "font_camp": "modalitat_documentacio"},
+    {"id": "discapacitat_sollicitant", "obligatori": false, "condicio": {"ca": "Si el grau és reconegut fora de Catalunya o no autoritzes la consulta.", "es": "Si el grado está reconocido fuera de Catalunya o no autorizas la consulta."}, "text": {"ca": "Certificat del grau de discapacitat del sol·licitant.", "es": "Certificado del grado de discapacidad del solicitante."}, "font_camp": "modalitat_documentacio"},
+    {"id": "custodia_pensio", "obligatori": false, "condicio": {"ca": "En cas de separació o divorci.", "es": "En caso de separación o divorcio."}, "text": {"ca": "Resolució judicial, conveni regulador o acta de mediació ratificats judicialment sobre la guarda i custòdia o la pensió d'aliments.", "es": "Resolución judicial, convenio regulador o acta de mediación ratificados judicialmente sobre la guarda y custodia o la pensión de alimentos."}, "font_camp": "modalitat_documentacio"},
+    {"id": "rebuts_pensio", "obligatori": false, "condicio": {"ca": "Si una resolució judicial t'obliga a pagar la pensió d'aliments.", "es": "Si una resolución judicial te obliga a pagar la pensión de alimentos."}, "text": {"ca": "Els 6 últims rebuts bancaris del pagament de la pensió d'aliments.", "es": "Los 6 últimos recibos bancarios del pago de la pensión de alimentos."}, "font_camp": "modalitat_documentacio"}
+  ],
+  "formulari": [
+    {"camp": "nom", "tipus": "text", "obligatori": true, "etiqueta": {"ca": "Nom", "es": "Nombre"}, "font_camp": "modalitat_documentacio"},
+    {"camp": "cognoms", "tipus": "text", "obligatori": true, "etiqueta": {"ca": "Cognoms", "es": "Apellidos"}, "font_camp": "modalitat_documentacio"},
+    {"camp": "dni_nie", "tipus": "dni_nie", "obligatori": true, "etiqueta": {"ca": "DNI o NIE del sol·licitant", "es": "DNI o NIE del solicitante"}, "font_camp": "modalitat_documentacio"},
+    {"camp": "telefon", "tipus": "phone", "obligatori": true, "etiqueta": {"ca": "Telèfon per rebre l'avís per SMS", "es": "Teléfono para recibir el aviso por SMS"}, "font_camp": "pas_descripcio[3]"},
+    {"camp": "adreca", "tipus": "text", "obligatori": true, "etiqueta": {"ca": "Adreça", "es": "Dirección"}, "font_camp": "modalitat_requisits"},
+    {"camp": "codi_postal", "tipus": "postal_code", "obligatori": true, "etiqueta": {"ca": "Codi postal", "es": "Código postal"}, "font_camp": "modalitat_requisits"},
+    {"camp": "municipi", "tipus": "text", "obligatori": true, "etiqueta": {"ca": "Municipi", "es": "Municipio"}, "font_camp": "modalitat_requisits"},
+    {"camp": "nombre_fills", "tipus": "int", "obligatori": true, "min": 2, "max": 30,
+     "avis_igual": {"valor": 2, "text": {"ca": "Amb 2 fills només hi tens dret en els casos especials: discapacitat, orfandat o mort de l'altre progenitor.", "es": "Con 2 hijos solo tienes derecho en los casos especiales: discapacidad, orfandad o fallecimiento del otro progenitor."}},
+     "etiqueta": {"ca": "Nombre de fills a càrrec", "es": "Número de hijos a cargo"}, "font_camp": "modalitat_requisits"},
+    {"camp": "situacio_familiar", "tipus": "enum", "obligatori": true,
+     "valors": ["progenitors_amb_fills", "separats_o_divorciats", "dos_fills_amb_discapacitat", "dos_fills_progenitor_mort", "progenitors_amb_discapacitat", "germans_orfes"],
+     "requereix_minim": {"valors": ["progenitors_amb_fills", "separats_o_divorciats"], "camp": "nombre_fills", "minim": 3,
+       "text": {"ca": "En aquesta situació cal tenir 3 fills o més.", "es": "En esta situación hay que tener 3 hijos o más."}},
+     "etiqueta": {"ca": "Situació familiar", "es": "Situación familiar"}, "font_camp": "modalitat_requisits"},
+    {"camp": "fills_amb_discapacitat", "tipus": "int", "obligatori": false, "min": 0, "max": 30, "etiqueta": {"ca": "Fills amb discapacitat del 33% o més", "es": "Hijos con discapacidad del 33% o más"}, "font_camp": "modalitat_documentacio"},
+    {"camp": "autoritza_consulta", "tipus": "enum", "valors": ["si", "no"], "obligatori": true,
+     "avis_valors": {"valors": ["no"], "text": {"ca": "Si no autoritzes la consulta, hauràs d'aportar el certificat de convivència i els altres certificats.", "es": "Si no autorizas la consulta, tendrás que aportar el certificado de convivencia y los demás certificados."}},
+     "etiqueta": {"ca": "Autoritzes el Departament a consultar les teves dades?", "es": "¿Autorizas al Departamento a consultar tus datos?"}, "font_camp": "modalitat_documentacio"}
+  ],
+  "propers_passos": [
+    {"ca": "En 30 a 40 dies rebràs un avís per correu electrònic o SMS i podràs descarregar la resolució.", "es": "En 30 a 40 días recibirás un aviso por correo electrónico o SMS y podrás descargar la resolución."},
+    {"ca": "Si te'l reconeixen, descarrega els carnets a La meva Cartera.", "es": "Si te lo reconocen, descarga los carnés en La meva Cartera."},
+    {"ca": "Pots consultar l'estat a l'Àrea privada, a Estat de les meves gestions o al 012 amb el número de registre i el DNI.", "es": "Puedes consultar el estado en el Área privada, en Estado de mis gestiones o en el 012 con el número de registro y el DNI."}
+  ]
+}

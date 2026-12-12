@@ -1,0 +1,16 @@
+{
+  "Sant Just Desvern": {
+    "checked_at": "2026-11-26T10:12:11.148284+01:00",
+    "calls": [
+      {
+        "titol": "Convocatòria per a l'adjudicació de 3 habitatges en lloguer amb protecció oficial de gestió pública i formalització d'una llista de reserva",
+        "url": "https://promunsa.cat/convocatoria-adjudicacio-3-habitatges-lloguer-hpo-2026/",
+        "limit_inscripcio": "2026-12-09",
+        "limit_publicat": "9 de desembre de 2026",
+        "requereix_registre": true,
+        "url_tramitar": "https://seu-e.cat/ca/web/promunsa/tramits-i-gestions",
+        "formulari": "https://promunsa.cat/wp-content/uploads/2026/11/PRO-Annex-2-Sollicitud-HPO-Lloguer-09112026.pdf"
+      }
+    ]
+  }
+}

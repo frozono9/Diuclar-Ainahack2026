@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- diuclar: reduced to «d:» for the favicon (docs/design.md, «Marca»): white on #333, the lower dot red -->
+  <rect width="64" height="64" rx="12" fill="#333"/>
+  <circle cx="23" cy="38.5" r="10.5" fill="none" stroke="#fff" stroke-width="7.5"/>
+  <rect x="30" y="11" width="7.5" height="38.5" fill="#fff"/>
+  <circle cx="48" cy="29" r="4.6" fill="#fff"/>
+  <circle cx="48" cy="44.5" r="4.6" fill="#e00000"/>
+</svg>

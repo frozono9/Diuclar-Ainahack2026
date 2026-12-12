@@ -1,0 +1,19 @@
+{
+  "_nota": "Pàgines d'entrada genèriques que el catàleg obert fa servir com a canal d'internet, amb l'enllaç directe a l'acció. Claus normalitzades: host + camí, sense esquema ni barra final. Cada destí s'ha comprovat (HTTP 200) en la data indicada.",
+  "links": {
+    "mossos.gencat.cat/ca/temes/denuncies": {
+      "url": "https://ovt.gencat.cat/gsitfc/AppJava/citpre/citpre.do?reqCode=simpleSearch&idTemaN2=29634",
+      "titol": "Demanar cita per denunciar als Mossos",
+      "alternatives": [
+        {"titol": "Denúncia per internet (només establiments comercials)", "url": "https://denuncies.dgp.interior.gencat.cat/denuncies/ipLock.do"}
+      ],
+      "font": "mossos.gencat.cat/ca/temes/denuncies: «Denúncies per internet exclusivament per als establiments comercials»",
+      "checked": "2026-11-26"
+    },
+    "consum.gencat.cat/ca/consultes-i-reclamacions": {
+      "url": "https://ovt.gencat.cat/gsitgf/AppJava/traint/renderitzar.do?reqCode=inicial&set-locale=ca_ES&idServei=TEI001SOLC",
+      "titol": "Presentar la reclamació de consum",
+      "checked": "2026-11-26"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "esplugues-emprenedoria",
+    "municipi": "Esplugues de Llobregat",
+    "alies": ["Esplugues"],
+    "temes": [["emprened", "emprend", "crear una empresa", "muntar un negoci"]],
+    "titol": "Emprenedoria · Esplugues de Llobregat",
+    "resposta": "El servei d’emprenedoria d’Esplugues ofereix assessorament per crear una empresa, formació i informació sobre finançament i subvencions. A la pàgina municipal hi trobaràs els serveis i com contactar-hi.",
+    "url": "https://economiatreball.esplugues.cat/emprenedoria"
+  },
+  {
+    "id": "esplugues-padro",
+    "municipi": "Esplugues de Llobregat",
+    "alies": ["Esplugues"],
+    "temes": [["padro", "empadron"]],
+    "titol": "Gestió del padró d’habitants · Esplugues de Llobregat",
+    "resposta": "El padró el gestiona l’Ajuntament d’Esplugues. A la fitxa municipal hi trobaràs les opcions per fer la gestió.",
+    "url": "https://www.esplugues.cat/serveis/directori-serveis/gestio-del-padro-dhabitants/"
+  },
+  {
+    "id": "vic-natacio",
+    "municipi": "Vic",
+    "temes": [["natacio", "natacion", "nedar"], ["curs", "classe", "apunt", "inscri", "fill", "infant"]],
+    "titol": "Cursos de natació · Centre Esportiu Municipal Patí Vic",
+    "resposta": "El Centre Esportiu Municipal Patí Vic ofereix cursos de natació. Consulta la fitxa municipal per veure l’oferta i com inscriure-t’hi.",
+    "url": "https://www.vic.cat/serveis/esports/esports/centre-esportiu-municipal-pati-vic"
+  },
+  {
+    "id": "barcelona-cursos-emprenedoria",
+    "municipi": "Barcelona",
+    "temes": [["emprened", "emprend"], ["curs", "formacio", "taller"]],
+    "titol": "Cursos d’emprenedoria · Barcelona Activa",
+    "resposta": "Barcelona Activa publica cursos i tallers d’emprenedoria. Al seu cercador pots consultar les activitats i inscriure’t a les que t’interessin.",
+    "url": "https://emprenedoria.barcelonactiva.cat/web/guest/cursos-presencial-online-streaming"
+  }
+]

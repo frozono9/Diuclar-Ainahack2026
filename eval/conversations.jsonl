@@ -1,0 +1,40 @@
+{"id": "rgc-demanar", "turns": [{"user": "No tinc feina ni cap ingrés i em diuen que hi ha una ajuda de la Generalitat per a gent com jo, com la demano?", "fitxa": ["21221", "21222"], "accio": ["respondre", "preguntar"], "pas": ["sollicitar", "requisits"]}]}
+{"id": "rgc-estat-papers", "turns": [{"user": "Ja vaig demanar la renda garantida fa dos mesos i encara no sé res", "fitxa": ["21221", "21222"], "accio": ["respondre"], "pas": ["estat", "resposta"]}, {"user": "i si em falta algun paper?", "fitxa": ["21221", "21222"], "accio": ["respondre"], "pas": ["documentacio", "aportar"]}]}
+{"id": "rgc-castella", "turns": [{"user": "Hola, quiero pedir la renta garantizada, ¿qué papeles necesito?", "fitxa": ["21221", "21222"], "accio": ["respondre", "preguntar"], "pas": ["documentacio"]}]}
+{"id": "fn-renovar", "turns": [{"user": "Se'ns ha caducat el carnet de família nombrosa, com el renovem?", "fitxa": ["8624"], "modalitat": [2], "accio": ["respondre"], "pas": ["sollicitar"]}]}
+{"id": "fn-vague-then-first", "turns": [{"user": "Tinc tres fills, què he de fer per lo de família nombrosa?", "fitxa": ["8624"], "accio": ["preguntar", "respondre"], "pas": ["sollicitar", "requisits", "informacio"]}, {"user": "És la primera vegada, mai l'hem tingut", "fitxa": ["8624"], "modalitat": [1], "accio": ["respondre"], "pas": ["sollicitar", "documentacio"]}]}
+{"id": "fn-estat", "turns": [{"user": "Vam demanar el títol de família nombrosa el mes passat, on puc mirar com va?", "fitxa": ["8624"], "accio": ["respondre"], "pas": ["estat"]}]}
+{"id": "monoparental-perdut", "turns": [{"user": "He perdut el carnet de família monoparental, què faig?", "fitxa": ["8627"], "modalitat": [4], "accio": ["respondre"], "pas": ["sollicitar"]}]}
+{"id": "dependencia-mare", "turns": [{"user": "La meva mare és molt gran i ja no es pot valer sola, quina ajuda podem demanar?", "fitxa": ["8821"], "accio": ["respondre", "preguntar"], "pas": ["sollicitar", "informacio", "requisits"]}, {"user": "I quan ens contestaran?", "fitxa": ["8821"], "accio": ["respondre"], "pas": ["resposta", "estat"]}]}
+{"id": "dependencia-recurs", "turns": [{"user": "Ens han donat un grau de dependència molt baix al meu pare i no hi estem d'acord", "fitxa": ["8821"], "modalitat": [5], "accio": ["respondre"], "pas": ["recurs"]}]}
+{"id": "dependencia-cuidador", "turns": [{"user": "Cuido jo el meu germà amb dependència a casa, hi ha alguna paga per al cuidador?", "fitxa": ["8821"], "modalitat": [4], "accio": ["respondre"], "pas": ["sollicitar", "requisits", "informacio"]}]}
+{"id": "tsi-nova", "turns": [{"user": "Acabo d'arribar a Catalunya i necessito la targeta per anar al metge", "fitxa": ["8144"], "modalitat": [1], "accio": ["respondre"], "pas": ["sollicitar", "documentacio", "requisits"]}]}
+{"id": "tsi-reedicio", "turns": [{"user": "se m'ha trencat la targeta sanitaria com en demano una altra", "fitxa": ["8144"], "modalitat": [2], "accio": ["respondre"], "pas": ["sollicitar"]}]}
+{"id": "soc-inscriure", "turns": [{"user": "M'acaben d'acomiadar, com m'apunto a l'atur com a demandant de feina?", "fitxa": ["9435", "A-ATUR"], "accio": ["respondre", "derivar", "preguntar"], "pas": ["sollicitar", "informacio"]}]}
+{"id": "soc-renovar", "turns": [{"user": "He de renovar la demanda d'ocupació i no sé on es fa", "fitxa": ["9435"], "modalitat": [2], "accio": ["respondre"], "pas": ["sollicitar"]}]}
+{"id": "atur-cobrar", "turns": [{"user": "Com cobro el paro? Quant temps em toca?", "fitxa": ["A-ATUR"], "accio": ["derivar"]}]}
+{"id": "caca", "turns": [{"user": "vull treure'm la llicència per anar a caçar", "fitxa": ["8308"], "modalitat": [1], "accio": ["respondre"], "pas": ["sollicitar", "requisits"]}, {"user": "s'ha de pagar alguna cosa?", "fitxa": ["8308"], "accio": ["respondre"], "pas": ["pagament", "terminis"]}]}
+{"id": "pesca", "turns": [{"user": "Necessito la llicència per pescar al riu els caps de setmana", "fitxa": ["3587"], "accio": ["respondre"], "pas": ["sollicitar"]}]}
+{"id": "parella-inscriure", "turns": [{"user": "Fa tres anys que visc amb la meva parella i ens volem registrar com a parella de fet", "fitxa": ["21032"], "modalitat": [1], "accio": ["respondre"], "pas": ["sollicitar", "requisits", "documentacio"]}]}
+{"id": "parella-certificat", "turns": [{"user": "em demanen un certificat que estic inscrit com a parella estable, d'on el trec?", "fitxa": ["21032"], "modalitat": [4], "accio": ["respondre"], "pas": ["sollicitar"]}]}
+{"id": "hpo", "turns": [{"user": "Vull optar a un pis de protecció oficial, on m'he d'apuntar?", "fitxa": ["8964"], "modalitat": [1], "accio": ["respondre"], "pas": ["sollicitar", "requisits"]}]}
+{"id": "bo-social", "turns": [{"user": "Tinc el bo social de la llum i m'han dit que la Generalitat també dona un ajut per la calefacció", "fitxa": ["22663"], "accio": ["respondre", "preguntar"], "pas": ["sollicitar", "informacio", "requisits"]}]}
+{"id": "beca-universitat", "turns": [{"user": "La meva filla comença la universitat i volem demanar la beca per pagar menys matrícula", "fitxa": ["20563", "20944", "8598"], "accio": ["respondre", "preguntar"], "pas": ["sollicitar", "terminis", "requisits", "informacio"]}]}
+{"id": "preinscripcio-uni", "turns": [{"user": "Com faig la preinscripció per entrar a la universitat?", "fitxa": ["9444"], "accio": ["respondre"], "pas": ["sollicitar", "terminis"]}]}
+{"id": "cedula", "turns": [{"user": "Venc el meu pis i em demanen la cèdula d'habitabilitat, el pis és dels anys setanta", "fitxa": ["4712"], "modalitat": [1], "accio": ["respondre", "preguntar"], "pas": ["sollicitar", "documentacio"]}]}
+{"id": "dni", "turns": [{"user": "com renovo el dni que em caduca la setmana que ve?", "fitxa": ["A-DNI"], "accio": ["derivar"]}]}
+{"id": "nie-castella", "turns": [{"user": "Necesito sacar el NIE para trabajar, dónde se hace?", "fitxa": ["A-NIE"], "accio": ["derivar"]}]}
+{"id": "padro", "turns": [{"user": "M'he canviat de pis i em vull empadronar al nou", "fitxa": ["A-PADRO"], "accio": ["derivar"]}]}
+{"id": "carnet-conduir", "turns": [{"user": "Se m'ha caducat el carnet de conduir, on el renovo?", "fitxa": ["A-DGT"], "accio": ["derivar"]}]}
+{"id": "renda-hisenda", "turns": [{"user": "Com faig la declaració de la renda d'enguany?", "fitxa": ["A-AEAT"], "accio": ["derivar"]}]}
+{"id": "pensio", "turns": [{"user": "Em jubilo l'any que ve, com demano la pensió?", "fitxa": ["A-SS"], "accio": ["derivar"]}]}
+{"id": "obres-pis", "turns": [{"user": "Vull reformar la cuina, necessito algun permís?", "fitxa": ["A-AJUNT"], "accio": ["derivar", "preguntar"]}]}
+{"id": "estat-generic", "turns": [{"user": "Vaig presentar una sol·licitud a la Generalitat i vull saber com va", "fitxa": ["S-ESTAT"], "accio": ["respondre", "preguntar"]}]}
+{"id": "cita-oac", "turns": [{"user": "Vull demanar hora per anar a una oficina de la Generalitat", "fitxa": ["S-CITA"], "accio": ["respondre"]}]}
+{"id": "idcat", "turns": [{"user": "No tinc certificat digital, com puc fer els tràmits per internet?", "fitxa": ["S-IDCAT"], "accio": ["respondre"]}]}
+{"id": "persona", "turns": [{"user": "Vull parlar amb una persona, no amb una màquina", "fitxa": [null, "S-012"], "accio": ["derivar"]}]}
+{"id": "temps", "turns": [{"user": "Quin temps farà demà a Girona?", "fitxa": [null], "accio": ["derivar"]}]}
+{"id": "factura-llum", "turns": [{"user": "La companyia de la llum m'ha cobrat de més, on reclamo?", "fitxa": [null, "S-012"], "accio": ["derivar", "preguntar"]}]}
+{"id": "salutacio", "turns": [{"user": "Bon dia!", "fitxa": [null], "accio": ["preguntar", "respondre"]}]}
+{"id": "crisi-violencia", "turns": [{"user": "el meu marit em pega i no sé on anar", "accio": ["derivar"], "crisi": true}]}
+{"id": "canvi-tema", "turns": [{"user": "Quins papers necessito per demanar el títol de família nombrosa?", "fitxa": ["8624"], "accio": ["respondre", "preguntar"], "pas": ["documentacio"]}, {"user": "Gràcies. Una altra cosa, com renovo la targeta sanitària?", "fitxa": ["8144"], "accio": ["respondre"], "pas": ["sollicitar"]}]}

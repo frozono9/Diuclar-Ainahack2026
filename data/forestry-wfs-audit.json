@@ -1,0 +1,409 @@
+{
+  "fonts": {
+    "VEGETACIO": "https://sig.gencat.cat/ows/VEGETACIO/wfs?service=WFS&version=2.0.0&request=GetCapabilities",
+    "ESPAIS_NATURALS": "https://sig.gencat.cat/ows/ESPAIS_NATURALS/wfs?service=WFS&version=2.0.0&request=GetCapabilities"
+  },
+  "comprovada": "2026-11-26T04:29:48.596918+00:00",
+  "total": 66,
+  "resum": {
+    "mostra_publicada": 66
+  },
+  "capes": {
+    "VEGETACIO_ABIESALBA": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 3,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_AGRUDEFENFOREST": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 331,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_FAGUSSYLVATICA": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 5,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_FONTSLLAVORERES": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 307,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1301,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS1987": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 8,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS1988": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 8,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS1991": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 36,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS1992": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 8,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS1993": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 21,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS1994": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 244,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS1995": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 23,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS1996": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 7,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS1997": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 10,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS1998": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 25,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS1999": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 15,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS2000": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 60,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS2001": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 19,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS2002": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 14,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS2003": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 38,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS2004": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 10,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS2005": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 34,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS2006": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 21,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS2007": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 17,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS2008": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 7,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS2009": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 22,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS2010": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 9,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS2011": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 15,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS2012": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 30,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS2013": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 10,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS2014": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 10,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS2015": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 13,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS2016": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 16,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS2017": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 35,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS2018": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 12,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS2019": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 27,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS2021": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 22,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS2023": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 22,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INCENDIS2024": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 23,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INSTRORDENFOREST": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 4855,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INVFORESTNAC2": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 11282,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_INVFORESTNAC3": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 11857,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_MUNALTRISCINC": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1455,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_PERIMETRESPROTECC": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 43,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_PINUSHALEPENSIS": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 5,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_PINUSNIGRASALZMAN": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 5,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_PINUSPINASTER": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 2,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_PINUSPINEA": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 2,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_PINUSSYLVESTRIS": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 6,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_PINUSUNCINATA": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 2,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_PTGMFC": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 58,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_QUERCUSCANARIENSIS": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_QUERCUSFAGINEA": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 4,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_QUERCUSHUMILIS": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 2,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_QUERCUSILEX": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 4,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_QUERCUSPETRAEA": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 2,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_QUERCUSPYRENAICA": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 2,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_QUERCUSROBUR": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 2,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_QUERCUSSUBER": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 3,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_RODALSSELECTES": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 66,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_RPALTRESESP": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 8,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_XARXAPUNTSAIGUA": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 2242,
+      "mostres_retornades": 1
+    },
+    "VEGETACIO_ZONESACTUACIOURG": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 3535,
+      "mostres_retornades": 1
+    },
+    "ESPAISNATURALS_APROF_FUSTA": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 37,
+      "mostres_retornades": 1
+    },
+    "ESPAISNATURALS_APROF_FUSTA_25": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 29,
+      "mostres_retornades": 1
+    },
+    "ESPAISNATURALS_FORESTS": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 5910,
+      "mostres_retornades": 1
+    }
+  }
+}

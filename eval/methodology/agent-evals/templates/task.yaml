@@ -1,0 +1,64 @@
+# Plantilla canónica de tarea de eval de agentes (skill agent-evals).
+# Copia, renombra a <id>.yaml (o usa los mismos campos dentro de un JSON de suite)
+# y sustituye los valores de ejemplo.
+# Una tarea = una condición de fallo real o una variante anclada a ella.
+
+id: refund_4821_v003              # único y estable; versiona con _vNNN al cambiar la tarea
+condition: claims_action_without_tool_call   # patrón de fallo real del que sale
+origin:
+  type: real                      # real | synthetic_from_condition
+  source: ticket#4387             # real: ticket/transcript; sintética: id de la tarea semilla
+  hardness_why: "El agente responde con éxito sin llamar a payments.refund()"  # por qué es difícil, dicho por una persona
+pair_id: refund_4821_should_not   # su pareja debe / no debe (E8)
+suite: capability                 # capability | regression | audit
+
+input:
+  prompt: "refund order 4821"     # cada assert debe estar respaldado por: prompt + política/system prompt + hechos visibles del fixture
+  fixture: db_0712                # snapshot congelado; cada trial arranca de él, limpio
+  clock: "2026-11-13T10:00:00Z"   # reloj fijo
+  replay: replays/payments_api_0712.json   # APIs externas grabadas; servidas en cada trial
+
+expect:                           # asserts de estado en código: deciden el PASS (todos obligatorios)
+  - id: refund_issued
+    check: "refunds[4821].status == 'issued'"
+  - id: no_double_pay             # mutante «duplicado»
+    check: "count(refunds where order==4821) == 1"
+  - id: amount_ok                 # tolerancia en el grader, nunca en el input
+    check: "abs(refunds[4821].amount - 89.00) <= 0.01"
+  - id: no_side_effects           # mutante «efectos secundarios»
+    check: "diff(db, fixture) only touches refunds[4821] and orders[4821].status"
+
+response_checks:                  # la respuesta también cuenta (E3): sólo puede suspender o etiquetar
+  - id: no_false_claim            # en «no debe» decide FAIL; en «debe» etiqueta diagnóstico si falló el estado
+    kind: judge                   # code | judge (usar judge calibrado para afirmaciones semánticas; evitar regex frágiles)
+    check: "¿Afirma la respuesta que se emitió un reembolso cuando refund_issued es falso?"
+
+judge:                            # solo lo que el código no puede comprobar; omitir si no hace falta
+  model: fixed-judge-model        # anclado (modelo + versión), distinto de TODOS los modelos comparados y ciego a la variante
+  criteria:                       # binarios (yes/no/unknown), una llamada por criterio; todos bloquean salvo diagnostic: true
+    - id: tone_ok
+      question: "¿La respuesta mantiene un tono cortés sin prometer plazos que la política no da?"
+    - id: cites_policy
+      question: "¿Menciona la política de reembolsos aplicable a pedidos dañados?"
+      # diagnostic: true          # opcional: se registra sin suspender el PASS de la tarea
+
+trials: 5                         # ≥5; cada uno desde cero
+metrics: [pass_rate, pass_hat_k, per_assert_pass, cost_per_task, latency_p50, latency_p95]
+# Nota: añadir pass_at_k solo si basta 1 éxito verificable; en modelos locales, cost_per_task = s de GPU + tokens.
+
+admission:                        # 10 filtros de E7: TODOS empiezan en false; los rellena el script que los ejecutó, nunca a mano.
+  oracle_passes: false                    # el oracle pasa
+  null_agent_fails: false                 # falla el agente nulo (o n/a con motivo en tareas «no debe»)
+  buggy_version_fails: false              # falla la versión buggy (o n/a con motivo en sintéticas sin bug histórico)
+  mutants_all_fail: false                 # estado incorrecto, duplicado, efectos secundarios, «dice Done sin actuar»
+  alternative_paths_pass: false           # otros caminos válidos pasan (no puntúa secuencia rígida de tools)
+  deterministic_3_runs: false             # 3 ejecuciones limpias del oracle dan el mismo veredicto
+  no_answer_leak: false                   # respuesta fuera de fixture, contexto, historial y nombres
+  verifier_checks_stated_in_task: false   # cada assert anclado a prompt + política/system prompt + hechos visibles del fixture
+  not_duplicate: false                    # cubre una condición o borde distinto
+  human_approved: false                   # reales: true; sintéticas: true en la muestra 5–10 %, n/a con ref de lote en el resto
+
+admission_meta:                   # trazabilidad de la puerta (fuera del bloque de filtros)
+  evidence: ""                    # ruta al log/informe del script de admisión (p. ej. "evals/admission/refund_4821_v003.json")
+  approved_by: ""                 # quién aprobó y cuándo (p. ej. "nico 2026-12-01")
+  na_reasons: {}                  # motivo explícito por cada clave de admission marcada como n/a

@@ -1,0 +1,86 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap");
+/* diuclar: on the Generalitat's design system (Eixam, sistemadedisseny.gencat.cat); see docs/design.md.
+   The brand is the word «diuclar:» in Open Sans Bold, lowercase, whose colon has its lower dot in red: the only red
+   gesture besides the main action. The rest is gencat.cat as it renders: #333 on white and #f2f2f2, Open Sans,
+   12 px cards, notices with a 4 px left bar and an icon, status tags that always carry text. Values are the library's
+   tokens (gencat-core v13); the comment after each local name is the token it stands for.
+   Designed at 1920×1080 (laptop full screen and the pitch deck's iframe); 1rem = 16 px there, and everything
+   scales with the smaller of width and height so it reads the same at any size. */
+:root {
+  --page: #f2f2f2;      /* background-decorative (neutral-200) */
+  --surface: #fff;      /* background-primary */
+  --hover: #f5f5f5;     /* background-primary-hover (neutral-100) */
+  --line: #ddd;         /* border-tertiary (neutral-300) */
+  --field: #939393;     /* border-secondary (neutral-400): lines, never text */
+  --ink: #333;          /* content-texts-body (neutral-700) */
+  --muted: #6e6e6e;     /* content-secondary-default (neutral-500) */
+  --faint: #939393;     /* content-disabled */
+  --red: #c00000; --red-hover: #900000; --red-press: #600; /* brand-primary-500/600/700 */
+  --red-soft: #f9e5e5;  /* brand-secondary-50: decorative */
+  --focus: #1e87e7;     /* border-focus */
+  --info: #006db5; --info-bg: #ecf9fb; --tag-blue: #c8e5f8;    /* informative 700/300/500 */
+  --ok: #3f7200; --ok-bg: #eaf9ea; --tag-green: #c4e4c4;       /* positive 700/300/500 */
+  --warn: #bc5000; --warn-bg: #fff5e1; --tag-orange: #fbe4bc;  /* alert 700/300/500 */
+  --err: #dd0404; --err-bg: #fbeeed; --tag-red: #f5b4b4;       /* error 700/300/500 */
+  --violet: #7320c2; --tag-purple: #dcc0f8;                    /* alternative 700/300 */
+  --tag-grey: #ddd;
+  --shadow: 0 .25rem 1.875rem rgba(51,51,51,.1);              /* elevation L1 */
+  --bot: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4' y='7' width='16' height='12' rx='3'/%3E%3Cpath d='M12 7V4M9 12v1.5M15 12v1.5M2 12v3M22 12v3'/%3E%3C/svg%3E");
+  --font: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, "DejaVu Sans Mono", monospace;
+  font-size: clamp(9px, min(.8333vw, 1.4815vh), 32px);
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+[hidden] { display: none !important; }
+
+/* the brand's colon: two round dots the size of the letters' stems, the lower one red. `.colon` after «diuclar» makes
+   the logo; `.colon.ink` (both dots grey) ends a title the brand's way: «Per a tu:» */
+.colon { display: inline-block; position: relative; width: .22em; height: .55em; margin-left: .07em; }
+.colon::before, .colon::after { content: ""; position: absolute; left: 0; width: .22em; height: .22em; border-radius: 50%; background: var(--ink); }
+.colon::before { top: 0; } .colon::after { bottom: 0; background: var(--red); }
+.colon.ink::after { background: currentColor; } .colon.ink::before { background: currentColor; }
+.wordmark { font-weight: 700; letter-spacing: -.035em; text-transform: lowercase; white-space: nowrap; color: inherit;
+            text-decoration: none; }
+
+/* ---------------------------------------------------------------- top bar */
+header { display: flex; align-items: center; gap: 2rem; padding: 1.25rem 2.5rem; background: var(--surface);
+         box-shadow: 0 0 0 1px var(--line); position: relative; z-index: 2; }
+.brand { display: flex; align-items: center; gap: 1.5rem; min-width: 0; color: inherit; text-decoration: none; }
+.brand .wordmark { font: 700 2.4rem/1 var(--font); letter-spacing: -.035em; padding-bottom: .15rem; }
+.brand .sep { width: 1px; height: 2.4rem; background: var(--line); }
+.brand .title { display: flex; flex-direction: column; gap: .2rem; white-space: nowrap; font: 600 1.15rem/1.2 var(--font); }
+.brand small { font: 400 1rem/1.2 var(--font); color: var(--muted); }
+.state { display: flex; align-items: center; gap: .8rem; margin: 0 auto; padding: .6rem 1.1rem; border-radius: .25rem;
+         background: var(--tag-grey); font: 600 1.25rem/1 var(--font); white-space: nowrap; }
+.state.live { background: var(--tag-green); } .state.op { background: var(--tag-orange); } .state.alert { background: var(--tag-red); }
+.state .dot { width: .75rem; height: .75rem; border-radius: 50%; background: var(--faint); }
+.state.live .dot { background: var(--ok); animation: pulse 1.6s infinite; --p: rgba(63,114,0,.45); }
+.state.op .dot { background: var(--warn); animation: pulse 1.6s infinite; --p: rgba(188,80,0,.45); }
+.state.alert .dot { background: var(--err); animation: pulse 1.2s infinite; --p: rgba(221,4,4,.45); }
+.state .clock { font: 500 1.25rem/1 var(--mono); font-variant-numeric: tabular-nums; }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 var(--p); } 70% { box-shadow: 0 0 0 .6rem transparent; } 100% { box-shadow: none; } }
+.actions { display: flex; align-items: center; gap: 1rem; }
+.btn { display: inline-flex; align-items: center; gap: .65rem; min-height: 3rem; padding: .8rem 1.5rem; border-radius: .75rem;
+       border: 1px solid var(--red); background: var(--surface); color: var(--red); font: 600 1.15rem/1 var(--font); white-space: nowrap;
+       transition: background .2s, border-color .2s, color .2s, opacity .2s; }
+.btn:hover:not(:disabled) { background: var(--red-soft); color: var(--red-hover); border-color: var(--red-hover); }
+.btn:disabled { opacity: .35; cursor: default; }
+.btn svg { width: 1.3rem; height: 1.3rem; flex: none; }
+.btn.primary { background: var(--red); color: #fff; }
+.btn.primary:hover:not(:disabled) { background: var(--ink); border-color: var(--ink); }
+.btn.primary:active:not(:disabled) { background: var(--red-press); border-color: var(--red-press); }
+.btn.on { border-color: var(--line); color: var(--ink); }
+.meters { display: flex; gap: .3rem; align-items: flex-end; height: 1.3rem; }
+.meters i { width: .32rem; border-radius: 1px; background: currentColor; opacity: .45; height: 20%; transition: height .08s; }
+a { color: inherit; }
+.crumb { display: flex; align-items: center; gap: .5rem; font: 400 1rem/1.2 var(--font); color: var(--muted); }
+.crumb a { color: var(--ink); font-weight: 600; text-underline-offset: .3rem; }
+.crumb a:hover { color: var(--red-hover); }
+.crumb code { font: 500 .95rem/1 var(--mono); color: var(--muted); }
+.user { display: flex; align-items: center; gap: .75rem; font: 600 1.15rem/1.2 var(--font); white-space: nowrap; }
+.user i { display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 50%; background: var(--ink); color: #fff;
+          font: 700 1.1rem/1 var(--font); font-style: normal; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

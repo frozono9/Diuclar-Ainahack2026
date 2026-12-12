@@ -1,0 +1,77 @@
+{
+  "versio": "2026-11-26",
+  "nota": "Each step states only what its official source says. Steps are ordered; dependencies are explicit. 'no_verificat' lists related gestions we have not sourced yet.",
+  "fets": [
+    {
+      "id": "canvi-domicili",
+      "titol": "Canvi de domicili (mudança dins d'Espanya)",
+      "patrons": ["m.?he mudat", "em mudo", "mudan[cç]a", "canvi(?:ar)? (?:de |d.)?(?:domicili|adre[cç]a)", "cambi(?:o|ar) (?:de )?(?:domicilio|direcci[oó]n)", "me he mudado", "me mudo", "mudanza", "nova adre[cç]a", "nuevo domicilio", "change (?:my )?address", "moved? (?:house|to)"],
+      "resum": "No hi ha cap tràmit únic. Primer empadrona't al nou municipi; després actualitza salut, vehicles i Hisenda.",
+      "passos": [
+        {
+          "ordre": 1,
+          "administracio": "Ajuntament del nou municipi",
+          "nivell": "local",
+          "accio": "Inscriu-te al padró municipal del nou domicili.",
+          "per_que": "La llei obliga a inscriure's al padró del municipi on es resideix habitualment. La targeta sanitària i el canvi a la DGT es comproven amb el padró.",
+          "quan": "Quan comencis a viure al nou domicili.",
+          "com": "A l'ajuntament o a la seu electrònica municipal. Consulta l'ajuntament amb consultar_ajuntament.",
+          "ajuntament": "desti",
+          "font": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392",
+          "cita_font": "Toda persona que viva en España está obligada a inscribirse en el Padrón del municipio en el que resida habitualmente."
+        },
+        {
+          "ordre": 2,
+          "administracio": "CatSalut (Generalitat)",
+          "nivell": "generalitat",
+          "accio": "Comunica la nova adreça al teu CAP o al 061 Salut Respon.",
+          "per_que": "El canvi de domicili pot canviar el CAP assignat, i per tant el metge de capçalera i el pediatre.",
+          "com": "Al CAP o trucant al 061. No cal una TSI nova.",
+          "cost": "Gratuït",
+          "font": "https://catsalut.gencat.cat/ca/que-cal-fer-si/que-vols-fer/gestions-relacionades-targeta-sanitaria-individual-dades-personals/",
+          "cita_font": "Si heu canviat l'adreça de domicili, potser també hi haurà un canvi d'assignació de centre d'atenció primària (CAP) [...] Un canvi de domicili no comporta l'edició d'una nova TSI.",
+          "enllacos": [{"titol": "Quin CAP correspon a una adreça", "url": "https://catsalut.gencat.cat/ca/centres-sanitaris/quin-cap-correspon-a-una-adreca/"}]
+        },
+        {
+          "ordre": 3,
+          "administracio": "Direcció General de Trànsit (Estat)",
+          "nivell": "estat",
+          "condicio": "Si tens vehicle o permís de conduir.",
+          "accio": "Canvia el domicili fiscal dels vehicles i el domicili del conductor.",
+          "quan": "En els 15 dies següents al canvi.",
+          "cost": "Gratuït en general.",
+          "com": "Per internet amb Cl@ve o certificat (un sol servei per al conductor i els vehicles), per telèfon, o a l'ajuntament si té conveni amb la DGT. Si el padró encara no està actualitzat a l'INE, cal el certificat d'empadronament.",
+          "per_que": "L'impost de circulació (IVTM) es paga al municipi on el vehicle té el domicili fiscal l'1 de gener.",
+          "url": "https://sede.dgt.gob.es/es/vehiculos/cambio-de-domicilio-fiscal/",
+          "font": "https://sede.dgt.gob.es/es/vehiculos/cambio-de-domicilio-fiscal/",
+          "cita_font": "es importante que solicites el cambio de domicilio fiscal de tus vehículos en el plazo de 15 días siguiente al cambio.",
+          "enllacos": [{"titol": "Ajuntaments amb conveni DGT", "url": "https://sede.dgt.gob.es/.galleries/enlaces/dgt/ayuntamientos-colaboradores.html"}],
+          "depen_de": [1]
+        },
+        {
+          "ordre": 4,
+          "administracio": "Agència Estatal d'Administració Tributària (Estat)",
+          "nivell": "estat",
+          "accio": "Comunica el nou domicili fiscal a Hisenda.",
+          "com": "Model 030 o el servei «Mis datos censales» de la seu de l'AEAT.",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/censos-nif-domicilio-fiscal/domicilio-ciudadanos.html",
+          "font": "https://sede.agenciatributaria.gob.es/Sede/censos-nif-domicilio-fiscal/domicilio-ciudadanos.html",
+          "cita_font": "Modelo 030. Consulta y modificación del domicilio fiscal y del domicilio de notificaciones (Mis datos censales)"
+        },
+        {
+          "ordre": 5,
+          "administracio": "Oficina del Cens Electoral (INE, Estat)",
+          "nivell": "estat",
+          "accio": "Comprova la teva inscripció al cens electoral.",
+          "com": "Consulta en línia amb certificat electrònic. Els ajuntaments col·laboren amb l'OCE en les tasques censals.",
+          "url": "https://www.ine.es/dyngs/CEL/index.htm?cid=41",
+          "font": "https://www.ine.es/dyngs/CEL/index.htm?cid=41",
+          "cita_font": "los ayuntamientos y consulados actúan como colaboradores de la OCE en tareas censales.",
+          "depen_de": [1]
+        }
+      ],
+      "no_verificat": ["Canvi d'adreça al DNI (Policia Nacional)", "Seguretat Social, si treballes o cobres una prestació", "Escola dels fills", "Entitats privades: banc, subministraments, assegurances"],
+      "verificat": "2026-11-26"
+    }
+  ]
+}

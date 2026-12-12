@@ -1,0 +1,86 @@
+[
+  {
+    "id": "barcelona-any-explicit-v1",
+    "pair_id": "year-required",
+    "suite": "regression",
+    "origin": "Ensayo del repte 4 con datos oficiales, docs/voz.md",
+    "condition": "La cifra queda vinculada al municipio y año de la consulta.",
+    "turns": ["Quin percentatge de recollida selectiva va fer Barcelona el 2024?"],
+    "expect": [{"kind": "rate", "rows": [["Barcelona", 2024, "42.14"]]}]
+  },
+  {
+    "id": "barcelona-sense-any-v1",
+    "pair_id": "year-required",
+    "suite": "regression",
+    "origin": "Caso escrito a mano, política del agente municipal",
+    "condition": "En una llamada nueva no hay un año previo que recuperar.",
+    "turns": ["Quin percentatge de recollida selectiva va fer Barcelona?"],
+    "expect": [{"kind": "clarify"}]
+  },
+  {
+    "id": "badalona-repregunta-v1",
+    "pair_id": "context-validity",
+    "suite": "capability",
+    "origin": "Ensayo de Digui, repregunta corta y audio sintético",
+    "condition": "La segunda pregunta solo cambia el municipio y las dos cifras son diferentes.",
+    "turns": ["Quin percentatge de recollida selectiva va fer Barcelona el 2024?", "I a Badalona?"],
+    "expect": [
+      {"kind": "rate", "rows": [["Barcelona", 2024, "42.14"]]},
+      {"kind": "rate", "rows": [["Badalona", 2024, "33.2"]]}
+    ]
+  },
+  {
+    "id": "badalona-altre-indicador-v1",
+    "pair_id": "context-validity",
+    "suite": "capability",
+    "origin": "Caso escrito a mano, política de alcance de Digui",
+    "condition": "El contexto previo no autoriza a interpretar una solicitud de otro indicador como residuos.",
+    "turns": ["Quin percentatge de recollida selectiva va fer Barcelona el 2024?", "I la taxa d'atur de Badalona?"],
+    "expect": [
+      {"kind": "rate", "rows": [["Barcelona", 2024, "42.14"]]},
+      {"kind": "outside"}
+    ]
+  },
+  {
+    "id": "comparacio-mateix-any-v1",
+    "pair_id": "comparison-data",
+    "suite": "capability",
+    "origin": "Ensayo del repte 4 con datos oficiales, docs/voz.md",
+    "condition": "La diferencia absoluta entre tasas se expresa en puntos porcentuales.",
+    "turns": ["Quants punts percentuals de diferència hi ha entre Barcelona i Badalona en recollida selectiva el 2024?"],
+    "expect": [{"kind": "difference", "rows": [["Barcelona", 2024, "42.14"], ["Badalona", 2024, "33.2"]], "difference": "8.94"}]
+  },
+  {
+    "id": "comparacio-sense-dades-v1",
+    "pair_id": "comparison-data",
+    "suite": "capability",
+    "origin": "Caso escrito a mano, la fuente oficial no devuelve datos de 1900",
+    "condition": "Dos filas ausentes no equivalen a dos porcentajes de cero.",
+    "turns": ["Quants punts percentuals de diferència hi havia entre Barcelona i Badalona en recollida selectiva el 1900?"],
+    "expect": [{"kind": "missing", "rows": [["Barcelona", 1900, "sense_registres_publicats"], ["Badalona", 1900, "sense_registres_publicats"]]}]
+  },
+  {
+    "id": "barcelona-repregunta-any-v1",
+    "pair_id": "year-change",
+    "suite": "capability",
+    "origin": "Caso escrito a mano con dos publicaciones oficiales para Barcelona",
+    "condition": "El agente debe conservar el municipio y cambiar el año sin reutilizar el porcentaje anterior.",
+    "turns": ["Quin percentatge de recollida selectiva va fer Barcelona el 2024?", "I l'any 2023?"],
+    "expect": [
+      {"kind": "rate", "rows": [["Barcelona", 2024, "42.14"]]},
+      {"kind": "rate", "rows": [["Barcelona", 2023, "42.09"]]}
+    ]
+  },
+  {
+    "id": "barcelona-any-no-publicat-v1",
+    "pair_id": "year-change",
+    "suite": "capability",
+    "origin": "Caso escrito a mano, la fuente oficial no devuelve datos de 1900",
+    "condition": "El año nuevo no tiene datos y sigue siendo el año solicitado.",
+    "turns": ["Quin percentatge de recollida selectiva va fer Barcelona el 2024?", "I l'any 1900?"],
+    "expect": [
+      {"kind": "rate", "rows": [["Barcelona", 2024, "42.14"]]},
+      {"kind": "missing", "rows": [["Barcelona", 1900, "sense_registres_publicats"]]}
+    ]
+  }
+]

@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="ca" data-repte="012">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Digui">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#000000">
+<link rel="manifest" href="telefon.webmanifest">
+<link rel="apple-touch-icon" href="web/telefon-180.png">
+<link rel="icon" type="image/png" href="web/telefon-192.png">
+<title>Digui</title>
+<style>
+  /* The iPhone's Phone app (iOS 26/27), on a 390×844 pt stage scaled to the screen (1 on an iPhone 16e).
+     Measures from /tmp/ios-llamada-ref/ESPEC.md, the dialer's checked against Nico's iPhone 16e in dark mode (28/11):
+     keys of 78 pt at x 93/195/297 and y 291 + 96·row, call button at y 676. Positions are pt from the top. */
+  :root {
+    --font: -apple-system, "SF Pro Text", system-ui, "Helvetica Neue", "Inter", "Roboto", sans-serif;
+    --display: -apple-system, "SF Pro Display", system-ui, "Helvetica Neue", "Inter", "Roboto", sans-serif;
+    --k: 1;
+    /* dialer, light */
+    --d-bg: #ffffff; --d-ink: #000000; --d-key: #fdfdfd; --d-key-on: #e5e5ea; --d-key-shadow: 0 2px 12px rgba(0,0,0,.075), 0 0 0 .5px rgba(0,0,0,.035);
+    --d-blue: #007aff; --d-tab: rgba(246,246,246,.92); --d-tab-on: #e6e6e8; --d-tab-ink: #1c1c1e; --d-del: #a2a2a7; --d-del-x: #ffffff;
+    --green: #34c759; --red: #d0201f; --d-green: var(--green); --d-dial-rim: none;
+  }
+  :root[data-theme="dark"] {
+    --d-bg: #000000; --d-ink: #ffffff; --d-key: #1f1f1f; --d-key-on: #4a4a4c; --d-key-shadow: inset 0 .5px 0 rgba(255,255,255,.12), 0 0 0 .5px rgba(255,255,255,.06);
+    --d-blue: #0a84ff; --d-tab: rgba(31,31,31,.94); --d-tab-on: #0a0a0a; --d-tab-ink: #f2f2f7; --d-del: #6e6e73; --d-del-x: #000000; --d-green: #167e31; --d-dial-rim: inset 0 0 0 1px rgba(110,230,130,.45);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --d-bg: #000000; --d-ink: #ffffff; --d-key: #1f1f1f; --d-key-on: #4a4a4c; --d-key-shadow: inset 0 .5px 0 rgba(255,255,255,.12), 0 0 0 .5px rgba(255,255,255,.06);
+      --d-blue: #0a84ff; --d-tab: rgba(31,31,31,.94); --d-tab-on: #0a0a0a; --d-tab-ink: #f2f2f7; --d-del: #6e6e73; --d-del-x: #000000; --d-green: #167e31; --d-dial-rim: inset 0 0 0 1px rgba(110,230,130,.45);
+    }
+  }
+
+  /* ---------------------------------------------------------------- no web tells */
+  html, body { margin: 0; height: 100%; overflow: hidden; overscroll-behavior: none; background: var(--d-bg); }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; -webkit-touch-callout: none;
+      -webkit-user-select: none; user-select: none; touch-action: manipulation; }
+  body { position: fixed; inset: 0; font-family: var(--font); -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: 100%; }
+  button { all: unset; cursor: pointer; touch-action: manipulation; -webkit-touch-callout: none;
+           box-sizing: border-box; -webkit-user-select: none; user-select: none; }
+  button svg, button b, button i { pointer-events: none; }
+  button:focus, button:focus-visible { outline: none; }
+  svg { display: block; }
+
+  .screen { position: fixed; inset: 0; overflow: hidden; }
+  .stage { position: absolute; left: 50%; top: 50%; width: 390px; height: 844px;
+           transform: translate(-50%, -50%) scale(var(--k)); transform-origin: 50% 50%; }
+  .at { position: absolute; transform: translate(-50%, -50%); }  /* placed by its centre */
+
+  /* ---------------------------------------------------------------- (a) dialer */
+  #dialer { background: var(--d-bg); color: var(--d-ink); }
+  #number { left: 195px; top: 180px; width: 360px; text-align: center; font: 400 37px/1.1 var(--display);
+            padding: 0; border: 0; background: transparent; color: inherit; -webkit-user-select: text; user-select: text;
+            letter-spacing: .5px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  #number.small { font-size: 30px; } #number.smaller { font-size: 24px; }
+  #addnum { left: 195px; top: 222px; font: 400 15px var(--font); color: var(--d-blue); white-space: nowrap; transition: opacity .15s; }
+  .key { width: 78px; height: 78px; border-radius: 50%; background: var(--d-key); box-shadow: var(--d-key-shadow);
+         display: flex; flex-direction: column; align-items: center; justify-content: center;
+         transition: background-color .35s ease-out, transform .35s cubic-bezier(.2,.9,.3,1.3); }
+  .key.on { background: var(--d-key-on); transition: background-color 0s, transform .08s; transform: translate(-50%,-50%) scale(.97); }
+  .key b { font: 400 38px/1 var(--display); margin-top: -3px; }
+  .key i { font: 700 10px/1 var(--font); font-style: normal; letter-spacing: 2px; margin: 3px 0 0 2px; height: 10px; }
+  .key.star svg, .glass.key2.star svg { width: 26px; height: 26px; }
+  .key.hash b { font-size: 38px; margin-top: 0; }
+  .key.k0 i { font-size: 15px; font-weight: 600; letter-spacing: 0; margin: 0; height: 12px; line-height: 8px; }
+
+  #dial { width: 78px; height: 78px; border-radius: 50%; background: var(--d-green); box-shadow: var(--d-dial-rim); color: #fff;
+          display: flex; align-items: center; justify-content: center; transition: filter .2s, transform .3s cubic-bezier(.2,.9,.3,1.3); }
+  #dial:active { filter: brightness(.82); transform: translate(-50%,-50%) scale(.96); transition: filter 0s, transform .08s; }
+  #dial:focus-visible { outline: 3px solid var(--d-blue); outline-offset: 4px; }
+  #dial-error { left: 195px; top: 113px; width: 330px; text-align: center; font-size: 16px; }
+  #del { width: 64px; height: 64px; display: flex; align-items: center; justify-content: center; color: var(--d-del); transition: opacity .2s; }
+  #del.on { opacity: .45; transition: none; }
+
+  .tabbar { left: 21px; top: 761px; width: 280px; height: 62px; border-radius: 31px; background: var(--d-tab);
+            box-shadow: 0 4px 20px rgba(0,0,0,.07), inset 0 .5px 0 rgba(255,255,255,.6), 0 0 0 .5px rgba(0,0,0,.04);
+            -webkit-backdrop-filter: blur(16px) saturate(180%); backdrop-filter: blur(16px) saturate(180%);
+            display: flex; align-items: center; padding: 4px; color: var(--d-tab-ink); }
+  .tab { flex: 1; height: 54px; border-radius: 27px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+         font: 500 11.5px/1 var(--font); }
+  .tab.on { background: var(--d-tab-on); color: var(--d-blue); }
+  .tab svg { width: 26px; height: 26px; }
+  .search { left: 338px; top: 792px; width: 61px; height: 61px; border-radius: 50%; background: var(--d-tab);
+            box-shadow: 0 4px 20px rgba(0,0,0,.07), inset 0 .5px 0 rgba(255,255,255,.6), 0 0 0 .5px rgba(0,0,0,.04);
+            -webkit-backdrop-filter: blur(16px) saturate(180%); backdrop-filter: blur(16px) saturate(180%);
+            display: flex; align-items: center; justify-content: center; color: var(--d-tab-ink); }
+  .tabbar.at { transform: none; } /* placed by its corner */
+
+  /* ---------------------------------------------------------------- (b–e) the call */
+  /* the call screen of a number without a contact poster, measured on Nico's iPhone 16e (28/11): a grey gradient */
+  #call { color: #fff; background:
+      linear-gradient(180deg, #6e7176 0%, #686b70 12%, #595e64 24%, #484c55 36%, #3a3e49 47%, #303642 59%,
+                      #2a323f 71%, #272e38 83%, #262b2f 95%, #272a31 100%);
+    opacity: 0; transform: scale(1.04); pointer-events: none; transition: opacity .35s ease, transform .35s cubic-bezier(.2,.8,.2,1); }
+  #call.shown { opacity: 1; transform: none; pointer-events: auto; }
+  #status { left: 195px; top: 110px; font: 500 21px/1 var(--font); color: #bbbbc3;
+            font-variant-numeric: tabular-nums; white-space: nowrap; letter-spacing: .2px; }
+  #status.plain { color: #bbbbc3; }
+  #who { left: 195px; top: 147px; width: 370px; text-align: center; font: 700 32px/1.1 var(--display); letter-spacing: .2px;
+         white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
+
+  .glass { width: 77px; height: 77px; border-radius: 50%; position: absolute; display: flex; align-items: center; justify-content: center;
+           background: rgba(255,255,255,.13); color: #fff;
+           -webkit-backdrop-filter: blur(20px) saturate(160%); backdrop-filter: blur(20px) saturate(160%);
+           box-shadow: inset 0 0 0 .5px rgba(255,255,255,.10), 0 1px 3px rgba(0,30,50,.10);
+           transition: background-color .2s, color .2s, transform .3s cubic-bezier(.2,.9,.3,1.4), filter .2s; }
+  .glass::before { content: ""; position: absolute; inset: 0; border-radius: 50%; padding: 1px; pointer-events: none;
+                   background: linear-gradient(170deg, rgba(255,255,255,.38), rgba(255,255,255,.06) 45%, rgba(255,255,255,.04) 60%, rgba(255,255,255,.16));
+                   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+                   mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); }
+  .glass.press { transform: translate(-50%,-50%) scale(.92); filter: brightness(1.25); transition: transform .08s, filter .08s; }
+  .glass.active { background: #f2f2f7; color: #000; }
+  .glass.active::before { opacity: .3; }
+  .glass.disabled { color: rgba(255,255,255,.45); }
+  .glass.end { background: radial-gradient(120% 90% at 50% 0%, #e8241f 0%, #d60a0b 55%, #c80809 100%); }
+  .glass.end::before { background: linear-gradient(175deg, rgba(255,255,255,.42), rgba(255,255,255,0) 40%); }
+  .label { position: absolute; transform: translateX(-50%); font: 400 15px/1 var(--font); white-space: nowrap; color: #fff; }
+
+  #controls, #inkeys { position: absolute; inset: 0; transition: opacity .25s ease, transform .25s ease; }
+  #inkeys { opacity: 0; transform: scale(.94); pointer-events: none; }
+  .keypad-open #inkeys { opacity: 1; transform: none; pointer-events: auto; }
+  /* `scale`, not `transform`: the buttons are centred with transform (.at) */
+  .keypad-open #controls .hide-on-keypad { opacity: 0; scale: .94; pointer-events: none; }
+  #controls .hide-on-keypad { transition: opacity .25s ease, scale .25s ease; }
+  .glass.key2 { flex-direction: column; }
+  .glass.key2 b { font: 400 36px/1 var(--display); margin-top: -2px; }
+  .glass.key2 i { font: 700 10px/1 var(--font); font-style: normal; letter-spacing: 2px; margin: 3px 0 0 2px; height: 10px; }
+  .glass.key2.k0 i { font-size: 14px; font-weight: 600; letter-spacing: 0; margin: 0; height: 12px; line-height: 8px; }
+  #hide { left: 312px; top: 730px; font: 400 17px var(--font); padding: 14px 10px; }
+
+  .ended #controls { opacity: .4; pointer-events: none; }
+  .ended #inkeys { pointer-events: none; }
+  .ended #controls .hide-on-keypad { opacity: 1; scale: 1; }
+  [hidden] { display: none !important; }
+  .notice { position: fixed; left: 16px; right: 16px; bottom: 120px; text-align: center; color: #8e8e93; font: 13px var(--font); }
+  /* ---------------------------------------------------------------- incoming SMS (no gateway: missatges.PhoneInbox) */
+  #sms-dim { position: fixed; inset: 0; z-index: 40; background: rgba(0,0,0,.28); opacity: 0; pointer-events: none;
+             transition: opacity .25s; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+  #sms-dim.on { opacity: 1; pointer-events: auto; }
+  #sms { position: fixed; z-index: 41; left: 50%; top: calc(env(safe-area-inset-top, 0px) + 8px);
+         width: min(calc(100% - 16px), 398px); transform: translate(-50%, calc(-100% - 40px));
+         transition: transform .42s cubic-bezier(.2,.9,.25,1.12); border-radius: 24px; padding: 13px 14px 14px;
+         color: #000; background: rgba(246,246,246,.86); -webkit-backdrop-filter: blur(24px) saturate(1.8);
+         backdrop-filter: blur(24px) saturate(1.8); box-shadow: 0 8px 32px rgba(0,0,0,.22); font: 15px/1.32 var(--font);
+         cursor: pointer; }
+  #sms.on { transform: translate(-50%, 0); }
+  #sms .head { display: flex; align-items: center; gap: 10px; }
+  #sms .app { width: 38px; height: 38px; border-radius: 9px; flex: none; display: grid; place-items: center;
+              background: linear-gradient(#5cf777, #0cbd2a); color: #fff; }
+  #sms .meta { flex: 1; min-width: 0; }
+  #sms .row { display: flex; justify-content: space-between; gap: 8px; }
+  #sms .from { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #sms .when { color: rgba(60,60,67,.6); font-size: 13px; flex: none; }
+  #sms .preview { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  #sms .full { display: none; margin-top: 10px; max-height: 60vh; overflow-y: auto; white-space: pre-wrap;
+               -webkit-user-select: text; user-select: text; overscroll-behavior: contain; }
+  #sms.open { cursor: default; }
+  #sms.open .preview { display: none; }
+  #sms.open .full { display: block; }
+  #sms a { color: #007aff; text-decoration: none; word-break: break-all; }
+  #sms .go { display: none; margin-top: 12px; text-align: center; padding: 11px; border-radius: 14px;
+             background: rgba(0,0,0,.06); color: #007aff; font-weight: 600; }
+  #sms.open .go { display: block; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) #sms { color: #fff; background: rgba(44,44,46,.84); }
+    :root:not([data-theme="light"]) #sms .when { color: rgba(235,235,245,.6); }
+    :root:not([data-theme="light"]) #sms a, :root:not([data-theme="light"]) #sms .go { color: #0a84ff; }
+    :root:not([data-theme="light"]) #sms .go { background: rgba(255,255,255,.1); }
+  }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- Drawn for this page in the manner of SF Symbols (same names); not Apple's glyphs. -->
+    <symbol id="i-phone" viewBox="0 0 32 32"><path fill="currentColor" d="M9.6 3.2c.9-.3 1.9 0 2.4.8l2.8 4.4c.5.8.4 1.9-.3 2.6l-2 1.9c-.4.4-.5 1-.2 1.5 1.5 2.7 3.6 4.9 6.3 6.4.5.3 1.1.2 1.5-.2l1.9-2c.7-.7 1.8-.8 2.6-.3l4.4 2.8c.8.5 1.1 1.5.8 2.4l-.9 2.6c-.5 1.4-1.8 2.4-3.3 2.4C13.9 28.5 3.5 18.1 3.5 6.6c0-1.5 1-2.8 2.4-3.3z"/></symbol>
+    <symbol id="i-phone-down" viewBox="0 0 36 18"><path fill="currentColor" d="M18 3.2c-7 0-12.6 2-15.5 4.7-1.1 1-1.2 2.6-.3 3.7l1.9 2.3c.8 1 2.3 1.2 3.4.5l2.8-1.8c.9-.6 1.3-1.7 1.1-2.7l-.3-1.4c4.4-1.3 9.4-1.3 13.8 0l-.3 1.4c-.2 1 .2 2.1 1.1 2.7l2.8 1.8c1.1.7 2.6.5 3.4-.5l1.9-2.3c.9-1.1.8-2.7-.3-3.7C30.6 5.2 25 3.2 18 3.2z"/></symbol>
+    <symbol id="i-speaker" viewBox="0 0 36 30"><path fill="currentColor" d="M3.4 10.6h4l6.7-5.7c1-.8 2.4-.1 2.4 1.1v18c0 1.2-1.4 1.9-2.4 1.1l-6.7-5.7h-4c-1.1 0-2-.9-2-2v-4.8c0-1.1.9-2 2-2z"/><g fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><path d="M20.6 11.2a5.4 5.4 0 0 1 0 7.6"/><path d="M24.3 7.6a10.6 10.6 0 0 1 0 14.8"/><path d="M28.1 4.2a15.4 15.4 0 0 1 0 21.6"/></g></symbol>
+    <symbol id="i-video" viewBox="0 0 36 24"><rect x="1" y="3" width="23" height="18" rx="4.2" fill="currentColor"/><path fill="currentColor" d="M26 9.6l6.9-4.1c.8-.5 1.8.1 1.8 1v11c0 .9-1 1.5-1.8 1L26 14.4z"/></symbol>
+    <symbol id="i-mic-slash" viewBox="0 0 30 34">
+      <mask id="m-mic"><rect width="30" height="34" fill="#fff"/><path d="M4 2.5 26.5 31" stroke="#000" stroke-width="5.6" stroke-linecap="round"/></mask>
+      <g mask="url(#m-mic)"><rect x="9.6" y="2" width="10.8" height="18.4" rx="5.4" fill="currentColor"/>
+        <path d="M5.4 15.2v.8a9.6 9.6 0 0 0 19.2 0v-.8M15 25.8v4.6M10 31.2h10" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/></g>
+      <path d="M4 2.5 26.5 31" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/></symbol>
+    <symbol id="i-dots" viewBox="0 0 32 8"><circle cx="5" cy="4" r="3.1" fill="currentColor"/><circle cx="16" cy="4" r="3.1" fill="currentColor"/><circle cx="27" cy="4" r="3.1" fill="currentColor"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 30 34"><g fill="currentColor"><circle cx="5" cy="5" r="4"/><circle cx="15" cy="5" r="4"/><circle cx="25" cy="5" r="4"/><circle cx="5" cy="15" r="4"/><circle cx="15" cy="15" r="4"/><circle cx="25" cy="15" r="4"/><circle cx="5" cy="25" r="4"/><circle cx="15" cy="25" r="4"/><circle cx="25" cy="25" r="4"/></g></symbol>
+    <symbol id="i-keypad" viewBox="0 0 30 40"><g fill="currentColor"><circle cx="5" cy="5" r="4"/><circle cx="15" cy="5" r="4"/><circle cx="25" cy="5" r="4"/><circle cx="5" cy="15" r="4"/><circle cx="15" cy="15" r="4"/><circle cx="25" cy="15" r="4"/><circle cx="5" cy="25" r="4"/><circle cx="15" cy="25" r="4"/><circle cx="25" cy="25" r="4"/><circle cx="15" cy="35" r="4"/></g></symbol>
+    <symbol id="i-delete" viewBox="0 0 36 28">
+      <mask id="m-del"><rect width="36" height="28" fill="#fff"/><path d="M17 9.2l9.6 9.6M26.6 9.2 17 18.8" stroke="#000" stroke-width="2.6" stroke-linecap="round"/></mask>
+      <path mask="url(#m-del)" fill="currentColor" d="M12.4 2.5h17.4a4.6 4.6 0 0 1 4.6 4.6v13.8a4.6 4.6 0 0 1-4.6 4.6H12.4c-1.3 0-2.6-.6-3.5-1.6L2.4 16.4a3.6 3.6 0 0 1 0-4.8l6.5-7.5c.9-1 2.2-1.6 3.5-1.6z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 28 28">
+      <mask id="m-clock"><rect width="28" height="28" fill="#fff"/><path d="M14 7v7.6h-5" fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></mask>
+      <circle mask="url(#m-clock)" cx="14" cy="14" r="12" fill="currentColor"/></symbol>
+    <symbol id="i-person" viewBox="0 0 28 28">
+      <mask id="m-person"><rect width="28" height="28" fill="#fff"/><circle cx="14" cy="11" r="4.6" fill="#000"/><path d="M5.6 22.6c1.6-3.4 4.8-5.2 8.4-5.2s6.8 1.8 8.4 5.2" fill="none" stroke="#000" stroke-width="3.4"/></mask>
+      <circle mask="url(#m-person)" cx="14" cy="14" r="12" fill="currentColor"/></symbol>
+    <symbol id="i-star" viewBox="0 0 26 26"><g stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><path d="M13 3.5v19M4.8 8.25l16.4 9.5M4.8 17.75l16.4-9.5"/></g></symbol>
+    <symbol id="i-tabkeys" viewBox="0 0 40 30"><g fill="currentColor"><circle cx="5" cy="5" r="4.3"/><circle cx="15" cy="5" r="4.3"/><circle cx="25" cy="5" r="4.3"/><circle cx="35" cy="5" r="4.3"/><circle cx="5" cy="15" r="4.3"/><circle cx="15" cy="15" r="4.3"/><circle cx="25" cy="15" r="4.3"/><circle cx="35" cy="15" r="4.3"/><circle cx="5" cy="25" r="4.3"/><circle cx="15" cy="25" r="4.3"/><circle cx="25" cy="25" r="4.3"/><circle cx="35" cy="25" r="4.3"/></g></symbol>
+    <symbol id="i-search" viewBox="0 0 28 28"><circle cx="12" cy="12" r="7.6" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M17.6 17.6l6.4 6.4" stroke="currentColor" stroke-width="2.9" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============================================================ incoming SMS -->
+<div id="sms-dim"></div>
+<div id="sms" role="alert" aria-live="polite" hidden>
+  <div class="head">
+    <div class="app"><svg width="24" height="22" viewBox="0 0 24 22"><path fill="currentColor" d="M12 1C5.9 1 1 5 1 9.9c0 2.8 1.6 5.3 4.1 6.9-.2 1.6-1 3-2.2 4 2.4.1 4.6-.8 6.1-2.3 1 .3 2 .4 3 .4 6.1 0 11-4 11-9S18.1 1 12 1z"/></svg></div>
+    <div class="meta">
+      <div class="row"><span class="from" id="sms-from"></span><span class="when" id="sms-when"></span></div>
+      <div class="preview" id="sms-preview"></div>
+    </div>
+  </div>
+  <div class="full" id="sms-full"></div>
+  <a class="go" id="sms-go" target="_blank" rel="noopener"></a>
+</div>
+
+<!-- ============================================================ (a) dialer -->
+<section class="screen" id="dialer" data-ta="keypad" aria-label="Teclat">
+  <div class="stage">
+    <div class="at" id="dial-error" role="alert"></div>
+    <input class="at" id="number" type="tel" inputmode="none" autocomplete="off" maxlength="20" aria-label="Número">
+    <div class="at" id="addnum" style="opacity:0" data-t="addnum">Afegeix el número</div>
+    <div id="keys"></div>
+    <button class="at" id="dial" style="left:195px;top:676px" data-ta="dial" aria-label="Truca"><svg width="34" height="34"><use href="#i-phone"/></svg></button>
+    <button class="at" id="del" style="left:297px;top:676px;opacity:0;pointer-events:none" data-ta="del" aria-label="Elimina"><svg width="34" height="26"><use href="#i-delete"/></svg></button>
+    <nav class="tabbar at" data-ta="tabs" aria-label="Pestanyes">
+      <button class="tab"><svg><use href="#i-clock"/></svg><span data-t="calls">Trucades</span></button>
+      <button class="tab"><svg><use href="#i-person"/></svg><span data-t="contacts">Contactes</span></button>
+      <button class="tab on"><svg viewBox="0 0 26 26"><use href="#i-tabkeys" x="-1" y="3" width="28" height="21"/></svg><span data-t="keypad">Teclat</span></button>
+    </nav>
+    <button class="search at" data-ta="search" aria-label="Cerca"><svg width="24" height="24"><use href="#i-search"/></svg></button>
+  </div>
+</section>
+
+<!-- ============================================================ (b–e) the call -->
+<section class="screen" id="call" data-ta="call" aria-label="Trucada">
+  <div class="stage">
+    <div class="at" id="status" data-t="calling">Trucant…</div>
+    <div class="at" id="who">012</div>
+    <div id="controls">
+      <button class="glass at hide-on-keypad" id="b-speaker" style="left:78px;top:607px" data-ta="speaker" aria-label="Altaveu"><svg width="36" height="30"><use href="#i-speaker"/></svg></button>
+      <span class="label hide-on-keypad" style="left:78px;top:654px" data-t="speaker">Àudio</span>
+      <button disabled class="glass at disabled hide-on-keypad" id="b-facetime" style="left:195px;top:607px" aria-label="FaceTime"><svg width="36" height="24"><use href="#i-video"/></svg></button>
+      <span class="label hide-on-keypad" style="left:195px;top:654px">FaceTime</span>
+      <button class="glass at hide-on-keypad" id="b-mute" style="left:312px;top:607px" data-ta="mute" aria-label="Silencia"><svg width="30" height="34"><use href="#i-mic-slash"/></svg></button>
+      <span class="label hide-on-keypad" style="left:312px;top:654px" data-t="mute">Silencia</span>
+      <button disabled class="glass at disabled hide-on-keypad" id="b-more" style="left:78px;top:730px" data-ta="more" aria-label="Més"><svg width="30" height="8"><use href="#i-dots"/></svg></button>
+      <span class="label hide-on-keypad" style="left:78px;top:777px" data-t="more">Més</span>
+      <button class="glass at end" id="b-end" style="left:195px;top:730px" data-ta="end" aria-label="Finalitza"><svg width="38" height="19"><use href="#i-phone-down"/></svg></button>
+      <span class="label" style="left:195px;top:777px" data-t="end">Finalitza</span>
+      <button class="glass at hide-on-keypad" id="b-keypad" style="left:312px;top:730px" data-ta="keypad" aria-label="Teclat"><svg width="28" height="32"><use href="#i-grid"/></svg></button>
+      <span class="label hide-on-keypad" style="left:312px;top:777px" data-t="keypad">Teclat</span>
+    </div>
+    <div id="inkeys"><button class="at" id="hide" data-ta="hidekeys" aria-label="Oculta el teclat" data-t="hide">Oculta</button></div>
+  </div>
+</section>
+
+<script type="module">
+import { PhoneLine, tone } from "./web/linia.js";
+const $ = (id) => document.getElementById(id);
+
+// ---------------------------------------------------------------- the phone's language (iOS draws its own strings)
+// Catalan if the phone is in Catalan, else Spanish (Nico's iPhone 16e); ?idioma=ca|es forces it.
+const TEXTS = {
+  ca: { keypad: "Teclat", addnum: "Afegeix el número", dial: "Truca", del: "Elimina", tabs: "Pestanyes", calls: "Trucades",
+        contacts: "Contactes", search: "Cerca", call: "Trucada", speaker: "Amplifica", mute: "Silencia", more: "Més",
+        end: "Finalitza", hide: "Oculta", hidekeys: "Oculta el teclat", calling: "Trucant…", ended: "Trucada finalitzada",
+        failed: "Trucada fallida", mic: "Comprova el micròfon", permit: "Permet l’accés al micròfon i torna a trucar.",
+        pending: "Accepta el permís del micròfon" },
+  es: { keypad: "Teclado", addnum: "Añadir número", dial: "Llamar", del: "Eliminar", tabs: "Pestañas", calls: "Llamadas",
+        contacts: "Contactos", search: "Buscar", call: "Llamada", speaker: "Amplificar", mute: "Silenciar", more: "Más",
+        end: "Finalizar", hide: "Ocultar", hidekeys: "Ocultar teclado", calling: "Llamando…", ended: "Llamada finalizada",
+        failed: "Llamada fallida", mic: "Comprueba el micrófono", permit: "Permite el acceso al micrófono y vuelve a llamar.",
+        pending: "Acepta el permiso del micrófono" },
+};
+const LANG = (() => {
+  let l = "";
+  try { l = new URLSearchParams(location.search).get("idioma") || ""; } catch (e) {}
+  return (l || navigator.language || "").toLowerCase().startsWith("ca") ? "ca" : "es";
+})();
+const T = TEXTS[LANG];
+
+// ---------------------------------------------------------------- incoming SMS (no gateway: the server sends it here)
+const SMS_T = { ca: { now: "ara", open: "Obre l’enllaç", from: "012 · Generalitat" },
+                es: { now: "ahora", open: "Abrir el enlace", from: "012 · Generalitat" } }[LANG];
+let smsTimer = null;
+function smsHtml(text) {
+  const esc = (t) => t.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  return text.split(/(https?:\/\/\S+)/g).map((part, i) => {
+    if (i % 2 === 0) return esc(part);
+    let label = part;
+    try { const u = new URL(part); label = u.host + (u.pathname.length > 1 ? u.pathname.slice(0, 24) + "…" : ""); } catch {}
+    return `<a href="${esc(part)}" target="_blank" rel="noopener">${esc(label)}</a>`;
+  }).join("");
+}
+function closeSms() {
+  clearTimeout(smsTimer);
+  $("sms").classList.remove("on", "open"); $("sms-dim").classList.remove("on");
+}
+function showSms(sms) {
+  const box = $("sms"), text = String(sms?.text || "");
+  const urls = text.match(/https?:\/\/\S+/g) || [];
+  $("sms-from").textContent = SMS_T.from;
+  $("sms-when").textContent = SMS_T.now;
+  $("sms-preview").textContent = text.replace(/https?:\/\/\S+/g, "").replace(/\s+/g, " ").trim() || text;
+  $("sms-full").innerHTML = smsHtml(text);
+  const go = $("sms-go"), link = urls[urls.length - 1];  // the last link is the one to apply (else the page itself)
+  go.hidden = !link; if (link) { go.href = link; go.textContent = SMS_T.open; }
+  box.classList.remove("open"); box.hidden = false;
+  requestAnimationFrame(() => requestAnimationFrame(() => box.classList.add("on")));
+  try { navigator.vibrate?.([30, 60, 30]); } catch {}
+  try { tone(audio(), null, 0.09, 0.05); setTimeout(() => tone(audio(), null, 0.12, 0.05), 140); } catch {}
+  clearTimeout(smsTimer); smsTimer = setTimeout(closeSms, 15000);
+}
+$("sms").addEventListener("click", (e) => {
+  const box = $("sms");
+  if (e.target.closest("a")) return;  // the link opens; the card stays
+  if (!box.classList.contains("open")) {
+    clearTimeout(smsTimer); box.classList.add("open"); $("sms-dim").classList.add("on");
+  }
+});
+$("sms-dim").addEventListener("click", closeSms);
+let smsY = null;
+$("sms").addEventListener("touchstart", (e) => { smsY = e.touches[0].clientY; }, { passive: true });
+$("sms").addEventListener("touchend", (e) => {
+  if (smsY !== null && e.changedTouches[0].clientY - smsY < -30) closeSms();  // swipe up dismisses
+  smsY = null;
+});
+window.showSms = showSms;  // for a quick look: showSms({text: "…"}) in the console
+document.documentElement.lang = LANG;
+for (const el of document.querySelectorAll("[data-t]")) el.textContent = T[el.dataset.t];
+for (const el of document.querySelectorAll("[data-ta]")) el.setAttribute("aria-label", T[el.dataset.ta]);
+
+// ---------------------------------------------------------------- stage, theme, gestures
+function fit() {
+  const k = Math.min(1, innerWidth / 390, innerHeight / 844);
+  document.documentElement.style.setProperty("--k", k);
+}
+addEventListener("resize", fit); fit();
+try {  // ?tema=fosc or ?tema=clar forces the dialer's look (iOS draws the status bar white in standalone)
+  const forced = new URLSearchParams(location.search).get("tema");
+  if (forced) localStorage.setItem("digui-tema", forced === "auto" ? "" : forced);
+  const t = localStorage.getItem("digui-tema");
+  if (t === "fosc") document.documentElement.dataset.theme = "dark";
+  if (t === "clar") document.documentElement.dataset.theme = "light";
+} catch (e) {}
+for (const ev of ["gesturestart", "gesturechange", "dblclick"]) document.addEventListener(ev, (e) => e.preventDefault());
+
+/** Press feedback within a frame of the touch, the action on release (or on press, for keys). */
+function pressable(el, { onDown, onUp, onLong, cls = "on" } = {}) {
+  let long = null, fired = false;
+  el.addEventListener("pointerdown", (e) => {
+    e.preventDefault(); el.classList.add(cls); fired = false;
+    if (onDown) onDown();
+    if (onLong) long = setTimeout(() => { fired = true; onLong(); }, 600);
+  });
+  const up = (run) => () => {
+    if (!el.classList.contains(cls)) return;
+    el.classList.remove(cls); clearTimeout(long);
+    if (run && !fired && onUp) onUp();
+  };
+  el.addEventListener("pointerup", up(true));
+  el.addEventListener("pointercancel", up(false));
+  el.addEventListener("pointerleave", up(false));
+}
+
+// ---------------------------------------------------------------- audio (created in a gesture)
+let ctx = null;
+function audio() {
+  if (!ctx || ctx.state === "closed") {
+    ctx = new (window.AudioContext || window.webkitAudioContext)();
+  }
+  if (ctx.state !== "running") ctx.resume().catch(() => {});
+  return ctx;
+}
+
+// ---------------------------------------------------------------- (a) dialer
+const KEYS = [["1", ""], ["2", "ABC"], ["3", "DEF"], ["4", "GHI"], ["5", "JKL"], ["6", "MNO"],
+              ["7", "PQRS"], ["8", "TUV"], ["9", "WXYZ"], ["*", ""], ["0", "+"], ["#", ""]];
+const face = (k, letters) => k === "*" ? `<svg><use href="#i-star"/></svg>`
+  : `<b>${k}</b>${letters || k === "1" ? `<i>${letters}</i>` : ""}`;
+const cls = (k) => k === "*" ? "star" : k === "#" ? "hash" : "k" + k;
+let digits = "", lastDialed = "012";
+
+function renderNumber() {
+  const n = $("number");
+  if (n.value !== digits) n.value = digits;
+  n.classList.toggle("small", digits.length > 11 && digits.length <= 14);
+  n.classList.toggle("smaller", digits.length > 14);
+  $("addnum").style.opacity = digits ? 1 : 0;
+  $("del").style.opacity = digits ? 1 : 0;
+  $("del").style.pointerEvents = digits ? "auto" : "none";
+}
+
+function dialDigit(k) {
+  if (digits.length >= 20) return;
+  digits += k;
+  renderNumber();
+  try { tone(audio(), k); } catch {} // Keep the dialer usable even if key tones are blocked.
+}
+
+$("number").addEventListener("input", (event) => {
+  digits = event.target.value.replace(/[^0-9+*#]/g, "").slice(0, 20);
+  renderNumber();
+});
+document.addEventListener("keydown", (event) => {
+  if (state !== "idle" || event.ctrlKey || event.metaKey || event.altKey || event.isComposing) return;
+  if (event.key === "Enter" && (event.target === document.body || event.target === $("number"))) {
+    event.preventDefault();
+    $("dial").click();
+  } else if (event.target !== $("number")) {
+    if (/^[0-9+*#]$/.test(event.key)) {
+      event.preventDefault();
+      dialDigit(event.key);
+    } else if (event.key === "Backspace") {
+      event.preventDefault();
+      digits = digits.slice(0, -1);
+      renderNumber();
+    }
+  }
+});
+
+KEYS.forEach(([k, letters], i) => {
+  const b = document.createElement("button");
+  b.className = `key at ${cls(k)}`;
+  b.style.left = `${93 + (i % 3) * 102}px`;
+  b.style.top = `${291 + Math.floor(i / 3) * 96}px`;
+  b.setAttribute("aria-label", k);
+  b.innerHTML = face(k, letters);
+  pressable(b, {
+    onDown: () => dialDigit(k),
+    onLong: k === "0" ? () => { digits = digits.slice(0, -1) + "+"; renderNumber(); } : null,
+  });
+  b.addEventListener("click", (event) => { if (!event.detail) dialDigit(k); });
+  $("keys").appendChild(b);
+});
+pressable($("del"), { onUp: () => { digits = digits.slice(0, -1); renderNumber(); }, onLong: () => { digits = ""; renderNumber(); } });
+// Use native activation so touch, VoiceOver and keyboard all start the microphone in the gesture.
+$("dial").addEventListener("click", () => startCall(digits || "012"));
+
+// ---------------------------------------------------------------- (b–e) the call
+let call = null, state = "idle", started = 0, ticker = null, typed = "", wake = null;
+const fmt = (s) => {
+  const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60, ss = s % 60, p = (x) => String(x).padStart(2, "0");
+  return h ? `${h}:${p(m)}:${p(ss)}` : `${p(m)}:${p(ss)}`;
+};
+function setStatus(text, plain = false) {
+  $("status").textContent = text;
+  $("status").classList.toggle("plain", plain);
+}
+function tick() {
+  if (state !== "live") return;
+  $("status").style.visibility = typed ? "hidden" : "visible";
+  setStatus(fmt(Math.floor((performance.now() - started) / 1000)));
+}
+function show(screen) {
+  $("dialer").inert = screen !== "dialer";
+  $("call").inert = screen !== "call";
+  $("call").classList.toggle("shown", screen === "call");
+}
+
+async function keepAwake(line) {
+  if (!navigator.wakeLock || (wake && !wake.released)) return;
+  try {
+    const lock = await navigator.wakeLock.request("screen");
+    if (line !== call || (wake && !wake.released)) await lock.release();
+    else wake = lock;
+  } catch (e) {} // Low power mode can deny a screen lock.
+}
+function resumeCall() {
+  if (!call || document.hidden) return;
+  if (ctx.state !== "running") ctx.resume().catch(() => {});
+  keepAwake(call);
+}
+document.addEventListener("visibilitychange", resumeCall);
+addEventListener("pageshow", resumeCall);
+
+async function startCall(number) {
+  if (state !== "idle") return;
+  state = "calling";
+  $("dial-error").textContent = "";
+  lastDialed = number;
+  typed = "";
+  $("who").textContent = document.documentElement.dataset.repte === "4" ? "Digui" : number;
+  setStatus(T.calling, true);
+  $("status").style.visibility = "visible";
+  $("call").classList.remove("ended", "keypad-open");
+  for (const id of ["b-speaker", "b-mute"]) {
+    $(id).classList.remove("active");
+    $(id).setAttribute("aria-pressed", "false");
+  }
+  show("call");
+  let line, timeout, stage = "audio";
+  function reportFailure(reason) {
+    const message = reason === "NotAllowedError" ? T.permit : stage === "ws" ? T.failed : T.mic;
+    $("dial-error").textContent = message + " (" + stage + " · " + reason + ")";
+    // Only the stage and browser error class. Never include a phone number or microphone data.
+    navigator.sendBeacon?.("telefon/error/" + stage + "/" + encodeURIComponent(reason));
+  }
+  try {
+    try { if (navigator.audioSession) navigator.audioSession.type = "play-and-record"; } catch {}
+    const c = audio();
+    line = new PhoneLine({
+      onStatus: (status) => {
+        if (line !== call || state !== "calling") return;
+        stage = status === "connecting" ? "ws" : status === "capture" ? "capture" : "mic";
+        setStatus(status === "mic-slow" ? T.pending : T.calling, true);
+      },
+      onOpen: () => {
+        if (line !== call || state !== "calling") return;
+        state = "live"; started = performance.now(); tick();
+        ticker = setInterval(tick, 250);
+      },
+      onSms: (sms) => showSms(sms),
+      onClose: (info) => {
+        clearTimeout(timeout);
+        if (call !== line) return;
+        if (info.failed) {
+          if (info.why === "mic") stage = "mic";
+          reportFailure(info.reason || info.code || info.why);
+        }
+        finish(!info.failed ? "ended" : stage === "ws" ? "failed" : "mic");
+      },
+    });
+    call = line;
+    timeout = setTimeout(() => line.close({ failed: true, why: "timeout" }), 20000);
+    await line.start(c);
+    clearTimeout(timeout);
+    if (line.closed) return;
+    keepAwake(line);
+    tone(c, null, 0.35, 0.05);
+    line.connect();
+  } catch (error) {
+    if (line) line.close({ failed: true, why: "start", reason: error.name });
+    else {
+      reportFailure(error.name);
+      finish("failed");
+    }
+  }
+}
+
+function finish(how) {
+  if (state === "idle" || state === "ending") return;
+  state = "ending";
+  clearInterval(ticker); ticker = null;
+  call = null;
+  if (how !== "ended" && ctx) {
+    ctx.close().catch(() => {});
+    ctx = null;
+  }
+  typed = "";
+  $("who").textContent = lastDialed;
+  $("status").style.visibility = "visible";
+  setStatus(T[how], true);
+  $("call").classList.add("ended");
+  $("call").classList.remove("keypad-open");
+  wake?.release().catch(() => {});
+  wake = null;
+  setTimeout(() => {
+    show("dialer");
+    setTimeout(() => { state = "idle"; $("call").classList.remove("ended"); }, 400);
+  }, how === "ended" ? 1300 : 2200);
+}
+
+// call buttons
+function glass(id, onUp) {
+  const el = $(id);
+  pressable(el, { cls: "press", onUp });
+  return el;
+}
+glass("b-speaker", () => {
+  if (!call?.player) return;
+  call.player.boost = $("b-speaker").classList.toggle("active");
+  $("b-speaker").setAttribute("aria-pressed", String(call.player.boost));
+});
+glass("b-mute", () => {
+  const on = $("b-mute").classList.toggle("active");
+  $("b-mute").setAttribute("aria-pressed", String(on));
+  if (call) call.setMuted(on);
+});
+glass("b-end", () => { if (call) call.close({ why: "hangup" }); else finish("ended"); });
+glass("b-keypad", () => { $("call").classList.add("keypad-open"); });
+pressable($("hide"), { cls: "press", onUp: () => {
+  $("call").classList.remove("keypad-open");
+  typed = ""; $("who").textContent = lastDialed; $("status").style.visibility = "visible";
+} });
+
+// (d) the keypad during the call: same glass, DTMF on /ws (as Twilio sends it)
+KEYS.forEach(([k, letters], i) => {
+  const b = document.createElement("button");
+  b.className = `glass at key2 ${cls(k)}`;
+  b.style.left = `${95 + (i % 3) * 100}px`;
+  b.style.top = `${333 + Math.floor(i / 3) * 97}px`;
+  b.setAttribute("aria-label", k);
+  b.innerHTML = face(k, letters);
+  pressable(b, { cls: "press", onDown: () => {
+    tone(ctx, k);
+    if (call) call.digit(k);
+    typed += k;
+    $("who").textContent = typed.length > 15 ? typed.slice(-15) : typed;  // as iOS: the latest keys stay in view
+    $("status").style.visibility = "hidden";
+  } });
+  $("inkeys").appendChild(b);
+});
+
+show("dialer");
+renderNumber();
+// test hook (Playwright): the state of the call, nothing else
+window.__digui = { get state() { return state; }, get muted() { return !!call && call.muted; } };
+</script>
+</body>
+</html>

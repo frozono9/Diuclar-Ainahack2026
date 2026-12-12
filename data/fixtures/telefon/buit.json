@@ -1,0 +1,8 @@
+{
+  "descripcio": "Estat buit: cap expedient ni cita. Totes les oficines tenen hores lliures.",
+  "seed": 1,
+  "avui": "2026-12-02",
+  "expedients": [],
+  "oficines_plenes": [],
+  "franges_ocupades": []
+}

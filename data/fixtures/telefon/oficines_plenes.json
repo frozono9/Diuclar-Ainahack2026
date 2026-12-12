@@ -1,0 +1,10 @@
+{
+  "descripcio": "L'OAC de Barcelona (Sant Honorat, 11757921) i l'Oficina de Treball de Barcelona - Barri Gòtic (3039850) no tenen cap hora lliure; l'OAC de Barcelona Eixample (34466163) té les 3 primeres hores lliures ocupades.",
+  "seed": 3,
+  "avui": "2026-12-02",
+  "expedients": [],
+  "oficines_plenes": ["11757921", "3039850"],
+  "franges_ocupades": [
+    {"oficina_id": "34466163", "primeres_lliures": 3}
+  ]
+}

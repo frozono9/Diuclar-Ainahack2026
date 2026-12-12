@@ -1,0 +1,246 @@
+{
+  "font": "https://agricultura.gencat.cat/ca/ambits/agricultura/maquinaria-agricola/registres-oficials/roma/estadistica/",
+  "comprovada": "2026-11-26T04:19:19.799148+00:00",
+  "total": 52,
+  "resum": {
+    "dades_verificades": 15,
+    "document_verificat": 33,
+    "resultat_parcial": 2,
+    "format_no_reconegut": 2
+  },
+  "informes": {
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2026/cma-octubre26.pdf": {
+      "estat": "dades_verificades",
+      "files": 5,
+      "files_no_verificades": []
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2026/cma-setembre26.pdf": {
+      "estat": "dades_verificades",
+      "files": 5,
+      "files_no_verificades": []
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2026/cma-agost26.pdf": {
+      "estat": "dades_verificades",
+      "files": 5,
+      "files_no_verificades": []
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2026/cma-juliol26.pdf": {
+      "estat": "dades_verificades",
+      "files": 5,
+      "files_no_verificades": []
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2026/cma-juny26.pdf": {
+      "estat": "dades_verificades",
+      "files": 5,
+      "files_no_verificades": []
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2026/cma-maig26.pdf": {
+      "estat": "dades_verificades",
+      "files": 5,
+      "files_no_verificades": []
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2026/cma-abril26.pdf": {
+      "estat": "dades_verificades",
+      "files": 5,
+      "files_no_verificades": []
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2026/cma-marc26.pdf": {
+      "estat": "dades_verificades",
+      "files": 5,
+      "files_no_verificades": []
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2026/cma-febrer26.pdf": {
+      "estat": "dades_verificades",
+      "files": 5,
+      "files_no_verificades": []
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2026/cma-gener26.pdf": {
+      "estat": "dades_verificades",
+      "files": 5,
+      "files_no_verificades": []
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2025/cma-desembre25.pdf": {
+      "estat": "dades_verificades",
+      "files": 5,
+      "files_no_verificades": []
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2025/cma-novembre25.pdf": {
+      "estat": "dades_verificades",
+      "files": 5,
+      "files_no_verificades": []
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2025/cma-octubre25.pdf": {
+      "estat": "dades_verificades",
+      "files": 5,
+      "files_no_verificades": []
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2025/cma-setembre25.pdf": {
+      "estat": "dades_verificades",
+      "files": 5,
+      "files_no_verificades": []
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2026/cma-resum-3t-2026.pdf": {
+      "estat": "document_verificat",
+      "pagines": 4
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2026/cma-resum-2t-2026.pdf": {
+      "estat": "document_verificat",
+      "pagines": 4
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2026/cma-resum-1t-2026.pdf": {
+      "estat": "document_verificat",
+      "pagines": 4
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2025/cma-resum-4t-2025.pdf": {
+      "estat": "document_verificat",
+      "pagines": 4
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2025/cma-resum-3t-2025.pdf": {
+      "estat": "document_verificat",
+      "pagines": 4
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2025/cma-resum-2T-2025.pdf": {
+      "estat": "document_verificat",
+      "pagines": 4
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2025/cma-resum-1t-2025.pdf": {
+      "estat": "document_verificat",
+      "pagines": 4
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2024/cma-resum-4t-trimestre-2024.pdf": {
+      "estat": "document_verificat",
+      "pagines": 4
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2024/cma-resum-3t-trimestre-2024.pdf": {
+      "estat": "document_verificat",
+      "pagines": 5
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2024/cma-resum-2t-trimestre-2024.pdf": {
+      "estat": "document_verificat",
+      "pagines": 4
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2024/cma-resum-1t-trimestre-2024.pdf": {
+      "estat": "document_verificat",
+      "pagines": 4
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2023/cma-Resum-4t-trimestre-2023.pdf": {
+      "estat": "document_verificat",
+      "pagines": 4
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2023/cma-Resum-3r-trimestre-2023.pdf": {
+      "estat": "document_verificat",
+      "pagines": 4
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2023/cma-Resum-2n-trimestre-2023.pdf": {
+      "estat": "document_verificat",
+      "pagines": 3
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2023/cma-Resum-1r-trimestre-2023.pdf": {
+      "estat": "document_verificat",
+      "pagines": 3
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2023/CMA-roma-Resum-4t-trimestre-2022.pdf": {
+      "estat": "document_verificat",
+      "pagines": 3
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2022/CMA-Resum-3r-trimestre-2022.pdf": {
+      "estat": "document_verificat",
+      "pagines": 3
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2022/cma-Resum-2n-trimestre-2022.pdf": {
+      "estat": "document_verificat",
+      "pagines": 2
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2022/Resum_1r_-trimestre_2022.pdf": {
+      "estat": "document_verificat",
+      "pagines": 2
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2020/Resum_trimestral_2020.pdf": {
+      "estat": "document_verificat",
+      "pagines": 8
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2019/Resum_trimestral_2019.pdf": {
+      "estat": "document_verificat",
+      "pagines": 8
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2025/cma-resum-anual-2025.pdf": {
+      "estat": "document_verificat",
+      "pagines": 4
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2024/cma-resum-anual-2024.pdf": {
+      "estat": "document_verificat",
+      "pagines": 4
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2024/cma-resum-anual-2023.pdf": {
+      "estat": "document_verificat",
+      "pagines": 4
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2023/CMA-roma-Resum-anual-2022.pdf": {
+      "estat": "document_verificat",
+      "pagines": 3
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2021/Resum_anual_2021.pdf": {
+      "estat": "document_verificat",
+      "pagines": 2
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2020/Resum_anual_2020.pdf": {
+      "estat": "document_verificat",
+      "pagines": 2
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2019/Resum_anual_2019.pdf": {
+      "estat": "document_verificat",
+      "pagines": 2
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2018/Resum_anual_2018.pdf": {
+      "estat": "document_verificat",
+      "pagines": 2
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2017/Resum_anual_2017.pdf": {
+      "estat": "document_verificat",
+      "pagines": 2
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2016/Resum_marques_2016.pdf": {
+      "estat": "document_verificat",
+      "pagines": 2
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2024/cma-cens-maquinaria-automotriu-2023.pdf": {
+      "estat": "document_verificat",
+      "pagines": 3
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/registres-oficials/roma/estadistiques/roma-2022/cma-cens-tractors-2022.pdf": {
+      "estat": "document_verificat",
+      "pagines": 3
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/equips-fitosanitaris/inspeccio-equips-fitosanitaris/estacions-iteaf/comarques/cma-EAPF-inscrits-inspeccionats-comarques-300626.pdf": {
+      "estat": "dades_verificades",
+      "files": 44,
+      "files_no_verificades": []
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/equips-fitosanitaris/inspeccio-equips-fitosanitaris/estacions-iteaf/comarques/cma-EAPF-inscrits-inspeccionats-comarques-311225.pdf": {
+      "estat": "resultat_parcial",
+      "files": 43,
+      "files_no_verificades": [
+        "Alta Ribagorça"
+      ]
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/equips-fitosanitaris/inspeccio-equips-fitosanitaris/estacions-iteaf/comarques/cma-EAPF-inscrits-inspeccionats-comarques-300625.pdf": {
+      "estat": "resultat_parcial",
+      "files": 40,
+      "files_no_verificades": [
+        "Alta Ribagorça",
+        "Ripollès",
+        "Val d'Aran"
+      ]
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/equips-fitosanitaris/inspeccio-equips-fitosanitaris/estacions-iteaf/comarques/EAPF-inscrits_inspeccionats_comarques_30-06-2023.pdf": {
+      "estat": "format_no_reconegut",
+      "files": 0,
+      "files_no_verificades": []
+    },
+    "https://agricultura.gencat.cat/web/.content/03-agricultura/maquinaria-agricola/equips-fitosanitaris/inspeccio-equips-fitosanitaris/estacions-iteaf/comarques/cma-EAPF-inscrits-inspeccionats-comarques-31122022.pdf": {
+      "estat": "format_no_reconegut",
+      "files": 0,
+      "files_no_verificades": []
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{"id": "f00-0", "voice": 0, "text": "Em dic Ibrahima Diallo Ndiaye.", "entities": [{"type": "nom", "value": "Ibrahima Diallo Ndiaye"}]}
+{"id": "f00-1", "voice": 0, "text": "El meu DNI és el cinc quatre set zero zero sis quatre sis e.", "entities": [{"type": "dni", "value": "54700646E"}]}
+{"id": "f00-2", "voice": 0, "text": "El meu telèfon és el sis-cents seixanta-dos, quaranta-un, vint-i-dos, seixanta-sis.", "entities": [{"type": "telefon", "value": "662412266"}]}
+{"id": "f00-3", "voice": 0, "text": "Visc a Girona, codi postal u set zero zero sis.", "entities": [{"type": "municipi", "value": "Girona"}, {"type": "codi_postal", "value": "17006"}]}
+{"id": "f00-4", "voice": 0, "text": "Voldria demanar una cita a l'oficina de treball.", "entities": []}
+{"id": "f00-5", "voice": 0, "text": "Vaig néixer el sis de setembre de mil nou-cents noranta-vuit.", "entities": [{"type": "data", "value": "1998-09-06"}]}
+{"id": "f01-0", "voice": 1, "text": "Em dic Jordi Vidal Roca.", "entities": [{"type": "nom", "value": "Jordi Vidal Roca"}]}
+{"id": "f01-1", "voice": 1, "text": "El meu DNI és el sis tres cinc sis sis set tres set ge.", "entities": [{"type": "dni", "value": "63566737G"}]}
+{"id": "f01-2", "voice": 1, "text": "El meu telèfon és el sis-cents noranta-un, trenta-un, noranta-vuit, vuitanta-dos.", "entities": [{"type": "telefon", "value": "691319882"}]}
+{"id": "f01-3", "voice": 1, "text": "Visc a Terrassa, codi postal zero vuit dos dos set.", "entities": [{"type": "municipi", "value": "Terrassa"}, {"type": "codi_postal", "value": "08227"}]}
+{"id": "f01-4", "voice": 1, "text": "Voldria demanar una cita a l'oficina de treball.", "entities": []}
+{"id": "f01-5", "voice": 1, "text": "Vaig néixer el setze de setembre de mil nou-cents vuitanta-vuit.", "entities": [{"type": "data", "value": "1988-09-16"}]}
+{"id": "f02-0", "voice": 2, "text": "Em dic Lucía Fernández Gil.", "entities": [{"type": "nom", "value": "Lucía Fernández Gil"}]}
+{"id": "f02-1", "voice": 2, "text": "El meu DNI és el tres cinc cinc quatre dos cinc vuit dos essa.", "entities": [{"type": "dni", "value": "35542582S"}]}
+{"id": "f02-2", "voice": 2, "text": "El meu telèfon és el sis-cents sis, zero dos, seixanta-tres, onze.", "entities": [{"type": "telefon", "value": "606026311"}]}
+{"id": "f02-3", "voice": 2, "text": "Visc a Barcelona, codi postal zero vuit zero tres tres.", "entities": [{"type": "municipi", "value": "Barcelona"}, {"type": "codi_postal", "value": "08033"}]}
+{"id": "f02-4", "voice": 2, "text": "Voldria demanar la renda garantida de ciutadania.", "entities": []}
+{"id": "f02-5", "voice": 2, "text": "Vaig néixer el vint-i-cinc de juliol de mil nou-cents seixanta-set.", "entities": [{"type": "data", "value": "1967-07-25"}]}
+{"id": "f03-0", "voice": 3, "text": "Em dic Carmen Jiménez Navarro.", "entities": [{"type": "nom", "value": "Carmen Jiménez Navarro"}]}
+{"id": "f03-1", "voice": 3, "text": "El meu DNI és el i grega set u vuit nou quatre nou nou ena.", "entities": [{"type": "dni", "value": "Y7189499N"}]}
+{"id": "f03-2", "voice": 3, "text": "El meu telèfon és el sis-cents noranta, trenta-nou, quaranta-nou, quaranta.", "entities": [{"type": "telefon", "value": "690394940"}]}
+{"id": "f03-3", "voice": 3, "text": "Visc a Lleida, codi postal dos cinc zero zero vuit.", "entities": [{"type": "municipi", "value": "Lleida"}, {"type": "codi_postal", "value": "25008"}]}
+{"id": "f03-4", "voice": 3, "text": "Voldria demanar el títol de família monoparental.", "entities": []}
+{"id": "f03-5", "voice": 3, "text": "Vaig néixer el sis de març de mil nou-cents seixanta-quatre.", "entities": [{"type": "data", "value": "1964-03-06"}]}
+{"id": "f04-0", "voice": 4, "text": "Em dic Carlos García López.", "entities": [{"type": "nom", "value": "Carlos García López"}]}
+{"id": "f04-1", "voice": 4, "text": "El meu DNI és el u dos sis vuit tres set sis cinc erra.", "entities": [{"type": "dni", "value": "12683765R"}]}
+{"id": "f04-2", "voice": 4, "text": "El meu telèfon és el sis-cents dinou, vint-i-nou, zero tres, vuitanta-cinc.", "entities": [{"type": "telefon", "value": "619290385"}]}
+{"id": "f04-3", "voice": 4, "text": "Visc a Barcelona, codi postal zero vuit zero zero u.", "entities": [{"type": "municipi", "value": "Barcelona"}, {"type": "codi_postal", "value": "08001"}]}
+{"id": "f04-4", "voice": 4, "text": "Voldria demanar la targeta de discapacitat.", "entities": []}
+{"id": "f04-5", "voice": 4, "text": "Vaig néixer el catorze de juliol de mil nou-cents setanta-nou.", "entities": [{"type": "data", "value": "1979-07-14"}]}
+{"id": "f05-0", "voice": 5, "text": "Em dic Lucía Fernández Gil.", "entities": [{"type": "nom", "value": "Lucía Fernández Gil"}]}
+{"id": "f05-1", "voice": 5, "text": "El meu DNI és el zeta set set zero nou sis dos dos ge.", "entities": [{"type": "dni", "value": "Z7709622G"}]}
+{"id": "f05-2", "voice": 5, "text": "El meu telèfon és el sis-cents vuitanta-cinc, zero nou, zero cinc, setanta.", "entities": [{"type": "telefon", "value": "685090570"}]}
+{"id": "f05-3", "voice": 5, "text": "Visc a Reus, codi postal quatre tres dos zero dos.", "entities": [{"type": "municipi", "value": "Reus"}, {"type": "codi_postal", "value": "43202"}]}
+{"id": "f05-4", "voice": 5, "text": "Voldria demanar una cita a l'oficina de treball.", "entities": []}
+{"id": "f05-5", "voice": 5, "text": "Vaig néixer el dinou de desembre de mil nou-cents setanta-un.", "entities": [{"type": "data", "value": "1971-12-19"}]}
+{"id": "f06-0", "voice": 6, "text": "Em dic Elena Popescu Ionescu.", "entities": [{"type": "nom", "value": "Elena Popescu Ionescu"}]}
+{"id": "f06-1", "voice": 6, "text": "El meu DNI és el zeta set u u set set quatre quatre pe.", "entities": [{"type": "dni", "value": "Z7117744P"}]}
+{"id": "f06-2", "voice": 6, "text": "El meu telèfon és el sis-cents cinquanta-set, seixanta-dos, zero tres, noranta-quatre.", "entities": [{"type": "telefon", "value": "657620394"}]}
+{"id": "f06-3", "voice": 6, "text": "Visc a Badalona, codi postal zero vuit nou u set.", "entities": [{"type": "municipi", "value": "Badalona"}, {"type": "codi_postal", "value": "08917"}]}
+{"id": "f06-4", "voice": 6, "text": "Voldria demanar una cita a l'oficina de treball.", "entities": []}
+{"id": "f06-5", "voice": 6, "text": "Vaig néixer el vint-i-un d'agost de mil nou-cents setanta-set.", "entities": [{"type": "data", "value": "1977-08-21"}]}
+{"id": "f07-0", "voice": 7, "text": "Em dic Montserrat Riera Pons.", "entities": [{"type": "nom", "value": "Montserrat Riera Pons"}]}
+{"id": "f07-1", "voice": 7, "text": "El meu DNI és el nou zero cinc sis nou u quatre sis e.", "entities": [{"type": "dni", "value": "90569146E"}]}
+{"id": "f07-2", "voice": 7, "text": "El meu telèfon és el sis-cents setanta-dos, trenta-cinc, trenta-cinc, vuitanta-un.", "entities": [{"type": "telefon", "value": "672353581"}]}
+{"id": "f07-3", "voice": 7, "text": "Visc a Lleida, codi postal dos cinc zero zero quatre.", "entities": [{"type": "municipi", "value": "Lleida"}, {"type": "codi_postal", "value": "25004"}]}
+{"id": "f07-4", "voice": 7, "text": "Voldria demanar el títol de família monoparental.", "entities": []}
+{"id": "f07-5", "voice": 7, "text": "Vaig néixer el vint-i-un de març de mil nou-cents setanta-sis.", "entities": [{"type": "data", "value": "1976-03-21"}]}
+{"id": "f08-0", "voice": 0, "text": "Em dic Oriol Serra Mas.", "entities": [{"type": "nom", "value": "Oriol Serra Mas"}]}
+{"id": "f08-1", "voice": 0, "text": "El meu DNI és el set cinc tres tres sis set quatre sis cu.", "entities": [{"type": "dni", "value": "75336746Q"}]}
+{"id": "f08-2", "voice": 0, "text": "El meu telèfon és el sis-cents cinquanta-cinc, divuit, zero tres, quaranta-dos.", "entities": [{"type": "telefon", "value": "655180342"}]}
+{"id": "f08-3", "voice": 0, "text": "Visc a Terrassa, codi postal zero vuit dos dos cinc.", "entities": [{"type": "municipi", "value": "Terrassa"}, {"type": "codi_postal", "value": "08225"}]}
+{"id": "f08-4", "voice": 0, "text": "Voldria demanar una cita a l'oficina de treball.", "entities": []}
+{"id": "f08-5", "voice": 0, "text": "Vaig néixer el vint-i-sis de febrer de mil nou-cents setanta-quatre.", "entities": [{"type": "data", "value": "1974-02-26"}]}
+{"id": "f09-0", "voice": 1, "text": "Em dic Fatima El Amrani Bouzid.", "entities": [{"type": "nom", "value": "Fatima El Amrani Bouzid"}]}
+{"id": "f09-1", "voice": 1, "text": "El meu DNI és el tres set tres sis zero u tres quatre essa.", "entities": [{"type": "dni", "value": "37360134S"}]}
+{"id": "f09-2", "voice": 1, "text": "El meu telèfon és el sis-cents vuitanta-vuit, seixanta, seixanta-un, vuitanta-set.", "entities": [{"type": "telefon", "value": "688606187"}]}
+{"id": "f09-3", "voice": 1, "text": "Visc a Reus, codi postal quatre tres dos zero sis.", "entities": [{"type": "municipi", "value": "Reus"}, {"type": "codi_postal", "value": "43206"}]}
+{"id": "f09-4", "voice": 1, "text": "Voldria demanar el títol de família monoparental.", "entities": []}
+{"id": "f09-5", "voice": 1, "text": "Vaig néixer el nou de juliol de mil nou-cents setanta-vuit.", "entities": [{"type": "data", "value": "1978-07-09"}]}
+{"id": "f10-0", "voice": 2, "text": "Em dic Xavier Pujol Grau.", "entities": [{"type": "nom", "value": "Xavier Pujol Grau"}]}
+{"id": "f10-1", "voice": 2, "text": "El meu DNI és el u vuit u vuit set cinc tres nou jota.", "entities": [{"type": "dni", "value": "18187539J"}]}
+{"id": "f10-2", "voice": 2, "text": "El meu telèfon és el sis-cents cinquanta-quatre, vint-i-tres, seixanta-cinc, zero dos.", "entities": [{"type": "telefon", "value": "654236502"}]}
+{"id": "f10-3", "voice": 2, "text": "Visc a Lleida, codi postal dos cinc zero zero set.", "entities": [{"type": "municipi", "value": "Lleida"}, {"type": "codi_postal", "value": "25007"}]}
+{"id": "f10-4", "voice": 2, "text": "Voldria demanar la targeta de discapacitat.", "entities": []}
+{"id": "f10-5", "voice": 2, "text": "Vaig néixer el vuit de gener de mil nou-cents noranta-nou.", "entities": [{"type": "data", "value": "1999-01-08"}]}
+{"id": "f11-0", "voice": 3, "text": "Em dic Fatima El Amrani Bouzid.", "entities": [{"type": "nom", "value": "Fatima El Amrani Bouzid"}]}
+{"id": "f11-1", "voice": 3, "text": "El meu DNI és el dos set quatre dos dos vuit sis set jota.", "entities": [{"type": "dni", "value": "27422867J"}]}
+{"id": "f11-2", "voice": 3, "text": "El meu telèfon és el sis-cents nou, dinou, vint-i-nou, quaranta-dos.", "entities": [{"type": "telefon", "value": "609192942"}]}
+{"id": "f11-3", "voice": 3, "text": "Visc a Terrassa, codi postal zero vuit dos dos dos.", "entities": [{"type": "municipi", "value": "Terrassa"}, {"type": "codi_postal", "value": "08222"}]}
+{"id": "f11-4", "voice": 3, "text": "Voldria demanar el títol de família nombrosa.", "entities": []}
+{"id": "f11-5", "voice": 3, "text": "Vaig néixer el dotze de gener de mil nou-cents vuitanta-set.", "entities": [{"type": "data", "value": "1987-01-12"}]}
+{"id": "f12-0", "voice": 4, "text": "Em dic Pau Torres Vila.", "entities": [{"type": "nom", "value": "Pau Torres Vila"}]}
+{"id": "f12-1", "voice": 4, "text": "El meu DNI és el set vuit set nou vuit nou tres cinc essa.", "entities": [{"type": "dni", "value": "78798935S"}]}
+{"id": "f12-2", "voice": 4, "text": "El meu telèfon és el sis-cents trenta-nou, setanta-quatre, cinquanta, seixanta-nou.", "entities": [{"type": "telefon", "value": "639745069"}]}
+{"id": "f12-3", "voice": 4, "text": "Visc a Terrassa, codi postal zero vuit dos dos sis.", "entities": [{"type": "municipi", "value": "Terrassa"}, {"type": "codi_postal", "value": "08226"}]}
+{"id": "f12-4", "voice": 4, "text": "Voldria demanar la targeta de discapacitat.", "entities": []}
+{"id": "f12-5", "voice": 4, "text": "Vaig néixer el vint de juliol de mil nou-cents noranta-un.", "entities": [{"type": "data", "value": "1991-07-20"}]}
+{"id": "f13-0", "voice": 5, "text": "Em dic Laia Ferrer Camps.", "entities": [{"type": "nom", "value": "Laia Ferrer Camps"}]}
+{"id": "f13-1", "voice": 5, "text": "El meu DNI és el u cinc cinc dos set cinc set sis te.", "entities": [{"type": "dni", "value": "15527576T"}]}
+{"id": "f13-2", "voice": 5, "text": "El meu telèfon és el sis-cents noranta-set, seixanta-tres, zero quatre, quaranta-vuit.", "entities": [{"type": "telefon", "value": "697630448"}]}
+{"id": "f13-3", "voice": 5, "text": "Visc a Manresa, codi postal zero vuit dos quatre dos.", "entities": [{"type": "municipi", "value": "Manresa"}, {"type": "codi_postal", "value": "08242"}]}
+{"id": "f13-4", "voice": 5, "text": "Voldria demanar el títol de família nombrosa.", "entities": []}
+{"id": "f13-5", "voice": 5, "text": "Vaig néixer el disset de març de mil nou-cents setanta-sis.", "entities": [{"type": "data", "value": "1976-03-17"}]}
+{"id": "f14-0", "voice": 6, "text": "Em dic Carlos García López.", "entities": [{"type": "nom", "value": "Carlos García López"}]}
+{"id": "f14-1", "voice": 6, "text": "El meu DNI és el i grega vuit set quatre u quatre vuit vuit efa.", "entities": [{"type": "dni", "value": "Y8741488F"}]}
+{"id": "f14-2", "voice": 6, "text": "El meu telèfon és el sis-cents set, setanta-un, cinquanta-tres, zero u.", "entities": [{"type": "telefon", "value": "607715301"}]}
+{"id": "f14-3", "voice": 6, "text": "Visc a Lleida, codi postal dos cinc zero zero vuit.", "entities": [{"type": "municipi", "value": "Lleida"}, {"type": "codi_postal", "value": "25008"}]}
+{"id": "f14-4", "voice": 6, "text": "Voldria demanar el títol de família monoparental.", "entities": []}
+{"id": "f14-5", "voice": 6, "text": "Vaig néixer el vint-i-sis de setembre de mil nou-cents vuitanta.", "entities": [{"type": "data", "value": "1980-09-26"}]}
+{"id": "f15-0", "voice": 7, "text": "Em dic Laia Ferrer Camps.", "entities": [{"type": "nom", "value": "Laia Ferrer Camps"}]}
+{"id": "f15-1", "voice": 7, "text": "El meu DNI és el tres zero set vuit zero cinc sis nou zeta.", "entities": [{"type": "dni", "value": "30780569Z"}]}
+{"id": "f15-2", "voice": 7, "text": "El meu telèfon és el sis-cents divuit, vuitanta, quaranta-nou, seixanta-quatre.", "entities": [{"type": "telefon", "value": "618804964"}]}
+{"id": "f15-3", "voice": 7, "text": "Visc a Barcelona, codi postal zero vuit zero tres sis.", "entities": [{"type": "municipi", "value": "Barcelona"}, {"type": "codi_postal", "value": "08036"}]}
+{"id": "f15-4", "voice": 7, "text": "Voldria demanar el títol de família nombrosa.", "entities": []}
+{"id": "f16-0", "voice": 0, "text": "Em dic Javier Martín Ruiz.", "entities": [{"type": "nom", "value": "Javier Martín Ruiz"}]}
+{"id": "f16-1", "voice": 0, "text": "El meu DNI és el dos vuit dos tres vuit u quatre tres pe.", "entities": [{"type": "dni", "value": "28238143P"}]}
+{"id": "f16-2", "voice": 0, "text": "El meu telèfon és el sis-cents seixanta-set, seixanta-dos, setanta-sis, vuitanta-tres.", "entities": [{"type": "telefon", "value": "667627683"}]}
+{"id": "f16-3", "voice": 0, "text": "Visc a Reus, codi postal quatre tres dos zero tres.", "entities": [{"type": "municipi", "value": "Reus"}, {"type": "codi_postal", "value": "43203"}]}
+{"id": "f16-4", "voice": 0, "text": "Voldria demanar la renda garantida de ciutadania.", "entities": []}
+{"id": "f17-0", "voice": 1, "text": "Em dic Pau Torres Vila.", "entities": [{"type": "nom", "value": "Pau Torres Vila"}]}
+{"id": "f17-1", "voice": 1, "text": "El meu DNI és el set vuit nou sis tres sis u set ve.", "entities": [{"type": "dni", "value": "78963617V"}]}
+{"id": "f17-2", "voice": 1, "text": "El meu telèfon és el sis-cents quaranta-tres, cinquanta-tres, vint-i-quatre, cinquanta-vuit.", "entities": [{"type": "telefon", "value": "643532458"}]}
+{"id": "f17-3", "voice": 1, "text": "Visc a Sabadell, codi postal zero vuit dos zero quatre.", "entities": [{"type": "municipi", "value": "Sabadell"}, {"type": "codi_postal", "value": "08204"}]}
+{"id": "f17-4", "voice": 1, "text": "Voldria demanar la targeta de discapacitat.", "entities": []}
+{"id": "f18-0", "voice": 2, "text": "Em dic Anna Font Rius.", "entities": [{"type": "nom", "value": "Anna Font Rius"}]}
+{"id": "f18-1", "voice": 2, "text": "El meu DNI és el dos u tres u vuit quatre tres dos pe.", "entities": [{"type": "dni", "value": "21318432P"}]}
+{"id": "f18-2", "voice": 2, "text": "El meu telèfon és el sis-cents seixanta-cinc, trenta-tres, vint-i-set, divuit.", "entities": [{"type": "telefon", "value": "665332718"}]}
+{"id": "f18-3", "voice": 2, "text": "Visc a Sabadell, codi postal zero vuit dos zero u.", "entities": [{"type": "municipi", "value": "Sabadell"}, {"type": "codi_postal", "value": "08201"}]}
+{"id": "f18-4", "voice": 2, "text": "Voldria demanar el títol de família monoparental.", "entities": []}
+{"id": "f19-0", "voice": 3, "text": "Em dic Elena Popescu Ionescu.", "entities": [{"type": "nom", "value": "Elena Popescu Ionescu"}]}
+{"id": "f19-1", "voice": 3, "text": "El meu DNI és el cinc u set nou quatre tres vuit nou e.", "entities": [{"type": "dni", "value": "51794389E"}]}
+{"id": "f19-2", "voice": 3, "text": "El meu telèfon és el sis-cents cinc, setanta-tres, setanta-tres, quaranta-vuit.", "entities": [{"type": "telefon", "value": "605737348"}]}
+{"id": "f19-3", "voice": 3, "text": "Visc a Badalona, codi postal zero vuit nou u quatre.", "entities": [{"type": "municipi", "value": "Badalona"}, {"type": "codi_postal", "value": "08914"}]}
+{"id": "f19-4", "voice": 3, "text": "Voldria demanar la targeta de discapacitat.", "entities": []}
+{"id": "f20-0", "voice": 4, "text": "Em dic Yolanda Castro Prieto.", "entities": [{"type": "nom", "value": "Yolanda Castro Prieto"}]}
+{"id": "f20-1", "voice": 4, "text": "El meu DNI és el nou tres sis nou nou quatre zero set i grega.", "entities": [{"type": "dni", "value": "93699407Y"}]}
+{"id": "f20-2", "voice": 4, "text": "El meu telèfon és el sis-cents vint-i-un, zero vuit, vint-i-sis, zero tres.", "entities": [{"type": "telefon", "value": "621082603"}]}
+{"id": "f20-3", "voice": 4, "text": "Visc a Badalona, codi postal zero vuit nou u vuit.", "entities": [{"type": "municipi", "value": "Badalona"}, {"type": "codi_postal", "value": "08918"}]}
+{"id": "f20-4", "voice": 4, "text": "Voldria demanar l'ajut al lloguer.", "entities": []}
+{"id": "f21-0", "voice": 5, "text": "Em dic Javier Martín Ruiz.", "entities": [{"type": "nom", "value": "Javier Martín Ruiz"}]}
+{"id": "f21-1", "voice": 5, "text": "El meu DNI és el cinc set dos u tres zero set tres ca.", "entities": [{"type": "dni", "value": "57213073K"}]}
+{"id": "f21-2", "voice": 5, "text": "El meu telèfon és el sis-cents quinze, setanta-quatre, noranta-un, vuitanta-un.", "entities": [{"type": "telefon", "value": "615749181"}]}
+{"id": "f21-3", "voice": 5, "text": "Visc a Manresa, codi postal zero vuit dos quatre dos.", "entities": [{"type": "municipi", "value": "Manresa"}, {"type": "codi_postal", "value": "08242"}]}
+{"id": "f21-4", "voice": 5, "text": "Voldria demanar la targeta de discapacitat.", "entities": []}
+{"id": "f22-0", "voice": 6, "text": "Em dic Pau Torres Vila.", "entities": [{"type": "nom", "value": "Pau Torres Vila"}]}
+{"id": "f22-1", "voice": 6, "text": "El meu DNI és el i grega tres u zero cinc zero vuit sis pe.", "entities": [{"type": "dni", "value": "Y3105086P"}]}
+{"id": "f22-2", "voice": 6, "text": "El meu telèfon és el sis-cents seixanta-vuit, setanta-vuit, seixanta-set, vuitanta-quatre.", "entities": [{"type": "telefon", "value": "668786784"}]}
+{"id": "f22-3", "voice": 6, "text": "Visc a Reus, codi postal quatre tres dos zero quatre.", "entities": [{"type": "municipi", "value": "Reus"}, {"type": "codi_postal", "value": "43204"}]}
+{"id": "f22-4", "voice": 6, "text": "Voldria demanar el títol de família nombrosa.", "entities": []}
+{"id": "f23-0", "voice": 7, "text": "Em dic Carlos García López.", "entities": [{"type": "nom", "value": "Carlos García López"}]}
+{"id": "f23-1", "voice": 7, "text": "El meu DNI és el i grega cinc u sis zero tres sis cinc efa.", "entities": [{"type": "dni", "value": "Y5160365F"}]}
+{"id": "f23-2", "voice": 7, "text": "El meu telèfon és el sis-cents cinquanta-un, quaranta-nou, setanta-dos, noranta.", "entities": [{"type": "telefon", "value": "651497290"}]}
+{"id": "f23-3", "voice": 7, "text": "Visc a Sabadell, codi postal zero vuit dos zero quatre.", "entities": [{"type": "municipi", "value": "Sabadell"}, {"type": "codi_postal", "value": "08204"}]}
+{"id": "f23-4", "voice": 7, "text": "Voldria demanar el títol de família monoparental.", "entities": []}

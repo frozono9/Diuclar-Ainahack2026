@@ -1,0 +1,1532 @@
+{
+  "consultada": "2026-11-25T22:45:57.695635+00:00",
+  "convocatories": {
+    "ca": [
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/educacio/convocatoria-edf-4211-2026",
+        "codi": "EDF/4211/2026",
+        "titol": "Convocatòria de personal docent EDF/4211/2026",
+        "descripcio": "Convocatòria de 1.140 places. Inclou 946 de professors d'ensenyament secundari, 26 de professors d'escoles oficials d'idiomes i 168 de mestres.",
+        "places": "1140",
+        "personal": "Funcionari",
+        "cossos": "Docents",
+        "titulacions": "Diplomatura | Grau universitari",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament d'Educació i Formació Professional",
+        "grup": "Docents",
+        "estat_publicat": "En termini d'inscripció",
+        "inscripcio_des_de": "19/11/2026 00:00",
+        "inscripcio_fins": "02/12/2026 23:59",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/educacio/convocatoria-edf-4211-2026/inscripcio-convocatoria"
+          },
+          {
+            "titol": "Calendari",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/educacio/convocatoria-edf-4211-2026/calendari"
+          },
+          {
+            "titol": "Persones admeses i excloses",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/educacio/convocatoria-edf-4211-2026/persones-admeses-excloses"
+          },
+          {
+            "titol": "Tribunals i comissions de selecció",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/educacio/convocatoria-edf-4211-2026/tribunals-comissions-seleccio"
+          },
+          {
+            "titol": "Renúncia",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/educacio/convocatoria-edf-4211-2026/renuncia"
+          },
+          {
+            "titol": "Consulta la normativa",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/educacio/convocatoria-edf-4211-2026/consulta-normativa"
+          },
+          {
+            "titol": "Ves-hi : Preguntes més freqüents",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/educacio/convocatoria-edf-4211-2026/preguntes-frequents"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-828",
+        "codi": "828",
+        "titol": "Convocatòria 828",
+        "descripcio": "Convocatòria dels processos de selecció per als cossos següents d'escala de gestió d'administració general del cos de gestió d'administració, escala auxiliar administrativa del cos auxiliar d'administració i agrupació professional de funcionaris del cos subaltern d'administració de la Generalitat de Catalunya.",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "places": "1156",
+        "personal": "Funcionari",
+        "cossos": "General d’auxiliar d’administració | General d’agrupacions professional | General de gestió d’administració",
+        "titulacions": "Grau universitari | Diplomatura | Educació secundària obligatòria",
+        "sistema": "Concurs oposició",
+        "organisme": "Direcció General de la Funció Pública",
+        "grup": "Administració i serveis",
+        "inscripcio_des_de": "31/05/2024 02:00",
+        "inscripcio_fins": "20/06/2024 02:00",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-828/inscripcio-a-la-convocatoria"
+          },
+          {
+            "titol": "Desenvolupament del procés selectiu",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-828/desenvolupament-del-proces-selectiu"
+          },
+          {
+            "titol": "Adjudicació i nomenament",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-828/adjudicacio-i-nomenament"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870",
+        "codi": "870",
+        "titol": "Convocatòria 870",
+        "descripcio": "Convocatòria de 1.325 places. Inclou 31 processos de selecció corresponents a diversos cossos i escales de personal funcionari de la Generalitat de Catalunya",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "places": "1325",
+        "personal": "Funcionari",
+        "cossos": "General de gestió d’administració | General superior d’administració | Especial de diplomatura | General d’administratiu | General d’auxiliar d’administració | General d’agrupacions professional | Especial de titulació superior",
+        "titulacions": "Grau universitari | Cicle formatiu de grau mitjà o assimilat | Diplomatura | Batxillerat | Llicenciatura | Cicle formatiu de grau superior o assimilat | Educació secundària obligatòria | No es requereix titulació",
+        "sistema": "Concurs oposició",
+        "organisme": "Escola d'Administració Pública de Catalunya",
+        "grup": "Administració i serveis",
+        "inscripcio_des_de": "03/02/2026 01:00",
+        "inscripcio_fins": "16/02/2026 01:00",
+        "seccions": [
+          {
+            "titol": "Sobre els Tribunals Qualificadors",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870/acords-tribunal"
+          },
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870/inscripcio-a-la-convocatoria"
+          },
+          {
+            "titol": "Publicació de llistes de persones aspirants admeses i excloses",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870/publicacio-llistes-persones-aspirants"
+          },
+          {
+            "titol": "Informació sobre les proves i adaptacions",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870/informacio-proves"
+          },
+          {
+            "titol": "Acreditació del coneixement de llengua catalana i/o castellana",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870/acreditacio-llengua"
+          },
+          {
+            "titol": "Ves-hi : Preguntes més freqüents",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870/preguntes-frequents"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-907",
+        "codi": "907",
+        "titol": "Convocatòria 907",
+        "descripcio": "Convocatòria del procés de selecció per accedir a l'escala d'estadística i d'anàlisi del cos superior d'administració de la Generalitat de Catalunya (grup A, subgrup A1)",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "places": "29",
+        "personal": "Funcionari",
+        "cossos": "General superior d’administració",
+        "titulacions": "Grau universitari | Llicenciatura",
+        "sistema": "Concurs oposició",
+        "organisme": "Escola d'Administració Pública de Catalunya",
+        "grup": "Administració i serveis",
+        "inscripcio_des_de": "15/09/2026 00:00",
+        "inscripcio_fins": "29/09/2026 23:59",
+        "seccions": [
+          {
+            "titol": "Sobre els Tribunals Qualificadors",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-907/acords-tribunal"
+          },
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-907/inscripcio-a-la-convocatoria"
+          },
+          {
+            "titol": "Publicació de llistes de persones aspirants admeses i excloses",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-907/publicacio-llistes-persones-aspirants"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-908",
+        "codi": "Convocatòria 908",
+        "titol": "Convocatòria 908",
+        "descripcio": "Es convoca el procés de selecció pel torn de lliure accés per proveir 32 places del cos d'advocacia (subgrup A1) de la Generalitat de Catalunya.",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "places": "32",
+        "personal": "Funcionari",
+        "cossos": "Advocacia",
+        "titulacions": "Grau universitari",
+        "sistema": "Oposició",
+        "organisme": "Escola d'Administració Pública de Catalunya",
+        "grup": "Administració i serveis",
+        "inscripcio_des_de": "09/10/2026 00:00",
+        "inscripcio_fins": "23/10/2026 23:59",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-908/inscripcio-a-la-convocatoria"
+          },
+          {
+            "titol": "Sobre els Tribunals Qualificadors",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-908/acords-tribunal"
+          },
+          {
+            "titol": "Publicació de llistes de persones aspirants admeses i excloses",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-908/publicacio-llistes-persones-aspirants"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/agricultura/convocatoria-larp-001-26",
+        "codi": "LARP/001/26",
+        "titol": "Convocatòria LARP/001/26",
+        "descripcio": "Procés selectiu de nou accés per a la provisió de 27 places en règim de personal laboral",
+        "places": "27",
+        "personal": "Laboral",
+        "cossos": "Oficial de 1a, manteniment | Periodista | Diplomat o diplomada en infermeria - infermeria del treball | Tècnic o tècnica especialista - cuiner o cuinera | Tècnic o tècnica especialista - informàtic o informàtica | Conductor o Conductora (carnet C) | Governant o Governanta | Oficial o Oficiala de 1a - maquinista | Oficial o Oficiala de 1a - agrari o agrària | Conductor o Conductora (carnet b) | Personal de serveis especialitzats  peó, netejador o netejadora | Auxiliar d’internat | Guarda",
+        "titulacions": "Grau universitari | Cicle formatiu de grau mitjà o assimilat | Diplomatura | Batxillerat | Llicenciatura | Cicle formatiu de grau superior o assimilat | Educació secundària obligatòria | No es requereix titulació | Certificat d'escolaritat",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament d'Agricultura, Ramaderia, Pesca i Alimentació",
+        "grup": "Administració i serveis",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "inscripcio_des_de": "07/05/2026 00:00",
+        "inscripcio_fins": "20/05/2026 23:59",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/agricultura/convocatoria-larp-001-26/inscripcio-a-la-convocatoria"
+          },
+          {
+            "titol": "Llistes de persones aspirants admeses i excloses",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/agricultura/convocatoria-larp-001-26/llistes-persones-admeses-excloses"
+          },
+          {
+            "titol": "Informació sobre les proves",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/agricultura/convocatoria-larp-001-26/informacio-proves"
+          },
+          {
+            "titol": "Enunciats i plantilles de la 1a prova",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/agricultura/convocatoria-larp-001-26/enunciats-plantilles-primera-prova"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/drets-socials/convo-dsi-L003-26-terapeuta-ocupacional",
+        "codi": "DSI/L003/26",
+        "titol": "Convocatòria DSI/L003/26 – Terapeuta ocupacional",
+        "descripcio": "Procés de selecció de nou accés, mitjançant el sistema de concurs oposició, per proveir una plaça de la categoria professional de terapeuta ocupacional (grup B, subgrup B1), en règim de personal laboral fix.",
+        "places": "1",
+        "personal": "Laboral",
+        "cossos": "Terapeuta ocupacional",
+        "titulacions": "Diplomatura | Grau universitari",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament de Drets Socials i Inclusió",
+        "grup": "Servei d’Atenció a la Vellesa",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "inscripcio_des_de": "21/07/2026 09:00",
+        "inscripcio_fins": "04/08/2026 08:59",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/drets-socials/convo-dsi-L003-26-terapeuta-ocupacional/inscripcio-a-la-convocatoria"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/drets-socials/convocatoria-L001-26-periodista",
+        "codi": "DSI/L001/26",
+        "titol": "Convocatòria DSI/L001/26 - Periodista",
+        "descripcio": "Procés de selecció de nou accés, mitjançant el sistema de concurs oposició, per proveir dues places de la categoria professional de periodista (grup A, subgrup A1), en règim de personal laboral fix.",
+        "places": "2",
+        "personal": "Laboral",
+        "cossos": "Periodista",
+        "titulacions": "Grau universitari | Llicenciatura",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament de Drets Socials i Inclusió",
+        "grup": "Administració i serveis",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "inscripcio_des_de": "09/02/2026 09:00",
+        "inscripcio_fins": "05/03/2026 08:59",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/drets-socials/convocatoria-L001-26-periodista/inscripcio"
+          },
+          {
+            "titol": "Desenvolupament del procés selectiu",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/drets-socials/convocatoria-L001-26-periodista/proces-selectiu"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/drets-socials/convocatoria-L002-25-auxiliar-geriatria",
+        "codi": "DSI/L002/25",
+        "titol": "Convocatòria DSI/L002/25 – Categoria auxiliar de geriatria",
+        "descripcio": "Convocatòria del procés de selecció de nou accés, mitjançant el sistema de concurs oposició, per proveir 40 places de la categoria professional d'auxiliar de geriatria (grup D, subgrup D1) en règim de personal laboral fix del Departament de Drets Socials i Inclusió",
+        "places": "40",
+        "personal": "Laboral",
+        "cossos": "Auxiliar de geriatria",
+        "titulacions": "Cicle formatiu de grau mitjà o assimilat | Educació secundària obligatòria",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament de Drets Socials i Inclusió",
+        "grup": "Servei d’Atenció a la Vellesa",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "inscripcio_des_de": "14/11/2025 00:00",
+        "inscripcio_fins": "12/12/2025 23:59",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/drets-socials/convocatoria-L002-25-auxiliar-geriatria/inscripcio-a-la-convocatoria"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/drets-socials/convocatoria-L002-26-cambrer-netejador",
+        "codi": "DSI/L002/26",
+        "titol": "Convocatòria DSI/L002/26 - Cambrer/a Netejador/a",
+        "descripcio": "Procés de selecció per cobrir 6 places de personal laboral fix al departament mitjançant el sistema de concurs oposició de la categoria Cambrer/a-netejador/a.",
+        "places": "6",
+        "personal": "Laboral",
+        "cossos": "Cambrer o cambrera-netejadora",
+        "titulacions": "Cicle formatiu de grau mitjà o assimilat | Educació secundària obligatòria",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament de Drets Socials i Inclusió",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "inscripcio_des_de": "20/07/2026 09:00",
+        "inscripcio_fins": "03/08/2026 08:59",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/drets-socials/convocatoria-L002-26-cambrer-netejador/inscripcio-a-la-convocatoria"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/empresa/convocatoria-iu-l001-26",
+        "codi": "IU/L001/26",
+        "titol": "Convocatòria IU/L001/26",
+        "descripcio": "Concurs oposició per cobrir places de personal laboral al Departament d’Empresa i Treball (IU/L001/26)",
+        "places": "6",
+        "personal": "Laboral",
+        "cossos": "Metge o metgessa de medicina del treball | Periodista | Protocol-relacions públiques",
+        "titulacions": "Diplomatura | Grau universitari | Llicenciatura",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament d'Empresa i Treball",
+        "grup": "Administració i serveis",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "inscripcio_des_de": "29/09/2026 00:00",
+        "inscripcio_fins": "13/10/2026 23:59",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/empresa/convocatoria-iu-l001-26/inscripcio-a-la-convocatoria"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-001-25",
+        "codi": "LISP/001/25",
+        "titol": "Convocatòria LISP/001/25",
+        "descripcio": "Concurs de canvi de destinació per a 209 places de personal laboral fix del Departament d'Interior i Seguretat pública",
+        "places": "209",
+        "personal": "Laboral",
+        "cossos": "Analista informàtic o informàtica | Periodista | Metge o metgessa - medicina del Treball | Diplomat o diplomada en infermeria - infermeria del treball | Infermeria serveis assistencials | Tècnic o tècnica especialista - informàtic o informàtica | Tècnic o tècnica especialista - en manteniment | Tècnic o tècnica especialista - so i imatge | Conductor o Conductora (carnet C) | Responsable de magatzem | Conductor o Conductora (carnet b) | Emmagatzemador o Emmagatzemadora | Oficial de 1a, manteniment | Telefonista",
+        "titulacions": "Cicle formatiu de grau mitjà o assimilat | Diplomatura | Grau universitari | Batxillerat | Cicle formatiu de grau superior o assimilat | Educació secundària obligatòria",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament d'Interior i Seguretat Pública",
+        "grup": "Administració i serveis",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "inscripcio_des_de": "04/06/2025 00:00",
+        "inscripcio_fins": "25/06/2025 23:59",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-001-25/inscripcio"
+          },
+          {
+            "titol": "Llistes de persones admeses i excloses",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-001-25/llistes"
+          },
+          {
+            "titol": "Informació sobre les proves",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-001-25/informacio-proves"
+          },
+          {
+            "titol": "Resultat de les proves",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-001-25/resultat-proves"
+          },
+          {
+            "titol": "Mèrits i capacitats",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-001-25/merits-i-capacitats"
+          },
+          {
+            "titol": "Adjudicació i nomenament",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-001-25/adjudicacio-i-nomenament"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-002-26",
+        "codi": "LISP/002/26",
+        "titol": "Convocatòria LISP/002/26",
+        "descripcio": "Concurs de canvi de destinació per a 28 places de personal laboral fix de la Direcció General de Protecció Civil",
+        "places": "28",
+        "personal": "Laboral",
+        "cossos": "Tècnic o tècnica especialista - operador o operadora de control de protecció civil",
+        "titulacions": "Batxillerat | Cicle formatiu de grau superior o assimilat",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament d'Interior i Seguretat Pública",
+        "grup": "Administració i serveis",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "inscripcio_des_de": "17/04/2026 00:00",
+        "inscripcio_fins": "08/05/2026 23:59",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-002-26/inscripcio"
+          },
+          {
+            "titol": "Llistes de persones admeses i excloses",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-002-26/llista"
+          },
+          {
+            "titol": "Informació sobre la prova",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-002-26/informacio-prova"
+          },
+          {
+            "titol": "Resultat de la prova",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-002-26/resultat-prova"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-003-26",
+        "codi": "LISP/003/26",
+        "titol": "Convocatòria LISP/003/26",
+        "descripcio": "Concurs de canvi de destinació per a 189 places de personal laboral fix de la Direcció General de Prevenció, Extinció d'Incendis i Salvamanets",
+        "places": "189",
+        "personal": "Laboral",
+        "cossos": "Tècnic o tècnica especialista - operador o operadora de control de bombers",
+        "titulacions": "Batxillerat | Cicle formatiu de grau superior o assimilat",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament d'Interior i Seguretat Pública",
+        "grup": "Bombers",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "inscripcio_des_de": "17/04/2026 00:00",
+        "inscripcio_fins": "08/05/2026 23:59",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-003-26/inscripcio"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-004-26",
+        "codi": "LISP/004/26",
+        "titol": "Convocatòria LISP/004/26",
+        "descripcio": "Concurs de canvi de destinació de 44 places de personal laboral fix de la Direcció General d'Agents Rurals.",
+        "places": "44",
+        "personal": "Laboral",
+        "cossos": "Tècnic o tècnica especialista - operador o operadora de control d’agents rurals",
+        "titulacions": "Batxillerat | Cicle formatiu de grau superior o assimilat",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament d'Interior i Seguretat Pública",
+        "grup": "Agents rurals",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "inscripcio_des_de": "22/04/2026 00:01",
+        "inscripcio_fins": "18/05/2026 23:59",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-004-26/inscripcio"
+          },
+          {
+            "titol": "Llistes de persones admeses i excloses",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-004-26/llistes"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-005-26",
+        "codi": "LISP/005/26",
+        "titol": "Convocatòria LISP/005/26",
+        "descripcio": "Concurs de canvi de destinació per a 9 places de personal laboral fix de la categoria D1 oficial/a de 1a, especialitat taller-ràdio a la Direcció de Serveis del Departament d'Interior i Seguretat pública",
+        "places": "9",
+        "personal": "Laboral",
+        "cossos": "Oficial o Oficiala de 1a - taller-ràdio",
+        "titulacions": "Cicle formatiu de grau mitjà o assimilat | Educació secundària obligatòria | Certificat d'escolaritat",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament d'Interior i Seguretat Pública",
+        "grup": "Administració i serveis",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "inscripcio_des_de": "27/02/2026 00:00",
+        "inscripcio_fins": "19/03/2026 23:59",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-005-26/inscripcio"
+          },
+          {
+            "titol": "Llistes de persones admeses i excloses",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-005-26/llistes"
+          },
+          {
+            "titol": "Informació sobre la prova",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-005-26/informacio-prova"
+          },
+          {
+            "titol": "Mèrits i capacitats",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-005-26/merits-i-capacitats"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-100-25",
+        "codi": "LISP/100/25",
+        "titol": "Convocatòria LISP/100/25",
+        "descripcio": "Concurs d'oposició de 55 places de personal laboral fix de les categoria professional de tècnic/a especialista, de les especialitats d'operador/a de control de protecció civil, d'operador/a de control de bombers i d'operador/a de control d'agents rurals",
+        "places": "55",
+        "personal": "Laboral",
+        "cossos": "Tècnic o tècnica especialista - operador o operadora de control d’agents rurals | Tècnic o tècnica especialista - operador o operadora de control de bombers | Tècnic o tècnica especialista - operador o operadora de control de protecció civil",
+        "titulacions": "Batxillerat | Cicle formatiu de grau superior o assimilat",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament d'Interior i Seguretat Pública",
+        "grup": "Administració i serveis | Bombers | Agents rurals",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "inscripcio_des_de": "28/01/2025 00:00",
+        "inscripcio_fins": "17/02/2025 23:59",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-100-25/inscripcio"
+          },
+          {
+            "titol": "Llistes de persones admeses i excloses",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-100-25/llistes"
+          },
+          {
+            "titol": "Informació sobre les proves",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-100-25/informacio-proves"
+          },
+          {
+            "titol": "Resultat de les proves",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-100-25/resultat-proves"
+          },
+          {
+            "titol": "Mèrits i capacitats",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-100-25/merits-i-capacitats"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-100-26",
+        "codi": "LISP/100/26",
+        "titol": "Convocatòria LISP/100/26",
+        "descripcio": "Concurs d'oposició per cobrir una plaça de categoria D1 conductor/a (carnet B)",
+        "places": "10",
+        "personal": "Laboral",
+        "cossos": "Conductor o Conductora (carnet b)",
+        "titulacions": "Cicle formatiu de grau mitjà o assimilat | Educació secundària obligatòria | Certificat d'escolaritat",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament d'Interior i Seguretat Pública",
+        "grup": "Administració i serveis",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "inscripcio_des_de": "19/02/2026 00:00",
+        "inscripcio_fins": "04/03/2026 23:59",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-100-26/inscripcio"
+          },
+          {
+            "titol": "Llistes de persones admeses i excloses",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-100-26/llistes"
+          },
+          {
+            "titol": "Informació sobre les proves",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-100-26/informacio-proves"
+          },
+          {
+            "titol": "Resultat de les proves",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-100-26/resultat-proves"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-200-25",
+        "codi": "LISP/200/25",
+        "titol": "Convocatòria LISP/200/25",
+        "descripcio": "Convocatòria de processos selectius de nou accés per cobrir en règim de personal laboral fix places de les categories professionals de periodista, de tècnic/a especialista, especialitat informàtic/a, i d'oficial/a de 1a, especialitat manteniment",
+        "places": "15",
+        "personal": "Laboral",
+        "cossos": "Periodista | Tècnic o tècnica especialista - informàtic o informàtica | Oficial de 1a, manteniment",
+        "titulacions": "Grau universitari | Llicenciatura | Batxillerat | Cicle formatiu de grau mitjà o assimilat",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament d'Interior i Seguretat Pública",
+        "grup": "Administració i serveis",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "inscripcio_des_de": "13/03/2025 13:20",
+        "inscripcio_fins": "09/04/2025 13:20",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-200-25/inscripcio"
+          },
+          {
+            "titol": "Llistes de persones admeses i excloses",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-200-25/llistes"
+          },
+          {
+            "titol": "Informació sobre les proves",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-200-25/informacio-proves"
+          },
+          {
+            "titol": "Qüestionaris i plantilles de respostes",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-200-25/questionaris"
+          },
+          {
+            "titol": "Qualificacions i fase de concurs",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-200-25/resultats-proves"
+          },
+          {
+            "titol": "Mèrits i capacitats",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-200-25/merits-i-capacitats"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-200-26",
+        "codi": "LISP/200/26",
+        "titol": "Convocatòria LISP/200/26",
+        "descripcio": "Concurs d'oposició per cobrir 5 places de C1 conductor/a (carnet C).",
+        "places": "5",
+        "personal": "Laboral",
+        "cossos": "Conductor o Conductora (carnet C)",
+        "titulacions": "Batxillerat | Cicle formatiu de grau superior o assimilat",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament d'Interior i Seguretat Pública",
+        "grup": "Administració i serveis",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "inscripcio_des_de": "28/05/2026 00:01",
+        "inscripcio_fins": "10/06/2026 23:59",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-200-26/inscripcio"
+          },
+          {
+            "titol": "Llistes de persones admeses i excloses",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-200-26/llistes"
+          },
+          {
+            "titol": "Informació sobre les proves",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-200-26/informacio-proves"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-400-25",
+        "codi": "LISP/400/26",
+        "titol": "Convocatòria LISP/400/25",
+        "descripcio": "Concurs d'oposició per cobrir una plaça C1 tècnic/a especialista de so i imatge, una plaça de categoria D1 emmagatzemador/a i una plaça D1 oficial de 1a de taller de ràdio",
+        "places": "3",
+        "personal": "Laboral",
+        "cossos": "Tècnic o tècnica especialista so i imatge | Emmagatzemador o Emmagatzemadora | Oficial o Oficiala de 1a - taller-ràdio",
+        "titulacions": "Cicle formatiu de grau mitjà o assimilat | Batxillerat | Cicle formatiu de grau superior o assimilat | Educació secundària obligatòria",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament d'Interior i Seguretat Pública",
+        "grup": "Administració i serveis",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "inscripcio_des_de": "21/10/2025 00:00",
+        "inscripcio_fins": "17/11/2025 23:59",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-400-25/inscripcio"
+          },
+          {
+            "titol": "Llistes de persones admeses i excloses",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-400-25/llistes"
+          },
+          {
+            "titol": "Informació sobre les proves",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-400-25/informacio-proves"
+          },
+          {
+            "titol": "Resultat de les proves",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-400-25/resultat-proves"
+          },
+          {
+            "titol": "Mèrits i capacitats",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-400-25/merits-i-capacitats"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-400-26",
+        "codi": "LISP/400/26",
+        "titol": "Convocatòria LISP/400/26",
+        "descripcio": "Concurs d'oposició per cobrir una plaça de categoria C1 tècnic/a especialista, especialitat manteniment",
+        "places": "1",
+        "personal": "Laboral",
+        "cossos": "Tècnic o tècnica especialista - en manteniment",
+        "titulacions": "Batxillerat | Cicle formatiu de grau superior o assimilat",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament d'Interior i Seguretat Pública",
+        "grup": "Administració i serveis",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "inscripcio_des_de": "31/03/2026 00:00",
+        "inscripcio_fins": "15/04/2026 23:59",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-400-26/inscripcio"
+          },
+          {
+            "titol": "Llistes de persones admeses i excloses",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-400-26/llistes"
+          },
+          {
+            "titol": "Informació sobre les proves",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-400-26/informacio-proves"
+          },
+          {
+            "titol": "Resultat de les proves",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-400-26/resultat-proves"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-500-26",
+        "codi": "LISP/500/26",
+        "titol": "Convocatòria LISP/500/26",
+        "descripcio": "Concurs d'oposició per cobrir 4 places de les categories A1 periodista, D1 telefonista i D1 oficial/a de manteniment",
+        "places": "4",
+        "personal": "Laboral",
+        "cossos": "Periodista | Telefonista | Oficial o Oficiala de 1a - manteniment",
+        "titulacions": "Cicle formatiu de grau mitjà o assimilat | Grau universitari | Educació secundària obligatòria | Certificat d'escolaritat",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament d'Interior i Seguretat Pública",
+        "grup": "Administració i serveis",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "inscripcio_des_de": "31/03/2026 00:00",
+        "inscripcio_fins": "15/04/2026 23:59",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-500-26/inscripcio"
+          },
+          {
+            "titol": "Llistes de persones admeses i excloses",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-500-26/llistes"
+          },
+          {
+            "titol": "Resolució categoria D1 Telefonista",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-500-26/resolucio-categoria-d1-telefonista"
+          },
+          {
+            "titol": "Informació sobre les proves",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-500-26/informacio-proves"
+          },
+          {
+            "titol": "Resultat de les proves",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-500-26/resultats"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-501-26",
+        "codi": "LISP/501/26",
+        "titol": "Convocatòria LISP/501/26",
+        "descripcio": "Concurs d'oposició per cobrir 1 plaça C1 tècnic/a especialista operador/a de control d'agents rurals",
+        "places": "1",
+        "personal": "Laboral",
+        "cossos": "Tècnic o tècnica especialista - operador o operadora de control d’agents rurals",
+        "titulacions": "Batxillerat | Cicle formatiu de grau superior o assimilat",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament d'Interior i Seguretat Pública",
+        "grup": "Agents rurals",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "inscripcio_des_de": "07/05/2026 00:01",
+        "inscripcio_fins": "20/05/2026 23:59",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-501-26/inscripcio"
+          },
+          {
+            "titol": "Llistes de persones admeses i excloses",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-501-26/llistes"
+          },
+          {
+            "titol": "Informació sobre les proves",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-501-26/informacio-proves"
+          },
+          {
+            "titol": "Resultat de les proves",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-501-26/resultat-proves"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-502-26",
+        "codi": "LISP/502/26",
+        "titol": "Convocatòria LISP/502/26",
+        "descripcio": "Concurs d'oposició per cobrir 5 places de les categories professionals C2 conductor/a (carnet C), C2 especialista d'oficis, D1 conductor/a (carnet B) i D1 oficial/a de 1a de manteniment",
+        "places": "5",
+        "personal": "Laboral",
+        "cossos": "Conductor o Conductora (carnet b) | Conductor o Conductora (carnet C) | Oficial de 1a, manteniment",
+        "titulacions": "Cicle formatiu de grau mitjà o assimilat | Batxillerat | Cicle formatiu de grau superior o assimilat | Educació secundària obligatòria | Certificat d'escolaritat",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament d'Interior i Seguretat Pública",
+        "grup": "Administració i serveis",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "inscripcio_des_de": "05/11/2026 00:00",
+        "inscripcio_fins": "18/11/2026 23:59",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-502-26/inscripcio"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-600-26",
+        "codi": "LISP/600/26",
+        "titol": "Convocatòria LISP/600/26",
+        "descripcio": "Concurs d'oposició per cobrir 1 plaça de diplomat/ada en infermeria, especialitat d'infermeria del treball de categoria B1",
+        "places": "1",
+        "personal": "Laboral",
+        "cossos": "Diplomat o diplomada en infermeria - infermeria del treball",
+        "titulacions": "Diplomatura | Grau universitari",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament d'Interior i Seguretat Pública",
+        "grup": "Administració i serveis",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "inscripcio_des_de": "11/06/2026 14:53",
+        "inscripcio_fins": "25/06/2026 14:53",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-600-26/inscripcio"
+          },
+          {
+            "titol": "Llistes de persones admeses i excloses",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-600-26/llistes"
+          },
+          {
+            "titol": "Informació sobre les proves",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-600-26/informacio-proves"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-700-26",
+        "codi": "LISP/700/26",
+        "titol": "Convocatòria LISP/700/26",
+        "descripcio": "Concurs d'oposició per cobrir 3 places de la categoria professional C1 tècnic/a especialista operador/a de control de protecció civil",
+        "places": "3",
+        "personal": "Laboral",
+        "cossos": "Tècnic o tècnica especialista - operador o operadora de control de protecció civil",
+        "titulacions": "Batxillerat | Cicle formatiu de grau superior o assimilat",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament d'Interior i Seguretat Pública",
+        "grup": "Administració i serveis",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "inscripcio_des_de": "29/10/2026 00:01",
+        "inscripcio_fins": "11/11/2026 23:59",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/interior/convocatoria-lisp-700-26/inscripcio"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l007-2026",
+        "codi": "PRE/L007/2026",
+        "titol": "Convocatòria PRE/L007/2026",
+        "descripcio": "Es convoca la categoria professional Periodista (A1)",
+        "places": "9",
+        "personal": "Laboral",
+        "cossos": "Periodista",
+        "titulacions": "Grau universitari",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament de la Presidència",
+        "grup": "Administració i serveis",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "inscripcio_des_de": "20/06/2026 02:00",
+        "inscripcio_fins": "07/07/2026 01:59",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l007-2026/inscripcio-a-la-convocatoria"
+          },
+          {
+            "titol": "Publicació de les llistes de persones aspirants admeses i excloses",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l007-2026/llistes-persones-admeses-excloses"
+          },
+          {
+            "titol": "Informació sobre les proves",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l007-2026/informacio-proves"
+          },
+          {
+            "titol": "Publicació dels enunciats i plantilles",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l007-2026/enunciats"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l008-2026",
+        "codi": "PRE/L008/2026",
+        "titol": "Convocatòria PRE/L008/2026",
+        "descripcio": "Es convoquen les categories professionals de personal laboral de tècnic/a especialista-cuiner (C1), tècnic/a especialista-manteniment (C1), tècnic/a especialista-so i imatge (C1), oficial/a de 1a manteniment (D1) i porter/a (E)",
+        "places": "8",
+        "personal": "Laboral",
+        "cossos": "Tècnic o tècnica especialista so i imatge | Oficial de 1a, cuiner o cuinera | Oficial de 1a, manteniment | Tècnica especialista-manteniment | Portera",
+        "titulacions": "Cicle formatiu de grau mitjà o assimilat | Batxillerat | Cicle formatiu de grau superior o assimilat | Educació secundària obligatòria | Certificat d'escolaritat",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament de la Presidència",
+        "grup": "Administració i serveis",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "inscripcio_des_de": "20/06/2026 02:00",
+        "inscripcio_fins": "07/07/2026 01:59",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l008-2026/inscripcio-a-la-convocatoria"
+          },
+          {
+            "titol": "Publicació de les llistes de persones aspirants admeses i excloses",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l008-2026/llistes-persones-admeses-excloses"
+          },
+          {
+            "titol": "Informació sobre les proves",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l008-2026/informacio-proves"
+          },
+          {
+            "titol": "Publicació dels enunciats i plantilles",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l008-2026/enunciats"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l009-2026",
+        "codi": "PRE/009/2026",
+        "titol": "Convocatòria PRE/L009/2026",
+        "descripcio": "Es convoca la categoria professional tècnic/a de preimpressió i producció (A3)",
+        "places": "2",
+        "personal": "Laboral",
+        "cossos": "Tècnic a de preimpressió i producció",
+        "titulacions": "Grau universitari | Llicenciatura",
+        "sistema": "Concurs oposició",
+        "organisme": "Departament de la Presidència",
+        "grup": "Administració i serveis",
+        "estat_publicat": "Finalitzat el termini d'inscripció",
+        "inscripcio_des_de": "12/06/2026 02:00",
+        "inscripcio_fins": "27/06/2026 01:59",
+        "seccions": [
+          {
+            "titol": "Inscripció a la convocatòria",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l009-2026/inscripcio-a-la-convocatoria"
+          },
+          {
+            "titol": "Publicació de les llistes de persones aspirants admeses i excloses",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l009-2026/llistes-persones-admeses-excloses"
+          },
+          {
+            "titol": "Informació sobre les proves",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l009-2026/informacio-proves"
+          },
+          {
+            "titol": "Publicació dels enunciats i plantilles",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l009-2026/enunciats"
+          }
+        ]
+      }
+    ],
+    "es": [
+      {
+        "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/educacio/convocatoria-edf-4211-2026",
+        "codi": "EDF/4211/2026",
+        "titol": "Convocatoria de personal docente EDF/4211/2026",
+        "descripcio": "Convoca 1.140 plazas. Incluye 946 para profesores de secundaria, 26 para profesores oficiales de idiomas y 168 para profesores de primaria.",
+        "places": "1140",
+        "personal": "Funcionario",
+        "cossos": "Profesores",
+        "titulacions": "Diplomatura | Grado universitario",
+        "sistema": "Concurso oposición",
+        "organisme": "Departamento de Educación y Formación Profesional",
+        "grup": "Docentes",
+        "estat_publicat": "En el plazo de inscripción:",
+        "inscripcio_des_de": "19/11/2026 00:00",
+        "inscripcio_fins": "02/12/2026 23:59",
+        "seccions": [
+          {
+            "titol": "Inscripción en la convocatoria",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/educacio/convocatoria-edf-4211-2026/inscripcio-convocatoria"
+          },
+          {
+            "titol": "Calendario",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/educacio/convocatoria-edf-4211-2026/calendari"
+          },
+          {
+            "titol": "Personas admitidas y excluidas",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/educacio/convocatoria-edf-4211-2026/persones-admeses-excloses"
+          },
+          {
+            "titol": "Comités de selección y tribunales",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/educacio/convocatoria-edf-4211-2026/tribunals-comissions-seleccio"
+          },
+          {
+            "titol": "Renuncia",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/educacio/convocatoria-edf-4211-2026/renuncia"
+          },
+          {
+            "titol": "Consulta la normativa",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/educacio/convocatoria-edf-4211-2026/consulta-normativa"
+          },
+          {
+            "titol": "Accede : Preguntas frecuentes",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/educacio/convocatoria-edf-4211-2026/preguntes-frequents"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-828",
+        "codi": "828",
+        "titol": "Convocatoria 828",
+        "descripcio": "Convocatoria de los procesos de selección para los siguientes cuerpos de escala de gestión de administración general del cuerpo de gestión de administración, escala auxiliar administrativa del cuerpo auxiliar de administración y agrupación profesional de funcionarios del cuerpo subalterno de administración de la Generalitat de Catalunya.",
+        "estat_publicat": "Finalizado el plazo de inscripción",
+        "places": "1156",
+        "personal": "Funcionario",
+        "cossos": "General de Asistente Administrativo | Grupos Profesionales Generales | Gestión de la Administración General",
+        "titulacions": "Grado universitario | Diplomatura | Educación secundaria obligatoria",
+        "sistema": "Concurso oposición",
+        "organisme": "Dirección General de la Función Pública",
+        "grup": "Administración y servicios",
+        "inscripcio_des_de": "31/05/2024 02:00",
+        "inscripcio_fins": "20/06/2024 02:00",
+        "seccions": [
+          {
+            "titol": "Inscripción a la convocatoria",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-828/inscripcio-a-la-convocatoria"
+          },
+          {
+            "titol": "Desarrollo del proceso selectivo",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-828/desenvolupament-del-proces-selectiu"
+          },
+          {
+            "titol": "Adjudicación y nombramiento",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-828/adjudicacio-i-nomenament"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870",
+        "codi": "870",
+        "titol": "Convocatoria 870",
+        "descripcio": "Convocatoria de 1.325 plazas. Incluye 31 procesos de selección correspondientes a diversos cuerpos y escalas de personal funcionario de la Generalitat de Catalunya.",
+        "estat_publicat": "Finalizado el plazo de inscripción",
+        "places": "1325",
+        "personal": "Funcionario",
+        "cossos": "Gestión de la Administración General | General Superior de Administración | Diploma Especial | Administración General | General de Asistente Administrativo | Grupos Profesionales Generales | Grado Especial Superior",
+        "titulacions": "Grado universitario | Ciclo formativo de grado medio o asimilado | Diplomatura | Bachillerato | Licenciatura | Ciclo formativo de grado superior o asimilado | Educación secundaria obligatoria | No se requiere titulación",
+        "sistema": "Concurso oposición",
+        "organisme": "Escuela de Administración Pública de Cataluña",
+        "grup": "Administración y servicios",
+        "inscripcio_des_de": "03/02/2026 01:00",
+        "inscripcio_fins": "16/02/2026 01:00",
+        "seccions": [
+          {
+            "titol": "Sobre los Tribunales Calificadores",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870/acords-tribunal"
+          },
+          {
+            "titol": "Inscripción a la convocatoria",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870/inscripcio-a-la-convocatoria"
+          },
+          {
+            "titol": "Publicación de listas de personas aspirantes admitidas y excluidas",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870/publicacio-llistes-persones-aspirants"
+          },
+          {
+            "titol": "Información sobre las pruebas y adaptaciones",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870/informacio-proves"
+          },
+          {
+            "titol": "Acreditación del conocimiento de lengua catalana y/o castellana",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870/acreditacio-llengua"
+          },
+          {
+            "titol": "Accede : Preguntas más frecuentes",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870/preguntes-frequents"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-907",
+        "codi": "907",
+        "titol": "Convocatoria 907",
+        "descripcio": "Convocatoria para el proceso de selección para acceder a la escala de estadística y análisis del órgano administrativo superior de la Generalitat de Catalunya (grupo A, subgrupo A1)",
+        "estat_publicat": "Finalizado el plazo de inscripción",
+        "places": "29",
+        "personal": "Funcionario",
+        "cossos": "General Superior de Administración",
+        "titulacions": "Grado universitario | Licenciatura",
+        "sistema": "Concurso oposición",
+        "organisme": "Escuela de Administración Pública de Cataluña",
+        "grup": "Administración y servicios",
+        "inscripcio_des_de": "15/09/2026 00:00",
+        "inscripcio_fins": "29/09/2026 23:59",
+        "seccions": [
+          {
+            "titol": "Acerca de las Juntas de Selección",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-907/acords-tribunal"
+          },
+          {
+            "titol": "Registro para la convocatoria",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-907/inscripcio-a-la-convocatoria"
+          },
+          {
+            "titol": "Publicación de listas de solicitantes admitidos y excluidos",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-907/publicacio-llistes-persones-aspirants"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-908",
+        "codi": "Convocatòria 908",
+        "titol": "Convocatoria 908",
+        "descripcio": "Se anuncia el proceso de selección para el cambio de acceso libre para cubrir 32 puestos en la profesión jurídica (subgrupo A1) de la Generalitat de Catalunya.",
+        "estat_publicat": "Finalizado el plazo de inscripción",
+        "places": "32",
+        "personal": "Funcionario",
+        "cossos": "Defensa",
+        "titulacions": "Grado universitario",
+        "sistema": "Oposición",
+        "organisme": "Escuela de Administración Pública de Cataluña",
+        "grup": "Administración y servicios",
+        "inscripcio_des_de": "09/10/2026 00:00",
+        "inscripcio_fins": "23/10/2026 23:59",
+        "seccions": [
+          {
+            "titol": "Acerca de las Juntas de Selección",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-908/acords-tribunal"
+          },
+          {
+            "titol": "Registro para la convocatoria",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-908/inscripcio-a-la-convocatoria"
+          },
+          {
+            "titol": "Publicación de listas de solicitantes admitidos y excluidos",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-908/publicacio-llistes-persones-aspirants"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/laboral/agricultura/convocatoria-larp-001-26",
+        "codi": "LARP/001/26",
+        "titol": "Convocatoria LARP/001/26",
+        "descripcio": "Proceso de selección de nuevo acceso para la provisión de 27 puestos en el régimen de personal empleado",
+        "places": "27",
+        "personal": "Laboral",
+        "cossos": "Oficial de 1a, manteniment | Periodista | Diplomat o diplomada en infermeria - infermeria del treball | Tècnic o tècnica especialista - cuiner o cuinera | Tècnic o tècnica especialista - informàtic o informàtica | Conductor o Conductora (carnet C) | Governant o Governanta | Oficial o Oficiala de 1a - maquinista | Oficial o Oficiala de 1a - agrari o agrària | Conductor o Conductora (carnet b) | Personal de serveis especialitzats  peó, netejador o netejadora | Auxiliar d’internat | Guarda",
+        "titulacions": "Grado universitario | Ciclo formativo de grado medio o asimilado | Diplomatura | Bachillerato | Licenciatura | Ciclo formativo de grado superior o asimilado | Educación secundaria obligatoria | No se requiere titulación | Certificado de educación",
+        "sistema": "Concurso oposición",
+        "organisme": "Departamento de Agricultura, Ganadería, Pesca y Alimentación",
+        "grup": "Administración y servicios",
+        "estat_publicat": "Finalizado el plazo de inscripción",
+        "inscripcio_des_de": "07/05/2026 00:00",
+        "inscripcio_fins": "20/05/2026 23:59",
+        "seccions": [
+          {
+            "titol": "Desenvolupament del procés selectiu",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/laboral/agricultura/convocatoria-larp-001-26/desenvolupament-del-proces-selectiu"
+          },
+          {
+            "titol": "Adjudicació i nomenament",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/laboral/agricultura/convocatoria-larp-001-26/adjudicacio-i-nomenament"
+          },
+          {
+            "titol": "Información sobre las pruebas",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/laboral/agricultura/convocatoria-larp-001-26/informacio-proves"
+          },
+          {
+            "titol": "Inscripción a la convocatoria",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/laboral/agricultura/convocatoria-larp-001-26/inscripcio-a-la-convocatoria"
+          },
+          {
+            "titol": "Listas de personas admitidas y excluidas",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/laboral/agricultura/convocatoria-larp-001-26/llistes-persones-admeses-excloses"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l007-2026",
+        "codi": "PRE/L007/2026",
+        "titol": "Convocatoria PRE/L007/2026",
+        "descripcio": "Se convoca la categoría profesional Periodista (A1)",
+        "places": "9",
+        "personal": "Laboral",
+        "cossos": "Periodista",
+        "titulacions": "Grado universitario",
+        "sistema": "Concurso oposición",
+        "organisme": "Departamento de la Presidencia",
+        "grup": "Administración y servicios",
+        "estat_publicat": "Finalizado el plazo de inscripción",
+        "inscripcio_des_de": "20/06/2026 02:00",
+        "inscripcio_fins": "07/07/2026 01:59",
+        "seccions": [
+          {
+            "titol": "Inscripción a la convocatoria",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l007-2026/inscripcio-a-la-convocatoria"
+          },
+          {
+            "titol": "Publicación de las listas de solicitantes admitidos y excluidos",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l007-2026/llistes-persones-admeses-excloses"
+          },
+          {
+            "titol": "Información sobre las pruebas",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l007-2026/informacio-proves"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l008-2026",
+        "codi": "PRE/L008/2026",
+        "titol": "Convocatoria PRE/L008/2026",
+        "descripcio": "Se convocan las categorías profesionales de personal laboral de técnico/a especialista-cocinero (C1), técnico/a especialista-mantenimiento (C1), técnico/a especialista-sonido e imagen (C1), oficial/a de 1ª mantenimiento (D1) y portero/a (E)",
+        "places": "8",
+        "personal": "Laboral",
+        "cossos": "Tècnic o tècnica especialista so i imatge | Oficial de 1a, cuiner o cuinera | Oficial de 1a, manteniment | Tècnica especialista-manteniment | Portera",
+        "titulacions": "Ciclo formativo de grado medio o asimilado | Bachillerato | Ciclo formativo de grado superior o asimilado | Educación secundaria obligatoria | Certificado de educación",
+        "sistema": "Concurso oposición",
+        "organisme": "Departamento de la Presidencia",
+        "grup": "Administración y servicios",
+        "estat_publicat": "Finalizado el plazo de inscripción",
+        "inscripcio_des_de": "20/06/2026 02:00",
+        "inscripcio_fins": "07/07/2026 01:59",
+        "seccions": [
+          {
+            "titol": "Inscripción a la convocatoria",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l008-2026/inscripcio-a-la-convocatoria"
+          },
+          {
+            "titol": "Publicación de las listas de solicitantes admitidos y excluidos",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l008-2026/llistes-persones-admeses-excloses"
+          },
+          {
+            "titol": "Información sobre las pruebas",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l008-2026/informacio-proves"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l009-2026",
+        "codi": "PRE/009/2026",
+        "titol": "Convocatoria PRE/L009/2026",
+        "descripcio": "Se anuncia la categoría profesional de técnico de preimpresión y producción (A3)",
+        "places": "2",
+        "personal": "Laboral",
+        "cossos": "Tècnic a de preimpressió i producció",
+        "titulacions": "Grado universitario | Licenciatura",
+        "sistema": "Concurso oposición",
+        "organisme": "Departamento de la Presidencia",
+        "grup": "Administración y servicios",
+        "estat_publicat": "Finalizado el plazo de inscripción",
+        "inscripcio_des_de": "12/06/2026 02:00",
+        "inscripcio_fins": "27/06/2026 01:59",
+        "seccions": [
+          {
+            "titol": "Inscripción a la convocatoria",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l009-2026/inscripcio-a-la-convocatoria"
+          },
+          {
+            "titol": "Publicación de las listas de solicitantes admitidos y excluidos",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l009-2026/llistes-persones-admeses-excloses"
+          },
+          {
+            "titol": "Información sobre las pruebas",
+            "url": "https://web.gencat.cat/es/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l009-2026/informacio-proves"
+          }
+        ]
+      }
+    ],
+    "en": [
+      {
+        "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/educacio/convocatoria-edf-4211-2026",
+        "codi": "EDF/4211/2026",
+        "titol": "Call for teaching staff EDF/4211/2026",
+        "descripcio": "Call for 1,140 positions. Includes 946 for secondary school teachers, 26 for official language school teachers, and 168 for primary school teachers.",
+        "places": "1140",
+        "personal": "Official",
+        "cossos": "Teachers",
+        "titulacions": "Diploma | University degree",
+        "sistema": "Competitive examination",
+        "organisme": "Department of Education and Vocational Training",
+        "grup": "Teachers",
+        "estat_publicat": "Within the registration period:",
+        "inscripcio_des_de": "19/11/2026 00:00",
+        "inscripcio_fins": "02/12/2026 23:59",
+        "seccions": [
+          {
+            "titol": "Registration for the call",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/educacio/convocatoria-edf-4211-2026/inscripcio-convocatoria"
+          },
+          {
+            "titol": "Calendar",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/educacio/convocatoria-edf-4211-2026/calendari"
+          },
+          {
+            "titol": "Admitted and excluded persons",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/educacio/convocatoria-edf-4211-2026/persones-admeses-excloses"
+          },
+          {
+            "titol": "Selection committees and tribunals",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/educacio/convocatoria-edf-4211-2026/tribunals-comissions-seleccio"
+          },
+          {
+            "titol": "Resignation",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/educacio/convocatoria-edf-4211-2026/renuncia"
+          },
+          {
+            "titol": "Check the regulations",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/educacio/convocatoria-edf-4211-2026/consulta-normativa"
+          },
+          {
+            "titol": "Go there : Frequently Asked Questions",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/educacio/convocatoria-edf-4211-2026/preguntes-frequents"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-828",
+        "codi": "828",
+        "titol": "Call 828",
+        "descripcio": "Call for the selection processes for the following bodies of the general administration management scale of the administration management body, administrative auxiliary scale of the auxiliary administration body and professional group of civil servants of the subordinate administrative body of the Generalitat de Catalunya.",
+        "estat_publicat": "Registration deadline closed",
+        "places": "1156",
+        "personal": "Official",
+        "cossos": "General of Administrative Assistant | General Professional Groups | General Administration Management",
+        "titulacions": "University degree | Diploma | Compulsory Secondary Education",
+        "sistema": "Competitive examination",
+        "organisme": "Directorate-General for the Civil Service",
+        "grup": "Administration and services",
+        "inscripcio_des_de": "31/05/2024 02:00",
+        "inscripcio_fins": "20/06/2024 02:00",
+        "seccions": [
+          {
+            "titol": "Registration for the call",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-828/inscripcio-a-la-convocatoria"
+          },
+          {
+            "titol": "Development of the selection process",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-828/desenvolupament-del-proces-selectiu"
+          },
+          {
+            "titol": "Award and appointment",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-828/adjudicacio-i-nomenament"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870",
+        "codi": "870",
+        "titol": "Call 870",
+        "descripcio": "Call for 1,325 places. It includes 31 selection processes corresponding to various bodies and scales of civil servants of the Generalitat de Catalunya",
+        "estat_publicat": "Registration deadline closed",
+        "places": "1325",
+        "personal": "Official",
+        "cossos": "General Administration Management | Senior General of Administration | Diploma Special | General Administrative | General of Administrative Assistant | General Professional Groups | Special Higher Degree",
+        "titulacions": "University degree | Intermediate level training cycle or equivalent | Diploma | Baccalaureate | Bachelor's degree | Higher level training cycle or equivalent | Compulsory Secondary Education | No qualification required",
+        "sistema": "Competitive examination",
+        "organisme": "School of Public Administration of Catalonia",
+        "grup": "Administration and services",
+        "inscripcio_des_de": "03/02/2026 01:00",
+        "inscripcio_fins": "16/02/2026 01:00",
+        "seccions": [
+          {
+            "titol": "About the Selection Boards",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870/acords-tribunal"
+          },
+          {
+            "titol": "Registration for the call",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870/inscripcio-a-la-convocatoria"
+          },
+          {
+            "titol": "Publication of lists of admitted and excluded applicants",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870/publicacio-llistes-persones-aspirants"
+          },
+          {
+            "titol": "Information on tests and adaptations",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870/informacio-proves"
+          },
+          {
+            "titol": "Accreditation of knowledge of the Catalan and/or Spanish language",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870/acreditacio-llengua"
+          },
+          {
+            "titol": "Go there : Frequently asked questions",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870/preguntes-frequents"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-907",
+        "codi": "907",
+        "titol": "Call 907",
+        "descripcio": "Call for the selection process to access the statistics and analysis scale of the senior administrative body of the Generalitat de Catalunya (group A, subgroup A1)",
+        "estat_publicat": "Registration deadline closed",
+        "places": "29",
+        "personal": "Official",
+        "cossos": "Senior General of Administration",
+        "titulacions": "University degree | Bachelor's degree",
+        "sistema": "Competitive examination",
+        "organisme": "School of Public Administration of Catalonia",
+        "grup": "Administration and services",
+        "inscripcio_des_de": "15/09/2026 00:00",
+        "inscripcio_fins": "29/09/2026 23:59",
+        "seccions": [
+          {
+            "titol": "Registration for the call",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-907/inscripcio-a-la-convocatoria"
+          },
+          {
+            "titol": "About the Selection Boards",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-907/acords-tribunal"
+          },
+          {
+            "titol": "Publication of lists of admitted and excluded applicants",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-907/publicacio-llistes-persones-aspirants"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-908",
+        "codi": "Convocatòria 908",
+        "titol": "Call 908",
+        "descripcio": "The selection process for the free access shift to fill 32 positions in the legal profession (subgroup A1) of the Generalitat de Catalunya is announced.",
+        "estat_publicat": "Registration deadline closed",
+        "places": "32",
+        "personal": "Official",
+        "cossos": "Advocacy",
+        "titulacions": "University degree",
+        "sistema": "Opposition",
+        "organisme": "School of Public Administration of Catalonia",
+        "grup": "Administration and services",
+        "inscripcio_des_de": "09/10/2026 00:00",
+        "inscripcio_fins": "23/10/2026 23:59",
+        "seccions": [
+          {
+            "titol": "About the Selection Boards",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-908/acords-tribunal"
+          },
+          {
+            "titol": "Registration for the call",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-908/inscripcio-a-la-convocatoria"
+          },
+          {
+            "titol": "Publication of lists of admitted and excluded applicants",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-908/publicacio-llistes-persones-aspirants"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l007-2026",
+        "codi": "PRE/L007/2026",
+        "titol": "Call PRE/L007/2026",
+        "descripcio": "The professional category Journalist (A1) is announced",
+        "places": "9",
+        "personal": "Labor",
+        "cossos": "Periodista",
+        "titulacions": "University degree",
+        "sistema": "Competitive examination",
+        "organisme": "Department of the Presidency",
+        "grup": "Administration and services",
+        "estat_publicat": "Registration deadline closed",
+        "inscripcio_des_de": "20/06/2026 02:00",
+        "inscripcio_fins": "07/07/2026 01:59",
+        "seccions": [
+          {
+            "titol": "Registration for the call",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l007-2026/inscripcio-a-la-convocatoria"
+          },
+          {
+            "titol": "Publication of the lists of admitted and excluded applicants",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l007-2026/llistes-persones-admeses-excloses"
+          },
+          {
+            "titol": "Information about the tests",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l007-2026/informacio-proves"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l008-2026",
+        "codi": "PRE/L008/2026",
+        "titol": "Call PRE/L008/2026",
+        "descripcio": "The professional categories of specialist technician-cook (C1), specialist technician-maintenance (C1), specialist technician-sound and image (C1), 1st maintenance officer (D1) and doorman (E) are announced",
+        "places": "8",
+        "personal": "Labor",
+        "cossos": "Tècnic o tècnica especialista so i imatge | Oficial de 1a, cuiner o cuinera | Oficial de 1a, manteniment | Tècnica especialista-manteniment | Portera",
+        "titulacions": "Intermediate level training cycle or equivalent | Baccalaureate | Higher level training cycle or equivalent | Compulsory Secondary Education | Certificate of schooling",
+        "sistema": "Competitive examination",
+        "organisme": "Department of the Presidency",
+        "grup": "Administration and services",
+        "estat_publicat": "Registration deadline closed",
+        "inscripcio_des_de": "20/06/2026 02:00",
+        "inscripcio_fins": "07/07/2026 01:59",
+        "seccions": [
+          {
+            "titol": "Registration for the call",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l008-2026/inscripcio-a-la-convocatoria"
+          },
+          {
+            "titol": "Publication of the lists of admitted and excluded applicants",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l008-2026/llistes-persones-admeses-excloses"
+          },
+          {
+            "titol": "Information about the tests",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l008-2026/informacio-proves"
+          }
+        ]
+      },
+      {
+        "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l009-2026",
+        "codi": "PRE/009/2026",
+        "titol": "Call PRE/L009/2026",
+        "descripcio": "The professional category of prepress and production technician (A3) is announced",
+        "places": "2",
+        "personal": "Labor",
+        "cossos": "Tècnic a de preimpressió i producció",
+        "titulacions": "University degree | Bachelor's degree",
+        "sistema": "Competitive examination",
+        "organisme": "Department of the Presidency",
+        "grup": "Administration and services",
+        "estat_publicat": "Registration deadline closed",
+        "inscripcio_des_de": "12/06/2026 02:00",
+        "inscripcio_fins": "27/06/2026 01:59",
+        "seccions": [
+          {
+            "titol": "Registration for the call",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l009-2026/inscripcio-a-la-convocatoria"
+          },
+          {
+            "titol": "Publication of the lists of admitted and excluded applicants",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l009-2026/llistes-persones-admeses-excloses"
+          },
+          {
+            "titol": "Information about the tests",
+            "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/laboral/presidencia/convocatoria-pre-l009-2026/informacio-proves"
+          }
+        ]
+      }
+    ]
+  }
+}

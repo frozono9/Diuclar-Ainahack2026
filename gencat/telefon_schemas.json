@@ -1,0 +1,1036 @@
+{
+  "servei": "gencat.telefon_mcp",
+  "contracte": "docs/mcp.md",
+  "tools": [
+    {
+      "name": "buscar_tramit",
+      "description": "Cerca tràmits de la Generalitat a partir del que explica la persona.",
+      "inputSchema": {
+        "properties": {
+          "q": {
+            "maxLength": 300,
+            "minLength": 1,
+            "type": "string"
+          },
+          "idioma": {
+            "default": "ca",
+            "enum": [
+              "ca",
+              "es"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "q"
+        ],
+        "type": "object"
+      },
+      "outputSchema": {
+        "$defs": {
+          "Font": {
+            "properties": {
+              "dataset": {
+                "type": "string"
+              },
+              "data_snapshot": {
+                "type": "string"
+              },
+              "llicencia": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "dataset",
+              "data_snapshot",
+              "llicencia"
+            ],
+            "type": "object"
+          },
+          "Tramit": {
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "titol": {
+                "type": "string"
+              },
+              "que_es": {
+                "type": "string"
+              },
+              "organisme": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "per_internet": {
+                "type": "boolean"
+              },
+              "puntuacio": {
+                "type": "number"
+              },
+              "curat": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "id",
+              "titol",
+              "que_es",
+              "organisme",
+              "per_internet",
+              "puntuacio",
+              "curat"
+            ],
+            "type": "object"
+          }
+        },
+        "properties": {
+          "resultats": {
+            "items": {
+              "$ref": "#/$defs/Tramit"
+            },
+            "type": "array"
+          },
+          "altra_administracio": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object"
+          },
+          "font": {
+            "$ref": "#/$defs/Font"
+          }
+        },
+        "required": [
+          "resultats",
+          "font"
+        ],
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      },
+      "_meta": {
+        "fase": "descobrir"
+      }
+    },
+    {
+      "name": "ver_tramit",
+      "description": "Consulta un tràmit: sense modalitat llista les modalitats; amb modalitat en dona terminis, taxes, canals, silenci i els camps demanats.",
+      "inputSchema": {
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "modalitat": {
+            "anyOf": [
+              {
+                "minimum": 1,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "camps": {
+            "anyOf": [
+              {
+                "items": {
+                  "enum": [
+                    "requisits",
+                    "documents",
+                    "passos",
+                    "formulari"
+                  ],
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "idioma": {
+            "default": "ca",
+            "enum": [
+              "ca",
+              "es"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "type": "object"
+      },
+      "outputSchema": {
+        "$defs": {
+          "Font": {
+            "properties": {
+              "dataset": {
+                "type": "string"
+              },
+              "data_snapshot": {
+                "type": "string"
+              },
+              "llicencia": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "dataset",
+              "data_snapshot",
+              "llicencia"
+            ],
+            "type": "object"
+          }
+        },
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "titol": {
+            "type": "string"
+          },
+          "curat": {
+            "type": "boolean"
+          },
+          "modalitats": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "nota": {
+            "type": "string"
+          },
+          "modalitat": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "terminis": {
+            "type": "string"
+          },
+          "taxes": {
+            "type": "string"
+          },
+          "canals": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "silenci": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "requisits": {
+            "anyOf": [
+              {
+                "items": {
+                  "additionalProperties": true,
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "documents": {
+            "anyOf": [
+              {
+                "items": {
+                  "additionalProperties": true,
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "passos": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "formulari": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "url_fitxa": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "font": {
+            "$ref": "#/$defs/Font"
+          }
+        },
+        "required": [
+          "id",
+          "titol",
+          "curat",
+          "url_fitxa",
+          "font"
+        ],
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      },
+      "_meta": {
+        "fase": "descobrir"
+      }
+    },
+    {
+      "name": "oficines_properes",
+      "description": "Troba les 3 oficines més properes (treball, OAC o registre) a un municipi o a unes coordenades.",
+      "inputSchema": {
+        "properties": {
+          "tipus": {
+            "enum": [
+              "treball",
+              "oac",
+              "registre"
+            ],
+            "type": "string"
+          },
+          "municipi": {
+            "anyOf": [
+              {
+                "maxLength": 300,
+                "minLength": 1,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "lat": {
+            "anyOf": [
+              {
+                "maximum": 43.5,
+                "minimum": 40,
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "lon": {
+            "anyOf": [
+              {
+                "maximum": 3.5,
+                "minimum": 0,
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          }
+        },
+        "required": [
+          "tipus"
+        ],
+        "type": "object"
+      },
+      "outputSchema": {
+        "$defs": {
+          "Font": {
+            "properties": {
+              "dataset": {
+                "type": "string"
+              },
+              "data_snapshot": {
+                "type": "string"
+              },
+              "llicencia": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "dataset",
+              "data_snapshot",
+              "llicencia"
+            ],
+            "type": "object"
+          },
+          "Oficina": {
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "nom": {
+                "type": "string"
+              },
+              "adreca": {
+                "type": "string"
+              },
+              "municipi": {
+                "type": "string"
+              },
+              "telefon": {
+                "type": "string"
+              },
+              "horari": {
+                "type": "string"
+              },
+              "distancia_km": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "id",
+              "nom",
+              "adreca",
+              "municipi"
+            ],
+            "type": "object"
+          }
+        },
+        "properties": {
+          "oficines": {
+            "items": {
+              "$ref": "#/$defs/Oficina"
+            },
+            "type": "array"
+          },
+          "municipi": {
+            "type": "string"
+          },
+          "font": {
+            "$ref": "#/$defs/Font"
+          }
+        },
+        "required": [
+          "oficines",
+          "font"
+        ],
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      },
+      "_meta": {
+        "fase": "cita"
+      }
+    },
+    {
+      "name": "validar_formulari",
+      "description": "Valida les dades del formulari d'un tràmit i diu què falta o què és incorrecte.",
+      "inputSchema": {
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "dades": {
+            "additionalProperties": true,
+            "type": "object"
+          }
+        },
+        "required": [
+          "id",
+          "dades"
+        ],
+        "type": "object"
+      },
+      "outputSchema": {
+        "$defs": {
+          "Error": {
+            "properties": {
+              "camp": {
+                "type": "string"
+              },
+              "motiu": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "camp",
+              "motiu"
+            ],
+            "type": "object"
+          }
+        },
+        "properties": {
+          "ok": {
+            "type": "boolean"
+          },
+          "falten": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "falten_etiquetes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "errors": {
+            "items": {
+              "$ref": "#/$defs/Error"
+            },
+            "type": "array"
+          },
+          "avisos": {
+            "items": {
+              "$ref": "#/$defs/Error"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "ok",
+          "falten",
+          "errors",
+          "avisos"
+        ],
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      },
+      "_meta": {
+        "fase": "formulari"
+      }
+    },
+    {
+      "name": "presentar_sollicitud",
+      "description": "Presenta la sol·licitud (simulada) amb les dades validades; cal confirmat=true.",
+      "inputSchema": {
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "dades": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "confirmat": {
+            "default": false,
+            "type": "boolean"
+          },
+          "idioma": {
+            "default": "ca",
+            "enum": [
+              "ca",
+              "es"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "dades"
+        ],
+        "type": "object"
+      },
+      "outputSchema": {
+        "properties": {
+          "numero_registre": {
+            "type": "string"
+          },
+          "data": {
+            "type": "string"
+          },
+          "estat": {
+            "type": "string"
+          },
+          "tramit": {
+            "type": "string"
+          },
+          "propers_passos": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "termini_resolucio": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "simulat": {
+            "type": "boolean"
+          },
+          "canal_real": {
+            "type": "string"
+          },
+          "duplicat": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "numero_registre",
+          "data",
+          "estat",
+          "tramit",
+          "propers_passos",
+          "termini_resolucio",
+          "simulat",
+          "canal_real"
+        ],
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      },
+      "_meta": {
+        "fase": "formulari"
+      }
+    },
+    {
+      "name": "disponibilitat_cita",
+      "description": "Dona fins a 5 hores lliures de cita prèvia en una oficina, en dies laborables de 9 a 14 h.",
+      "inputSchema": {
+        "properties": {
+          "oficina_id": {
+            "maxLength": 300,
+            "minLength": 1,
+            "type": "string"
+          },
+          "des_de": {
+            "anyOf": [
+              {
+                "format": "date",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          }
+        },
+        "required": [
+          "oficina_id"
+        ],
+        "type": "object"
+      },
+      "outputSchema": {
+        "$defs": {
+          "Franja": {
+            "properties": {
+              "franja_id": {
+                "type": "string"
+              },
+              "data": {
+                "type": "string"
+              },
+              "hora": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "franja_id",
+              "data",
+              "hora"
+            ],
+            "type": "object"
+          },
+          "Oficina": {
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "nom": {
+                "type": "string"
+              },
+              "adreca": {
+                "type": "string"
+              },
+              "municipi": {
+                "type": "string"
+              },
+              "telefon": {
+                "type": "string"
+              },
+              "horari": {
+                "type": "string"
+              },
+              "distancia_km": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "id",
+              "nom",
+              "adreca",
+              "municipi"
+            ],
+            "type": "object"
+          }
+        },
+        "properties": {
+          "oficina": {
+            "$ref": "#/$defs/Oficina"
+          },
+          "franges": {
+            "items": {
+              "$ref": "#/$defs/Franja"
+            },
+            "type": "array"
+          },
+          "missatge": {
+            "type": "string"
+          },
+          "simulat": {
+            "type": "boolean"
+          },
+          "canal_real": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "oficina",
+          "franges",
+          "simulat",
+          "canal_real"
+        ],
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      },
+      "_meta": {
+        "fase": "cita"
+      }
+    },
+    {
+      "name": "reservar_cita",
+      "description": "Reserva (simulada) una hora de cita prèvia; cal confirmat=true.",
+      "inputSchema": {
+        "properties": {
+          "oficina_id": {
+            "maxLength": 300,
+            "minLength": 1,
+            "type": "string"
+          },
+          "franja_id": {
+            "maxLength": 300,
+            "minLength": 1,
+            "type": "string"
+          },
+          "nom": {
+            "maxLength": 300,
+            "minLength": 1,
+            "type": "string"
+          },
+          "telefon": {
+            "maxLength": 300,
+            "minLength": 1,
+            "type": "string"
+          },
+          "motiu": {
+            "maxLength": 300,
+            "minLength": 1,
+            "type": "string"
+          },
+          "confirmat": {
+            "default": false,
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "oficina_id",
+          "franja_id",
+          "nom",
+          "telefon",
+          "motiu"
+        ],
+        "type": "object"
+      },
+      "outputSchema": {
+        "$defs": {
+          "Oficina": {
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "nom": {
+                "type": "string"
+              },
+              "adreca": {
+                "type": "string"
+              },
+              "municipi": {
+                "type": "string"
+              },
+              "telefon": {
+                "type": "string"
+              },
+              "horari": {
+                "type": "string"
+              },
+              "distancia_km": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "id",
+              "nom",
+              "adreca",
+              "municipi"
+            ],
+            "type": "object"
+          }
+        },
+        "properties": {
+          "codi_cita": {
+            "type": "string"
+          },
+          "oficina": {
+            "$ref": "#/$defs/Oficina"
+          },
+          "data": {
+            "type": "string"
+          },
+          "hora": {
+            "type": "string"
+          },
+          "simulat": {
+            "type": "boolean"
+          },
+          "canal_real": {
+            "type": "string"
+          },
+          "duplicat": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "codi_cita",
+          "oficina",
+          "data",
+          "hora",
+          "simulat",
+          "canal_real"
+        ],
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      },
+      "_meta": {
+        "fase": "cita"
+      }
+    },
+    {
+      "name": "estat_expedient",
+      "description": "Consulta l'estat d'una sol·licitud pel número de registre.",
+      "inputSchema": {
+        "properties": {
+          "numero_registre": {
+            "maxLength": 300,
+            "minLength": 1,
+            "type": "string"
+          },
+          "idioma": {
+            "default": "ca",
+            "enum": [
+              "ca",
+              "es"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "numero_registre"
+        ],
+        "type": "object"
+      },
+      "outputSchema": {
+        "properties": {
+          "numero_registre": {
+            "type": "string"
+          },
+          "tramit": {
+            "type": "string"
+          },
+          "estat": {
+            "type": "string"
+          },
+          "data_estat": {
+            "type": "string"
+          },
+          "propera_accio": {
+            "type": "string"
+          },
+          "termini_resolucio": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "documents_requerits": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "termini_esmena": {
+            "type": "string"
+          },
+          "motiu": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "numero_registre",
+          "tramit",
+          "estat",
+          "data_estat",
+          "propera_accio",
+          "termini_resolucio"
+        ],
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      },
+      "_meta": {
+        "fase": "seguiment"
+      }
+    },
+    {
+      "name": "derivar_a_huma",
+      "description": "Passa la trucada a una persona del 012 amb el motiu i un resum del cas.",
+      "inputSchema": {
+        "properties": {
+          "motiu": {
+            "enum": [
+              "peticio_usuari",
+              "fora_abast",
+              "crisi",
+              "errors_reconeixement",
+              "dades_invalides",
+              "verificador",
+              "altre"
+            ],
+            "type": "string"
+          },
+          "resum": {
+            "maxLength": 1000,
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "motiu",
+          "resum"
+        ],
+        "type": "object"
+      },
+      "outputSchema": {
+        "properties": {
+          "derivat": {
+            "type": "boolean"
+          },
+          "cua": {
+            "type": "string"
+          },
+          "temps_espera_estimat": {
+            "type": "string"
+          },
+          "simulat": {
+            "type": "boolean"
+          },
+          "canal_real": {
+            "type": "string"
+          },
+          "avis": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "derivat",
+          "cua",
+          "temps_espera_estimat",
+          "simulat",
+          "canal_real"
+        ],
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      },
+      "_meta": {
+        "fase": "sempre"
+      }
+    }
+  ]
+}

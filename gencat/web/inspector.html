@@ -1,0 +1,879 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>012 / STS Pipeline Inspector · AinaHack 2026</title>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --panel: #111622;
+    --panel-2: #161d2c;
+    --border: #232d42;
+    --ink: #e8edf7;
+    --muted: #8b98b1;
+    --accent: #38bdf8;
+    --accent-soft: rgba(56, 189, 248, .12);
+    --green: #22c55e;
+    --green-soft: rgba(34, 197, 94, .12);
+    --amber: #f59e0b;
+    --amber-soft: rgba(245, 158, 11, .14);
+    --red: #ef4444;
+    --red-soft: rgba(239, 68, 68, .14);
+    --purple: #a78bfa;
+    --purple-soft: rgba(167, 139, 250, .14);
+    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 14px;
+    line-height: 1.45;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Header */
+  header {
+    background: var(--panel);
+    border-bottom: 1px solid var(--border);
+    padding: 10px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 14px; }
+  .bars {
+    display: inline-block; width: 16px; height: 11px; border-radius: 2px;
+    background: repeating-linear-gradient(180deg, #fcdd09 0 2px, #da121a 2px 3.5px);
+  }
+  .pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 3px 9px; border-radius: 999px; font-size: 11.5px; font-family: var(--mono);
+    border: 1px solid var(--border); background: var(--panel-2); color: var(--muted);
+  }
+  .pill.live { color: var(--green); border-color: rgba(34,197,94,.35); background: var(--green-soft); }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+  .header-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .mode-group {
+    display: inline-flex; background: var(--bg); border: 1px solid var(--border);
+    border-radius: 8px; padding: 2px;
+  }
+  .mode-btn {
+    border: none; background: transparent; color: var(--muted); font-size: 12px;
+    padding: 4px 10px; border-radius: 6px; cursor: pointer; font-weight: 500;
+  }
+  .mode-btn.active { background: var(--panel-2); color: var(--ink); }
+  .btn-ghost {
+    background: var(--panel-2); color: var(--ink); border: 1px solid var(--border);
+    border-radius: 8px; padding: 5px 10px; font-size: 12px; cursor: pointer; text-decoration: none;
+  }
+  .btn-ghost:hover { border-color: #3a4a6b; }
+
+  /* Layout */
+  .grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 420px 1fr;
+    min-height: 0;
+  }
+  @media (max-width: 1020px) {
+    .grid { grid-template-columns: 1fr; }
+  }
+
+  /* Left: Citizen / STS Chat */
+  .left-pane {
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    background: #0d111a;
+    min-height: 0;
+  }
+  .pane-title {
+    padding: 10px 16px;
+    font-size: 11.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .presets {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .preset {
+    background: var(--panel); border: 1px solid var(--border); color: #cbd5e1;
+    border-radius: 999px; padding: 4px 10px; font-size: 11.5px; cursor: pointer;
+    transition: border-color .15s, background .15s;
+  }
+  .preset:hover { border-color: var(--accent); background: var(--accent-soft); color: #fff; }
+  .preset .tag { color: var(--accent); font-family: var(--mono); font-size: 10px; margin-right: 4px; }
+
+  .messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .msg { display: flex; flex-direction: column; gap: 6px; }
+  .msg.user { align-items: flex-end; }
+  .bubble {
+    max-width: 92%;
+    padding: 10px 13px;
+    border-radius: 12px;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+  .msg.user .bubble { background: #1d3557; color: #f1f5f9; border: 1px solid #2b4d7c; }
+  .msg.bot .bubble { background: var(--panel); border: 1px solid var(--border); color: var(--ink); }
+  .msg-meta {
+    font-size: 11px; font-family: var(--mono); color: var(--muted);
+    display: flex; gap: 8px; flex-wrap: wrap; align-items: center;
+  }
+  .badge {
+    padding: 1px 7px; border-radius: 5px; font-size: 10.5px; font-weight: 600; font-family: var(--mono);
+  }
+  .badge.tramits { background: var(--accent-soft); color: var(--accent); }
+  .badge.mcp { background: var(--purple-soft); color: var(--purple); }
+  .badge.journey { background: var(--green-soft); color: var(--green); }
+  .badge.municipal { background: var(--amber-soft); color: var(--amber); }
+  .badge.crisis { background: var(--red-soft); color: var(--red); }
+
+  .card-mini {
+    background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px;
+    padding: 9px 12px; font-size: 12.5px;
+  }
+  .card-mini .ctitle { font-weight: 600; margin-bottom: 4px; }
+  .card-mini a { color: var(--accent); text-decoration: none; word-break: break-all; font-size: 12px; }
+  .card-mini a:hover { text-decoration: underline; }
+
+  .composer {
+    padding: 12px 14px;
+    border-top: 1px solid var(--border);
+    background: var(--panel);
+    display: flex;
+    gap: 8px;
+  }
+  .composer input {
+    flex: 1; background: var(--bg); border: 1px solid var(--border); color: var(--ink);
+    border-radius: 10px; padding: 9px 12px; font-size: 14px; outline: none;
+  }
+  .composer input:focus { border-color: var(--accent); }
+  .composer button {
+    background: var(--accent); color: #06131f; border: none; border-radius: 10px;
+    padding: 9px 16px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .composer button:disabled { opacity: .45; cursor: wait; }
+
+  /* Right: Architecture Graph + Telemetry */
+  .right-pane {
+    overflow-y: auto;
+    padding: 16px 20px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  /* Metrics strip */
+  .metrics {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 10px;
+  }
+  @media (max-width: 1280px) { .metrics { grid-template-columns: repeat(3, 1fr); } }
+  .metric {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+    padding: 10px 12px;
+  }
+  .metric .label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  .metric .val { font-size: 20px; font-weight: 700; font-family: var(--mono); margin-top: 2px; }
+  .metric .sub { font-size: 11px; color: var(--muted); margin-top: 2px; }
+  .metric.ttfs .val { color: var(--green); }
+  .metric.warn .val { color: var(--amber); }
+
+  /* Graph container */
+  .graph-card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 14px 16px;
+  }
+  .graph-header {
+    display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;
+    font-size: 12px; color: var(--muted);
+  }
+  .graph-wrap { width: 100%; overflow-x: auto; }
+  svg.arch { width: 100%; min-width: 700px; height: auto; display: block; }
+  .edge { fill: none; stroke: #253149; stroke-width: 2; transition: stroke .25s, stroke-width .25s; }
+  .edge.lit { stroke: var(--accent); stroke-width: 2.6; }
+  .edge.lit-green { stroke: var(--green); stroke-width: 2.6; }
+  .edge.lit-purple { stroke: var(--purple); stroke-width: 2.6; }
+  .edge.lit-amber { stroke: var(--amber); stroke-width: 2.6; }
+  .edge.lit-red { stroke: var(--red); stroke-width: 2.6; }
+
+  .node rect {
+    fill: #141b29; stroke: #2b3854; stroke-width: 1.5; rx: 10; ry: 10;
+    transition: fill .2s, stroke .2s, opacity .2s;
+  }
+  .node .ntitle { fill: #dbe4f3; font-size: 12px; font-weight: 700; font-family: var(--sans); }
+  .node .nsub { fill: #8492ab; font-size: 10px; font-family: var(--mono); }
+  .node .nms { fill: var(--accent); font-size: 10px; font-weight: 700; font-family: var(--mono); }
+  .node.dim { opacity: 0.34; }
+  .node.active rect { stroke: var(--accent); stroke-width: 2.4; fill: #12263a; animation: pulse 1s infinite alternate; }
+  .node.done rect { stroke: var(--green); stroke-width: 2; fill: #10241d; }
+  .node.done-accent rect { stroke: var(--accent); stroke-width: 2; fill: #102233; }
+  .node.done-purple rect { stroke: var(--purple); stroke-width: 2; fill: #1e1733; }
+  .node.done-amber rect { stroke: var(--amber); stroke-width: 2; fill: #2b2110; }
+  .node.done-red rect { stroke: var(--red); stroke-width: 2; fill: #2d1318; }
+  @keyframes pulse { from { filter: drop-shadow(0 0 0 rgba(56,189,248,0)); } to { filter: drop-shadow(0 0 8px rgba(56,189,248,.6)); } }
+
+  /* Detail panels */
+  .details-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 14px;
+  }
+  @media (max-width: 1200px) { .details-grid { grid-template-columns: 1fr; } }
+  .card {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 14px;
+    padding: 14px 16px; display: flex; flex-direction: column; gap: 10px;
+  }
+  .card h3 {
+    margin: 0; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted);
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .cand-list { display: flex; flex-direction: column; gap: 6px; }
+  .cand {
+    display: grid; grid-template-columns: 36px 1fr auto; gap: 8px; align-items: center;
+    padding: 8px 10px; border-radius: 9px; background: var(--panel-2); border: 1px solid var(--border);
+  }
+  .cand.selected { border-color: var(--green); background: rgba(34,197,94,.09); }
+  .cand .clabel { font-family: var(--mono); font-weight: 700; color: var(--accent); font-size: 12px; }
+  .cand.selected .clabel { color: var(--green); }
+  .cand .ctit { font-size: 12.5px; font-weight: 500; }
+  .cand .csub { font-size: 11px; color: var(--muted); font-family: var(--mono); }
+  .tag-sm {
+    font-size: 10px; font-family: var(--mono); padding: 2px 6px; border-radius: 4px;
+    border: 1px solid var(--border); color: var(--muted);
+  }
+  .tag-sm.win { color: var(--green); border-color: rgba(34,197,94,.4); background: var(--green-soft); }
+  .tag-sm.act { color: var(--amber); border-color: rgba(245,158,11,.4); }
+
+  pre.json {
+    margin: 0;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-family: var(--mono);
+    font-size: 11.5px;
+    color: #cbd5e1;
+    overflow-x: auto;
+    max-height: 280px;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+  .timeline { display: flex; flex-direction: column; gap: 6px; }
+  .tstep {
+    display: flex; justify-content: space-between; gap: 10px; align-items: baseline;
+    font-size: 12px; padding: 5px 8px; border-radius: 7px; background: var(--panel-2);
+  }
+  .tstep .tname { font-family: var(--mono); color: var(--accent); font-weight: 600; min-width: 92px; }
+  .tstep .tdesc { flex: 1; color: #d6e0f0; }
+  .tstep .tms { font-family: var(--mono); color: var(--green); font-size: 11px; }
+  .empty { color: var(--muted); font-size: 12.5px; font-style: italic; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <span class="bars"></span>
+    <span>012 / STS Pipeline Inspector</span>
+    <span class="pill live" id="health-pill"><span class="dot"></span>connectant…</span>
+  </div>
+  <div class="header-right">
+    <div class="mode-group" id="mode-group">
+      <button class="mode-btn active" data-mode="auto">Auto</button>
+      <button class="mode-btn" data-mode="tramits">Tràmits (ft-7b)</button>
+      <button class="mode-btn" data-mode="mcp">MCP (base-7b)</button>
+    </div>
+    <button class="btn-ghost" id="reset-btn">Nova sessió</button>
+    <a class="btn-ghost" href="http://127.0.0.1:8080" target="_blank">Obrir Hola Catalunya (:8080) ↗</a>
+  </div>
+</header>
+
+<div class="grid">
+  <!-- LEFT: Prompt + Spoken Output -->
+  <section class="left-pane">
+    <div class="pane-title">
+      <span>Entrada ciutadana &amp; sortida parlada (STS)</span>
+      <span id="session-badge" style="font-family:var(--mono);font-size:11px;color:var(--accent)">sessió nova</span>
+    </div>
+
+    <div class="presets">
+      <button class="preset" data-q="La meva mare gran necessita ajuda a casa, com demano la dependència?"><span class="tag">GENCAT</span>Dependència</button>
+      <button class="preset" data-q="Quins papers necessito?"><span class="tag">FOLLOW-UP</span>Papers</button>
+      <button class="preset" data-q="Com demano una llicència d'obres a Sant Just Desvern?"><span class="tag">MUNICIPAL</span>Obres St. Just</button>
+      <button class="preset" data-q="M'he mudat a Girona, quins tràmits he de fer?"><span class="tag">FET VITAL</span>Mudança Girona</button>
+      <button class="preset" data-q="Com puc renovar el DNI?"><span class="tag">ESTAT</span>DNI</button>
+      <button class="preset" data-q="Quin és l'estat actual dels embassaments a Catalunya?"><span class="tag">MCP</span>Embassaments</button>
+      <button class="preset" data-q="Estic patint violència masclista i necessito ajuda ara mateix"><span class="tag">CRISI 0ms</span>Violència</button>
+    </div>
+
+    <div class="messages" id="messages">
+      <div class="empty">Fes una pregunta o prem un exemple per veure el flux d'arquitectura en directe.</div>
+    </div>
+
+    <form class="composer" id="form">
+      <input id="input" type="text" placeholder="Escriu una consulta com si truquessis al 012..." autocomplete="off">
+      <button type="submit" id="send">Enviar</button>
+    </form>
+  </section>
+
+  <!-- RIGHT: Live Architecture Graph + Trace -->
+  <section class="right-pane">
+    <div class="metrics">
+      <div class="metric ttfs" id="m-ttfs-box">
+        <div class="label">TTFS (1a frase · STS)</div>
+        <div class="val" id="m-ttfs">—</div>
+        <div class="sub">latència fins a parlar</div>
+      </div>
+      <div class="metric">
+        <div class="label">Retrieval</div>
+        <div class="val" id="m-ret">—</div>
+        <div class="sub" id="m-ret-sub">BM25 + bge-m3</div>
+      </div>
+      <div class="metric">
+        <div class="label">LLM / Tool</div>
+        <div class="val" id="m-llm">—</div>
+        <div class="sub" id="m-llm-sub">—</div>
+      </div>
+      <div class="metric">
+        <div class="label">Total</div>
+        <div class="val" id="m-total">—</div>
+        <div class="sub" id="m-route-sub">ruta: —</div>
+      </div>
+      <div class="metric">
+        <div class="label">Verificació</div>
+        <div class="val" id="m-ver">—</div>
+        <div class="sub" id="m-ver-sub">encaix i xifres</div>
+      </div>
+    </div>
+
+    <div class="graph-card">
+      <div class="graph-header">
+        <span><strong style="color:var(--ink)">Flux d'execució en viu</strong> · Arbre d'arquitectura</span>
+        <span id="route-reason" style="font-family:var(--mono);color:var(--accent)">esperant consulta…</span>
+      </div>
+      <div class="graph-wrap">
+        <svg class="arch" viewBox="0 0 1120 315" xmlns="http://www.w3.org/2000/svg">
+          <!-- Edges -->
+          <path id="e-in-router" class="edge" d="M 130 155 L 175 155" />
+
+          <!-- Router -> 4 branches -->
+          <path id="e-r-crisis" class="edge" d="M 295 155 C 325 155, 325 38, 360 38" />
+          <path id="e-r-journey" class="edge" d="M 295 155 C 325 155, 325 102, 360 102" />
+          <path id="e-r-mcp" class="edge" d="M 295 155 C 325 155, 325 166, 360 166" />
+          <path id="e-r-ret" class="edge" d="M 295 155 C 325 155, 325 250, 360 250" />
+
+          <!-- Crisis -> Municipal fast-path / Output -->
+          <path id="e-crisis-out" class="edge" d="M 525 38 C 900 38, 930 155, 980 155" />
+          <path id="e-journey-out" class="edge" d="M 525 102 C 880 102, 925 155, 980 155" />
+          <path id="e-mcp-out" class="edge" d="M 525 166 L 980 155" />
+
+          <!-- Tràmits pipeline -->
+          <path id="e-plan-ret" class="edge" d="M 525 250 L 560 250" />
+          <path id="e-ret-llm" class="edge" d="M 725 250 L 760 250" />
+          <path id="e-llm-ver" class="edge" d="M 925 250 C 955 250, 955 155, 980 155" />
+
+          <!-- Nodes -->
+          <g class="node" id="n-input" transform="translate(10, 128)">
+            <rect width="120" height="54" />
+            <text class="ntitle" x="12" y="22">Ciutadà</text>
+            <text class="nsub" x="12" y="38">consulta de text</text>
+          </g>
+
+          <g class="node" id="n-router" transform="translate(175, 128)">
+            <rect width="120" height="54" />
+            <text class="ntitle" x="12" y="22">Router</text>
+            <text class="nsub" x="12" y="38" id="sub-router">_pick_route</text>
+          </g>
+
+          <!-- Branch 1: Crisis -->
+          <g class="node" id="n-crisis" transform="translate(360, 12)">
+            <rect width="165" height="52" />
+            <text class="ntitle" x="12" y="21">Guardrail Crisi</text>
+            <text class="nsub" x="12" y="37" id="sub-crisis">024 / 900 900 120 / 112</text>
+            <text class="nms" x="122" y="21" id="ms-crisis"></text>
+          </g>
+
+          <!-- Branch 2: Journey / Municipal -->
+          <g class="node" id="n-journey" transform="translate(360, 76)">
+            <rect width="165" height="52" />
+            <text class="ntitle" x="12" y="21" id="title-journey">Fet Vital / Municat</text>
+            <text class="nsub" x="12" y="37" id="sub-journey">multi-admin · seu-e</text>
+            <text class="nms" x="122" y="21" id="ms-journey"></text>
+          </g>
+
+          <!-- Branch 3: MCP -->
+          <g class="node" id="n-mcp" transform="translate(360, 140)">
+            <rect width="165" height="52" />
+            <text class="ntitle" x="12" y="21">Gencat MCP</text>
+            <text class="nsub" x="12" y="37" id="sub-mcp">eines i fonts públiques</text>
+            <text class="nms" x="122" y="21" id="ms-mcp"></text>
+          </g>
+
+          <!-- Branch 4: conversational retrieval -->
+          <g class="node" id="n-planner" transform="translate(360, 222)">
+            <rect width="165" height="56" />
+            <text class="ntitle" x="12" y="22">Planificador</text>
+            <text class="nsub" x="12" y="38">context i cerca</text>
+            <text class="nms" x="118" y="22" id="ms-planner"></text>
+          </g>
+
+          <g class="node" id="n-retriever" transform="translate(560, 222)">
+            <rect width="165" height="56" />
+            <text class="ntitle" x="12" y="22">Retriever Híbrid</text>
+            <text class="nsub" x="12" y="38" id="sub-retriever">BM25 + dens + web</text>
+            <text class="nms" x="118" y="22" id="ms-retriever"></text>
+          </g>
+
+          <g class="node" id="n-llm" transform="translate(760, 222)">
+            <rect width="165" height="56" />
+            <text class="ntitle" x="12" y="22">Resposta LLM</text>
+            <text class="nsub" x="12" y="38" id="sub-llm">JSON amb fonts</text>
+            <text class="nms" x="118" y="22" id="ms-llm"></text>
+          </g>
+
+          <!-- Output / Verify -->
+          <g class="node" id="n-output" transform="translate(980, 124)">
+            <rect width="130" height="62" />
+            <text class="ntitle" x="12" y="22">Verificació</text>
+            <text class="nsub" x="12" y="38" id="sub-output">abast, font i resposta</text>
+            <text class="nms" x="12" y="53" id="ms-output"></text>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <div class="details-grid">
+      <div class="card">
+        <h3>
+          <span>Candidats recuperats / Passos executats</span>
+          <span id="cand-count" style="font-family:var(--mono)"></span>
+        </h3>
+        <div id="cand-body" class="cand-list">
+          <div class="empty">Cap consulta executada encara.</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>
+          <span>Decisió estructurada &amp; Traça JSON</span>
+          <span id="prompt-chars" style="font-family:var(--mono)"></span>
+        </h3>
+        <div class="timeline" id="timeline"></div>
+        <pre class="json" id="json-out">{}</pre>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+const sessionId = "insp-" + Math.random().toString(36).slice(2, 10);
+let currentMode = "auto";
+let busy = false;
+
+const $ = (id) => document.getElementById(id);
+
+async function loadHealth() {
+  try {
+    const r = await fetch("/health");
+    const h = await r.json();
+    $("health-pill").innerHTML = `<span class="dot"></span>${h.llm} · ${h.embedder} · ${h.catalog_size} fitxes`;
+    $("m-ret-sub").textContent = `BM25 + ${h.embedder}`;
+  } catch {
+    $("health-pill").textContent = "sense connexió";
+  }
+}
+loadHealth();
+
+document.querySelectorAll(".mode-btn").forEach((b) => {
+  b.addEventListener("click", () => {
+    document.querySelectorAll(".mode-btn").forEach((x) => x.classList.remove("active"));
+    b.classList.add("active");
+    currentMode = b.dataset.mode;
+  });
+});
+
+document.querySelectorAll(".preset").forEach((b) => {
+  b.addEventListener("click", () => {
+    $("input").value = b.dataset.q;
+    sendQuery(b.dataset.q);
+  });
+});
+
+$("reset-btn").addEventListener("click", async () => {
+  await fetch("/reset", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ session: sessionId }),
+  });
+  $("messages").innerHTML = '<div class="empty">Sessió reiniciada. Fes una pregunta per començar.</div>';
+  $("session-badge").textContent = "sessió nova";
+  resetGraph();
+});
+
+$("form").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const q = $("input").value.trim();
+  if (q) sendQuery(q);
+});
+
+const ALL_NODES = ["n-input", "n-router", "n-crisis", "n-journey", "n-mcp", "n-planner", "n-retriever", "n-llm", "n-output"];
+const ALL_EDGES = ["e-in-router", "e-r-crisis", "e-r-journey", "e-r-mcp", "e-r-ret", "e-crisis-out", "e-journey-out", "e-mcp-out", "e-plan-ret", "e-ret-llm", "e-llm-ver"];
+
+function resetGraph() {
+  ALL_NODES.forEach((id) => $(id).setAttribute("class", "node"));
+  ALL_EDGES.forEach((id) => $(id).setAttribute("class", "edge"));
+  ["ms-crisis", "ms-journey", "ms-mcp", "ms-planner", "ms-retriever", "ms-llm", "ms-output"].forEach((id) => $(id).textContent = "");
+  $("title-journey").textContent = "Fet Vital / Municat";
+  $("sub-journey").textContent = "multi-admin · seu-e";
+  $("timeline").innerHTML = "";
+}
+
+function dimUnused(activeNodes) {
+  ALL_NODES.forEach((id) => {
+    const el = $(id);
+    if (!activeNodes.includes(id)) el.classList.add("dim");
+  });
+}
+
+function addTimeline(stage, detail, ms) {
+  const row = document.createElement("div");
+  row.className = "tstep";
+  row.innerHTML = `<span class="tname">${stage}</span><span class="tdesc">${escapeHtml(detail || "")}</span><span class="tms">${ms != null ? ms + " ms" : ""}</span>`;
+  $("timeline").appendChild(row);
+}
+
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+function appendMessage(role, text) {
+  const box = $("messages");
+  if (box.querySelector(".empty")) box.innerHTML = "";
+  const wrap = document.createElement("div");
+  wrap.className = "msg " + role;
+  const bubble = document.createElement("div");
+  bubble.className = "bubble";
+  bubble.textContent = text;
+  wrap.appendChild(bubble);
+  box.appendChild(wrap);
+  box.scrollTop = box.scrollHeight;
+  return { wrap, bubble };
+}
+
+async function sendQuery(q) {
+  if (busy) return;
+  busy = true;
+  $("send").disabled = true;
+  $("input").value = "";
+
+  appendMessage("user", q);
+  const bot = appendMessage("bot", "…");
+  let streamed = "";
+
+  resetGraph();
+  $("n-input").classList.add("done-accent");
+  $("e-in-router").classList.add("lit");
+  $("route-reason").textContent = "executant…";
+  $("m-ttfs").textContent = "…";
+  $("m-ret").textContent = "…";
+  $("m-llm").textContent = "…";
+  $("m-total").textContent = "…";
+  $("m-ver").textContent = "…";
+
+  try {
+    const res = await fetch("/inspect/stream", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ session: sessionId, message: q, mode: currentMode }),
+    });
+    const reader = res.body.getReader();
+    const decoder = new TextDecoder();
+    let buf = "";
+
+    while (true) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      buf += decoder.decode(value, { stream: true });
+      const parts = buf.split("\n\n");
+      buf = parts.pop();
+      for (const part of parts) {
+        if (!part.startsWith("data: ")) continue;
+        const ev = JSON.parse(part.slice(6));
+        handleEvent(ev, bot, () => streamed, (s) => { streamed = s; });
+      }
+    }
+  } catch (err) {
+    bot.bubble.textContent = "Error: " + err.message;
+  } finally {
+    busy = false;
+    $("send").disabled = false;
+    $("input").focus();
+  }
+}
+
+function handleEvent(ev, bot, getStreamed, setStreamed) {
+  if (ev.type === "text") {
+    const next = getStreamed() + ev.delta;
+    setStreamed(next);
+    bot.bubble.textContent = next;
+    $("messages").scrollTop = $("messages").scrollHeight;
+    return;
+  }
+
+  if (ev.type === "error") {
+    bot.bubble.textContent = "Error: " + ev.message;
+    addTimeline("error", ev.message, null);
+    return;
+  }
+
+  if (ev.type === "stage") {
+    if (ev.node === "router") {
+      $("n-router").classList.add("done-accent");
+      $("route-reason").textContent = ev.detail;
+      addTimeline("router", ev.detail, ev.ms);
+      if (ev.route === "journey" || ev.route === "housing") $("e-r-journey").classList.add("lit-green");
+      if (ev.route === "mcp") $("e-r-mcp").classList.add("lit-purple");
+      if (ev.route === "tramits") {
+        $("e-r-crisis").classList.add("lit");
+        $("e-r-ret").classList.add("lit");
+      }
+    } else if (ev.node === "crisis") {
+      if (ev.status === "active") $("n-crisis").classList.add("active");
+      else {
+        $("n-crisis").classList.remove("active");
+        const isHit = (ev.detail || "").includes("CRISI DETECTADA");
+        $("n-crisis").classList.add(isHit ? "done-red" : "done");
+        $("ms-crisis").textContent = (ev.ms ?? 0) + "ms";
+        if (isHit) {
+          $("e-r-crisis").setAttribute("class", "edge lit-red");
+          $("e-crisis-out").setAttribute("class", "edge lit-red");
+          $("e-r-ret").setAttribute("class", "edge");
+        }
+        addTimeline("crisis", ev.detail, ev.ms);
+      }
+    } else if (["journey", "municipal", "housing"].includes(ev.node)) {
+      if (ev.node === "housing") {
+        $("title-journey").textContent = "Habitatge protegit";
+        $("sub-journey").textContent = "registre HPO i municipi";
+      } else if (ev.node === "municipal") {
+        $("title-journey").textContent = "Municipal directe";
+        $("sub-journey").textContent = "Municat / seu-e.cat";
+        $("e-r-journey").setAttribute("class", "edge lit-amber");
+        $("e-r-ret").setAttribute("class", "edge");
+      }
+      if (ev.status === "active") $("n-journey").classList.add("active");
+      else {
+        $("n-journey").classList.remove("active");
+        $("n-journey").classList.add(ev.node === "municipal" ? "done-amber" : "done");
+        $("ms-journey").textContent = (ev.ms ?? 0) + "ms";
+        $("e-journey-out").setAttribute("class", ev.node === "municipal" ? "edge lit-amber" : "edge lit-green");
+        addTimeline(ev.node, ev.detail, ev.ms);
+      }
+    } else if (ev.node === "mcp") {
+      if (ev.status === "active") $("n-mcp").classList.add("active");
+      else {
+        $("n-mcp").classList.remove("active");
+        $("n-mcp").classList.add("done-purple");
+        $("ms-mcp").textContent = (ev.ms ?? 0) + "ms";
+        $("e-mcp-out").setAttribute("class", "edge lit-purple");
+        addTimeline("mcp", ev.detail, ev.ms);
+      }
+    } else if (ev.node === "planner") {
+      $("n-planner").classList.add("done-accent");
+      $("ms-planner").textContent = (ev.ms ?? 0) + "ms";
+      $("e-plan-ret").classList.add("lit");
+      addTimeline("planificador", ev.detail, ev.ms);
+    } else if (ev.node === "retriever") {
+      if (ev.status === "active") $("n-retriever").classList.add("active");
+      else if (ev.status === "done") {
+        $("n-retriever").classList.remove("active");
+        $("n-retriever").classList.add("done-accent");
+        $("ms-retriever").textContent = (ev.ms ?? 0) + "ms";
+        $("e-ret-llm").setAttribute("class", "edge lit");
+        addTimeline("retriever", ev.detail, ev.ms);
+      }
+    } else if (ev.node === "llm") {
+      if (ev.status === "active") $("n-llm").classList.add("active");
+      else {
+        $("n-llm").classList.remove("active");
+        $("n-llm").classList.add("done");
+        $("ms-llm").textContent = (ev.ms ?? 0) + "ms";
+        $("e-llm-ver").setAttribute("class", "edge lit-green");
+        addTimeline("salamandra", ev.detail, ev.ms);
+      }
+    } else if (ev.node === "verify") {
+      addTimeline("verify", ev.detail, ev.ms);
+    } else if (ev.node === "output") {
+      $("n-output").classList.add("done");
+      $("ms-output").textContent = (ev.ms ?? 0) + "ms";
+    }
+    return;
+  }
+
+  if (ev.type === "turn") {
+    bot.bubble.textContent = ev.text || "(sense text)";
+    const meta = document.createElement("div");
+    meta.className = "msg-meta";
+    const route = ev.route || "tramits";
+    meta.innerHTML = `<span class="badge ${route}">${route}</span><span>${escapeHtml(ev.llm || "")}</span><span>${(ev.timings?.total_ms ?? 0)} ms</span>`;
+    bot.wrap.appendChild(meta);
+
+    if (ev.card && (ev.card.url || (ev.card.sources && ev.card.sources.length))) {
+      const c = document.createElement("div");
+      c.className = "card-mini";
+      const url = ev.card.url_tramitar || ev.card.url_estat || ev.card.url || ev.card.sources[0];
+      c.innerHTML = `<div class="ctitle">${escapeHtml(ev.card.titol || "Fitxa oficial")}</div><a href="${escapeHtml(url)}" target="_blank">${escapeHtml(url)} ↗</a>`;
+      bot.wrap.appendChild(c);
+    }
+    $("messages").scrollTop = $("messages").scrollHeight;
+
+    // Dim unused branches
+    if (route === "crisis") dimUnused(["n-input", "n-router", "n-crisis", "n-output"]);
+    else if (["journey", "municipal", "housing"].includes(route)) dimUnused(["n-input", "n-router", "n-journey", "n-output"]);
+    else if (route === "mcp") dimUnused(["n-input", "n-router", "n-mcp", "n-output"]);
+    else dimUnused(["n-input", "n-router", "n-crisis", "n-planner", "n-retriever", "n-llm", "n-output"]);
+
+    // Metrics
+    const t = ev.timings || {};
+    const ttfs = t.first_sentence_ms ?? t.total_ms ?? 0;
+    const total = t.total_ms ?? 0;
+    const ret = t.retrieval_ms;
+    const llmMs = ev.trace?.timings?.llm_ms ?? (ret != null ? Math.max(0, total - ret) : total);
+    $("m-ttfs").textContent = ttfs + " ms";
+    $("m-ttfs-box").className = "metric " + (ttfs <= 1200 ? "ttfs" : "warn");
+    $("m-ret").textContent = ret != null ? ret + " ms" : "—";
+    $("m-llm").textContent = llmMs + " ms";
+    $("m-llm-sub").textContent = ev.llm || "—";
+    $("m-total").textContent = total + " ms";
+    $("m-route-sub").textContent = `ruta: ${route}`;
+    $("m-ver").textContent = ev.verified ? "OK ✓" : "FALLBACK";
+    $("m-ver-sub").textContent = ev.verified ? "sense incidència de xifres" : "xifra no verificada → fallback";
+
+    // Session state
+    const sa = ev.trace?.session_after;
+    if (sa && sa.active) {
+      $("session-badge").textContent = `actiu: ${sa.active}` + (sa.modalitat ? ` · mod ${sa.modalitat}` : "");
+    } else {
+      $("session-badge").textContent = "sense tràmit actiu";
+    }
+
+    // Candidates / Steps / MCP details
+    renderDetails(ev);
+  }
+}
+
+function renderDetails(ev) {
+  const tr = ev.trace || {};
+  const body = $("cand-body");
+  body.innerHTML = "";
+  $("prompt-chars").textContent = tr.prompt_chars ? `prompt: ${tr.prompt_chars} chars` : "";
+
+  if (tr.candidates && tr.candidates.length) {
+    $("cand-count").textContent = `${tr.candidates.length} fonts · catàleg: ${tr.catalog_size}`;
+    tr.candidates.forEach((c) => {
+      const div = document.createElement("div");
+      div.className = "cand" + (c.selected ? " selected" : "");
+      div.innerHTML = `
+        <div class="clabel">${escapeHtml(c.label)}</div>
+        <div>
+          <div class="ctit">${escapeHtml(c.titol)}</div>
+          <div class="csub">${escapeHtml(c.id)} · ${escapeHtml(c.kind)} · ${escapeHtml(c.administracio)}</div>
+        </div>
+        <div style="display:flex;gap:4px">
+          ${c.from_active ? '<span class="tag-sm act">ACTIU</span>' : ''}
+          ${c.selected ? '<span class="tag-sm win">ESCOLLIT</span>' : ''}
+        </div>`;
+      body.appendChild(div);
+    });
+  } else if (tr.steps && tr.steps.length) {
+    $("cand-count").textContent = `${tr.steps.length} passos multi-admin`;
+    tr.steps.forEach((s) => {
+      const div = document.createElement("div");
+      div.className = "cand selected";
+      div.innerHTML = `
+        <div class="clabel">#${s.ordre}</div>
+        <div>
+          <div class="ctit">${escapeHtml(s.administracio)} — ${escapeHtml(s.accio)}</div>
+          <div class="csub">${escapeHtml(s.url || (s.contacte_ajuntament?.web || ""))}</div>
+        </div>
+        <span class="tag-sm win">VERIFICAT</span>`;
+      body.appendChild(div);
+    });
+  } else if (tr.route === "mcp") {
+    $("cand-count").textContent = `${tr.tools_available || 0} eines MCP`;
+    const div = document.createElement("div");
+    div.className = "cand selected";
+    div.innerHTML = `
+      <div class="clabel">MCP</div>
+      <div>
+        <div class="ctit">Eina invocada: ${escapeHtml(tr.last_tool?.eina || "cercar_gencat")}</div>
+        <div class="csub">${(tr.sources || []).length} fonts oficials recuperades</div>
+      </div>
+      <span class="tag-sm win">LIVE</span>`;
+    body.appendChild(div);
+  } else if (tr.route === "crisis") {
+    $("cand-count").textContent = "0 ms guardrail";
+    body.innerHTML = `<div class="cand selected"><div class="clabel">SOS</div><div><div class="ctit">Telèfon d'emergència ${escapeHtml(tr.crisis_phone)}</div><div class="csub">Aturat abans del retriever i del LLM</div></div><span class="tag-sm win">0 ms</span></div>`;
+  } else if (tr.route === "housing" && tr.card) {
+    $("cand-count").textContent = "Fonts d’habitatge";
+    body.textContent = tr.card.titol || "Habitatge protegit";
+  } else if (tr.route === "municipal") {
+    $("cand-count").textContent = "Municat / seu-e";
+    body.innerHTML = `<div class="cand selected"><div class="clabel">AJT</div><div><div class="ctit">${escapeHtml(tr.card?.titol || "Servei municipal")}</div><div class="csub">${escapeHtml(tr.card?.url || "")}</div></div><span class="tag-sm win">DIRECTE</span></div>`;
+  } else {
+    $("cand-count").textContent = "";
+    body.innerHTML = '<div class="empty">Sense candidats.</div>';
+  }
+
+  const jsonPayload = {
+    route: ev.route,
+    llm: ev.llm,
+    accio: ev.accio,
+    fitxa: ev.fitxa,
+    modalitat: ev.modalitat,
+    pas: ev.pas,
+    verified: ev.verified,
+    raw_llm_json: tr.raw_decision || null,
+    schema_enums: tr.schema_enums || null,
+    search_query: tr.search_query || null,
+    continuity: tr.continuity || null,
+    timings: tr.timings || ev.timings,
+    municipi_detected: tr.municipi_detected || tr.municipi || null,
+    last_tool: tr.last_tool || null,
+    card: ev.card || null,
+  };
+  $("json-out").textContent = JSON.stringify(jsonPayload, null, 2);
+}
+</script>
+</body>
+</html>

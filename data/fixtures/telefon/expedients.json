@@ -1,0 +1,55 @@
+{
+  "descripcio": "Sis expedients ja presentats en estats diferents, un en requeriment d'esmena, per provar estat_expedient.",
+  "seed": 2,
+  "avui": "2026-12-02",
+  "expedients": [
+    {
+      "numero_registre": "RGC-2026-000017", "tramit_id": "21222",
+      "titular": {"nom": "Marta Puig Soler", "dni_nie": "11111111H"},
+      "estat": "presentada", "data_presentacio": "2026-11-24",
+      "historial": [{"estat": "presentada", "data": "2026-11-24"}]
+    },
+    {
+      "numero_registre": "RGC-2026-000023", "tramit_id": "21222",
+      "titular": {"nom": "Jordi Vidal Roca", "dni_nie": "22222222J"},
+      "estat": "en_tramit", "data_presentacio": "2026-09-15",
+      "historial": [{"estat": "presentada", "data": "2026-09-15"}, {"estat": "en_tramit", "data": "2026-10-01"}]
+    },
+    {
+      "numero_registre": "RGC-2026-000031", "tramit_id": "21221",
+      "titular": {"nom": "Fatima El Amrani", "dni_nie": "X1234567L"},
+      "estat": "requeriment_esmena", "data_presentacio": "2026-08-03",
+      "historial": [{"estat": "presentada", "data": "2026-08-03"}, {"estat": "en_tramit", "data": "2026-08-20"},
+                    {"estat": "requeriment_esmena", "data": "2026-11-25"}],
+      "requeriment": {
+        "documents": ["Extractes bancaris dels últims 2 mesos de tots els comptes de la unitat familiar",
+                      "Document que demostra que has sol·licitat l'ingrés mínim vital"],
+        "termini": "2026-12-11"
+      }
+    },
+    {
+      "numero_registre": "FN-2026-000042", "tramit_id": "8624",
+      "titular": {"nom": "Laura Ferrer Camps", "dni_nie": "33333333P"},
+      "estat": "resolta_favorable", "data_presentacio": "2026-09-02",
+      "historial": [{"estat": "presentada", "data": "2026-09-02"}, {"estat": "en_tramit", "data": "2026-09-10"},
+                    {"estat": "resolta_favorable", "data": "2026-10-08"}]
+    },
+    {
+      "numero_registre": "FN-2026-000051", "tramit_id": "8624",
+      "titular": {"nom": "Pau Serra Mas", "dni_nie": "44444444A"},
+      "estat": "resolta_desfavorable", "data_presentacio": "2026-07-14",
+      "historial": [{"estat": "presentada", "data": "2026-07-14"}, {"estat": "en_tramit", "data": "2026-07-28"},
+                    {"estat": "resolta_desfavorable", "data": "2026-09-03"}],
+      "resolucio": {"motiu": "Amb 2 fills cal acreditar una de les situacions especials i no se n'ha acreditat cap."}
+    },
+    {
+      "numero_registre": "FM-2026-000064", "tramit_id": "8627",
+      "titular": {"nom": "Núria Casas Pons", "dni_nie": "Y2345678Z"},
+      "estat": "en_tramit", "data_presentacio": "2026-10-06",
+      "historial": [{"estat": "presentada", "data": "2026-10-06"}, {"estat": "en_tramit", "data": "2026-10-13"},
+                    {"estat": "requeriment_esmena", "data": "2026-10-27"}, {"estat": "en_tramit", "data": "2026-11-09"}]
+    }
+  ],
+  "oficines_plenes": [],
+  "franges_ocupades": []
+}

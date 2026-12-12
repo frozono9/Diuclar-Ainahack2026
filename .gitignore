@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.local.env
+data/snapshot-*/
+data/build/
+eval/results/
+out/

@@ -1,0 +1,769 @@
+{
+  "comprovada": "2026-11-26T04:03:40.332217+00:00",
+  "font": "https://sig.gencat.cat/ows/AGRICULTURA/wfs?service=WFS&version=2.0.0&request=GetCapabilities",
+  "total": 122,
+  "resum": {
+    "mostra_publicada": 120,
+    "mostra_no_verificada": 2
+  },
+  "capes": {
+    "AGRICULTURA_ACTIVSAT": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 944,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_AJUTSDANA_0": {
+      "camps_sensibles_al_publicador": [
+        "NIF"
+      ],
+      "estat": "mostra_publicada",
+      "total_font": 4167,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_AJUTSDANA_1": {
+      "camps_sensibles_al_publicador": [
+        "NIF"
+      ],
+      "estat": "mostra_publicada",
+      "total_font": 4793,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_BASSESREG": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 18780,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_BIOPONENT": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 2,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_BROSTADA": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 2,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_CANALPRAL": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 6,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_CAPACITATAGROSOL": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 31148,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_CLUSTER": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_CONCACTIVA": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_CONREUSABANDON": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 39059,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_CULTIUS2022": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 729354,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_CULTIUS_DUN2015": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 645033,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_CULTIUS_DUN2016": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 627701,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_CULTIUS_DUN2017": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 632936,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_CULTIUS_DUN2018": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 639251,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_CULTIUS_DUN2019": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 644376,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_CULTIUS_DUN2020": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 639444,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_CULTIUS_DUN2021": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 740225,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_CULTIUS_DUN2022": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 729354,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_CULTIUS_DUN2023": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 727119,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_CULTIUS_DUN2024": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 713856,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_DILIGENCIA": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 5,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_DUN2023": {
+      "camps_sensibles_al_publicador": [
+        "NIF_XIFRAT"
+      ],
+      "estat": "mostra_publicada",
+      "total_font": 1761708,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_DUN2024": {
+      "camps_sensibles_al_publicador": [
+        "NIF_XIFRAT"
+      ],
+      "estat": "mostra_publicada",
+      "total_font": 1788200,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_DUN2025": {
+      "camps_sensibles_al_publicador": [
+        "NIF_XIFRAT"
+      ],
+      "estat": "mostra_publicada",
+      "total_font": 1798996,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_DUN2026": {
+      "camps_sensibles_al_publicador": [
+        "NIF_XIFRAT"
+      ],
+      "estat": "mostra_publicada",
+      "total_font": 1816556,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_DUN_GLORIA": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 25579,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_ECOCENTRAL": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 5,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_EDERAN": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1539916,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_ENLLACEBRE": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_ESCORXDSATERCERS": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 212,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_ESTABLAA": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 467,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_ESTABLSANDACH": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 194,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_INDUSTRIES": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 11222,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_IND_101": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 2532,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_IND_102": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 296,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_IND_103": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1006,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_IND_104": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 619,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_IND_105": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 549,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_IND_106": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 164,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_IND_107": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 268,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_IND_108": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 765,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_IND_109": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 382,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_IND_10A": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 76,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_IND_11": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 4354,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_IND_12": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_IND_16": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 208,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_INFORXARXES": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 20,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_LAGATERA": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_LLEUREQUALIA": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_MAPAEXPLOT_2019": {
+      "camps_sensibles_al_publicador": [
+        "DATA_NAIX"
+      ],
+      "estat": "mostra_publicada",
+      "total_font": 49980,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_MAPAEXPLOT_2020": {
+      "camps_sensibles_al_publicador": [
+        "DATA_NAIX"
+      ],
+      "estat": "mostra_publicada",
+      "total_font": 48802,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_MAPAEXPLOT_2021": {
+      "camps_sensibles_al_publicador": [
+        "DATA_NAIX"
+      ],
+      "estat": "mostra_publicada",
+      "total_font": 47517,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_MAPAEXPLOT_2022": {
+      "camps_sensibles_al_publicador": [
+        "DATA_NAIX"
+      ],
+      "estat": "mostra_publicada",
+      "total_font": 47183,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_MAPAEXPLOT_2023": {
+      "camps_sensibles_al_publicador": [
+        "DATA_NAIX"
+      ],
+      "estat": "mostra_publicada",
+      "total_font": 45161,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_MAPAEXPLOT_2024": {
+      "camps_sensibles_al_publicador": [
+        "DATA_NAIX"
+      ],
+      "estat": "mostra_publicada",
+      "total_font": 45359,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_MAPAEXPLOT_2025": {
+      "camps_sensibles_al_publicador": [
+        "DATA_NAIX"
+      ],
+      "estat": "mostra_publicada",
+      "total_font": 43943,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_MAPAEXPLOT_2026": {
+      "camps_sensibles_al_publicador": [
+        "DATA_NAIX"
+      ],
+      "estat": "mostra_publicada",
+      "total_font": 40857,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_MAPAPARCELLES24": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1778957,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_OBRADORSCOMPART": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 27,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_ODENA": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_PARCELS_CULTIUS23": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1756769,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_PARCELS_CULTIUS24": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1778981,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_PARCELS_CULTIUS25": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1790292,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_PARCELS_CULTIUS26": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1807490,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_PERI_AIGUAT_CAR": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 21,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_PLAREGADIUS": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 368,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_PROTECCIOCONR": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1408,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_RIUS_PLAREG": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 604,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_SECTORSREG": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 15,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_TERRAPAGESA": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_TOPONIMIAREG": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 2915,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_VINYES": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 76091,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_XARXAPAGESA": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 4,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_XARXESREG": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 256549,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_ZONA0_DANYS": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 2006,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_ZONA1_LLENYOS": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 9064,
+      "mostres_retornades": 1
+    },
+    "AGRICULTURA_ZONA1_NOLLENYOS": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 25301,
+      "mostres_retornades": 1
+    },
+    "ATC_RU_RESIDENCIAL_UNITARI_V": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 74264,
+      "mostres_retornades": 1
+    },
+    "BGPARVIT": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 77677,
+      "mostres_retornades": 1
+    },
+    "BGPARVIT_T": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 4066,
+      "mostres_retornades": 1
+    },
+    "BGPARVIT_V": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 682297,
+      "mostres_retornades": 1
+    },
+    "BGPARVIT_VISOR": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_no_verificada",
+      "motiu": "sense_clau_numerica_publicada"
+    },
+    "BGPARVIT_WMS_01": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_no_verificada",
+      "motiu": "sense_clau_numerica_publicada"
+    },
+    "ETIQUETES_SIGPAC": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 4075561,
+      "mostres_retornades": 1
+    },
+    "ETIQ_BGPARVIT": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 77677,
+      "mostres_retornades": 1
+    },
+    "ETIQ_BGPARVIT_PUBLIC": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 77677,
+      "mostres_retornades": 1
+    },
+    "EXPLOTACIONS_GTR_VISTA": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 70045,
+      "mostres_retornades": 1
+    },
+    "RVC_SP_COMARCA": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 43,
+      "mostres_retornades": 1
+    },
+    "RVC_SP_MUNICIPI": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 947,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_PAR13": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1399465,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_PAR14": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1390288,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_PAR15": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1380194,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_PAR16": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1375201,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_PAR17": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1369136,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_PAR18": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1366416,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_PAR19": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1367225,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_PAR20": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1366407,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_PAR21": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1365144,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_PAR22": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1364244,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_PAR23": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1366313,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_PAR24": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1369080,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_PAR25": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1387154,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_PAR26": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1402626,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_REC13": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 3569765,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_REC14": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 3631058,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_REC15": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 3666424,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_REC16": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 3734445,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_REC16_ETIQ": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 3734445,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_REC17": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 3807306,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_REC17_RVC": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 3807306,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_REC18": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 3831262,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_REC19": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 3896538,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_REC20": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 3940444,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_REC21": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 3956655,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_REC22": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 3971784,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_REC23": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 3930659,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_REC24": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 3961517,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_REC25": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 4002923,
+      "mostres_retornades": 1
+    },
+    "SIGPAC_REC26": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 4075561,
+      "mostres_retornades": 1
+    },
+    "TEST_ACTIVSAT": {
+      "camps_sensibles_al_publicador": [],
+      "estat": "mostra_publicada",
+      "total_font": 1824,
+      "mostres_retornades": 1
+    }
+  }
+}

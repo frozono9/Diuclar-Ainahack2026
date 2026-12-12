@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gencat · Comença aquí (AinaHack 2026)</title>
+<style>
+  :root {
+    --bg: #f8f7f4;
+    --surface: #ffffff;
+    --ink: #161616;
+    --muted: #5a5a58;
+    --border: #e4e2dc;
+    --red: #c00000;
+    --red-soft: #fdf2f2;
+    --blue: #1a4d8f;
+    --blue-soft: #eff5fc;
+    --green: #166534;
+    --green-soft: #f0fdf4;
+    --radius: 14px;
+    --shadow: 0 1px 3px rgba(0,0,0,.05), 0 8px 24px rgba(0,0,0,.04);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  .topbar {
+    background: #1a1a1a;
+    color: #e5e5e3;
+    font-size: 12px;
+    padding: 7px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .topbar .left { display: flex; align-items: center; gap: 8px; font-weight: 500; }
+  .bars {
+    display: inline-block; width: 16px; height: 11px; border-radius: 2px;
+    background: repeating-linear-gradient(180deg, #fcdd09 0 2px, #da121a 2px 3.5px);
+  }
+  .topbar .right { color: #b5b5b0; }
+  main {
+    width: 100%;
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 28px 20px 120px;
+    flex: 1;
+  }
+  .hero {
+    text-align: center;
+    padding: 44px 0 26px;
+    transition: padding .2s ease;
+  }
+  .hero.compact { padding: 8px 0 16px; text-align: left; display: flex; justify-content: space-between; align-items: center; }
+  .hero h1 { margin: 0 0 8px; font-size: 36px; font-weight: 700; letter-spacing: -0.025em; }
+  .hero.compact h1 { font-size: 20px; margin: 0; }
+  .hero p { margin: 0; color: var(--muted); font-size: 17px; }
+  .hero.compact p { display: none; }
+  .reset-btn {
+    display: none; background: var(--surface); border: 1px solid var(--border);
+    border-radius: 999px; padding: 6px 14px; font-size: 13px; cursor: pointer; color: var(--ink);
+  }
+  .hero.compact .reset-btn { display: inline-flex; align-items: center; gap: 6px; }
+  .reset-btn:hover { background: #f1efe9; }
+
+  .composer {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+    padding: 8px 8px 8px 18px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+  .composer:focus-within { border-color: #9a9890; }
+  .composer input {
+    flex: 1; border: none; outline: none; font-size: 16px; background: transparent; color: var(--ink);
+    padding: 10px 0;
+  }
+  .composer button {
+    background: var(--red); color: #fff; border: none; border-radius: 12px;
+    padding: 11px 18px; font-size: 14px; font-weight: 600; cursor: pointer;
+  }
+  .composer button:disabled { opacity: .5; cursor: wait; }
+  .composer button:hover:not(:disabled) { background: #a00000; }
+
+  .starters {
+    display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 18px;
+  }
+  .chip {
+    background: var(--surface); border: 1px solid var(--border); color: var(--ink);
+    border-radius: 999px; padding: 7px 14px; font-size: 13px; cursor: pointer;
+    transition: border-color .15s, background .15s;
+  }
+  .chip:hover { border-color: #a8a69e; background: #f3f1eb; }
+
+  .thread { display: flex; flex-direction: column; gap: 18px; margin-top: 22px; }
+  .msg-user {
+    align-self: flex-end; background: var(--ink); color: #fff;
+    padding: 10px 16px; border-radius: 16px 16px 4px 16px; max-width: 82%; font-size: 15px;
+  }
+  .msg-bot {
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 18px 20px; box-shadow: var(--shadow);
+  }
+  .answer { font-size: 16px; margin: 0 0 14px; white-space: pre-wrap; }
+  .meta {
+    display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+    font-size: 12px; color: var(--muted); margin-bottom: 10px;
+  }
+  .badge {
+    display: inline-flex; align-items: center; gap: 5px;
+    padding: 2px 9px; border-radius: 999px; font-weight: 600; font-size: 11px;
+  }
+  .badge.tramits { background: var(--red-soft); color: var(--red); }
+  .badge.mcp { background: var(--blue-soft); color: var(--blue); }
+  .badge.ok { background: var(--green-soft); color: var(--green); }
+
+  .card {
+    border-top: 1px solid var(--border); padding-top: 14px; margin-top: 10px;
+  }
+  .card-title { font-weight: 650; font-size: 15px; margin: 0 0 4px; }
+  .card-sub { font-size: 13px; color: var(--muted); margin: 0 0 12px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+  .cta {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: var(--red); color: #fff; text-decoration: none;
+    padding: 8px 14px; border-radius: 10px; font-size: 13px; font-weight: 600;
+  }
+  .cta.secondary { background: var(--surface); color: var(--ink); border: 1px solid var(--border); }
+  .cta:hover { filter: brightness(0.95); }
+  details { margin-top: 8px; font-size: 13px; color: var(--muted); }
+  summary { cursor: pointer; font-weight: 600; color: var(--ink); }
+  details p { margin: 6px 0 0; white-space: pre-wrap; }
+  .followups { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+
+  .dock {
+    position: fixed; bottom: 0; left: 0; right: 0;
+    background: linear-gradient(transparent, var(--bg) 28%);
+    padding: 18px 20px 16px;
+    display: none;
+  }
+  .dock.show { display: block; }
+  .dock-inner { max-width: 780px; margin: 0 auto; }
+</style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="left"><span class="bars"></span> Generalitat de Catalunya · Prototip AinaHack 2026</div>
+    <div class="right" id="status">Projecte AINA (Salamandra) · Zero retenció de dades</div>
+  </div>
+
+  <main>
+    <section class="hero" id="hero">
+      <div>
+        <h1>Hola, Catalunya.</h1>
+        <p>Pregunta en català què necessites de la Generalitat i arriba al tràmit o servei oficial.</p>
+      </div>
+      <button class="reset-btn" id="resetBtn" type="button">Nova consulta</button>
+    </section>
+
+    <form class="composer" id="topForm">
+      <input id="topInput" type="text" placeholder="Ex: Vull demanar la renda garantida, o consultar els embassaments..." autocomplete="off" autofocus>
+      <button type="submit">Preguntar</button>
+    </form>
+
+    <div class="starters" id="starters">
+      <button class="chip" type="button">Vull demanar la renda garantida de ciutadania</button>
+      <button class="chip" type="button">Ja he demanat un tràmit, com sé en quin estat està?</button>
+      <button class="chip" type="button">Quin és l'estat actual dels embassaments a Catalunya?</button>
+      <button class="chip" type="button">Segons Optimot, com es diu «escoba» en català?</button>
+      <button class="chip" type="button">Com puc renovar el DNI?</button>
+      <button class="chip" type="button">Vull demanar cita prèvia a una oficina d'atenció ciutadana</button>
+    </div>
+
+    <div class="thread" id="thread"></div>
+  </main>
+
+  <div class="dock" id="dock">
+    <div class="dock-inner">
+      <form class="composer" id="dockForm">
+        <input id="dockInput" type="text" placeholder="Fes una pregunta de seguiment..." autocomplete="off">
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+  </div>
+
+<script>
+const sid = "web-" + Math.random().toString(36).slice(2, 10);
+let busy = false;
+
+const hero = document.getElementById("hero");
+const topForm = document.getElementById("topForm");
+const topInput = document.getElementById("topInput");
+const dock = document.getElementById("dock");
+const dockForm = document.getElementById("dockForm");
+const dockInput = document.getElementById("dockInput");
+const starters = document.getElementById("starters");
+const thread = document.getElementById("thread");
+const statusEl = document.getElementById("status");
+
+fetch("/health").then(r => r.json()).then(() => {
+  statusEl.textContent = "Projecte AINA · Sense registre de dades personals";
+}).catch(() => {});
+
+document.querySelectorAll("#starters .chip").forEach(c => {
+  c.addEventListener("click", () => send(c.textContent));
+});
+
+document.getElementById("resetBtn").addEventListener("click", async () => {
+  await fetch("/reset", { method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({ session: sid }) });
+  thread.innerHTML = "";
+  hero.classList.remove("compact");
+  topForm.style.display = "flex";
+  starters.style.display = "flex";
+  dock.classList.remove("show");
+  topInput.focus();
+});
+
+topForm.addEventListener("submit", e => { e.preventDefault(); send(topInput.value); topInput.value = ""; });
+dockForm.addEventListener("submit", e => { e.preventDefault(); send(dockInput.value); dockInput.value = ""; });
+
+function esc(s) {
+  return (s || "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+}
+
+function renderCard(turn) {
+  const c = turn.card;
+  if (!c) return "";
+  let html = `<div class="card">`;
+  html += `<div class="card-title">${esc(c.titol || "")}</div>`;
+  const sub = [c.organisme, c.modalitat, c.administracio ? `Competència: ${c.administracio}` : ""].filter(Boolean).join(" · ");
+  if (sub) html += `<div class="card-sub">${esc(sub)}</div>`;
+  html += `<div class="actions">`;
+  if (c.url_tramitar) html += `<a class="cta" href="${esc(c.url_tramitar)}" target="_blank" rel="noopener">${esc(c.url_tramitar_titol || "Anar al tràmit oficial")} ↗</a>`;
+  (c.alternatives || []).forEach(a => {
+    html += `<a class="cta secondary" href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.titol)} ↗</a>`;
+  });
+  if (c.url_estat) html += `<a class="cta" href="${esc(c.url_estat)}" target="_blank" rel="noopener">Consultar estat ↗</a>`;
+  if (c.url && c.url !== c.url_tramitar) html += `<a class="cta ${c.url_tramitar ? 'secondary' : ''}" href="${esc(c.url)}" target="_blank" rel="noopener">Obrir pàgina oficial ↗</a>`;
+  if (Array.isArray(c.sources)) {
+    c.sources.slice(1).forEach((u, i) => {
+      html += `<a class="cta secondary" href="${esc(u)}" target="_blank" rel="noopener">Font ${i + 2} ↗</a>`;
+    });
+  }
+  html += `</div>`;
+  if (c.documentacio) html += `<details><summary>Documentació necessària</summary><p>${esc(c.documentacio)}</p></details>`;
+  if (c.requisits) html += `<details><summary>Requisits</summary><p>${esc(c.requisits)}</p></details>`;
+  if (c.terminis) html += `<details><summary>Terminis</summary><p>${esc(c.terminis)}</p></details>`;
+  html += `</div>`;
+  return html;
+}
+
+async function send(raw) {
+  const msg = (raw || "").trim();
+  if (!msg || busy) return;
+  busy = true;
+  hero.classList.add("compact");
+  topForm.style.display = "none";
+  starters.style.display = "none";
+  dock.classList.add("show");
+  dockForm.querySelector("button").disabled = true;
+
+  const uEl = document.createElement("div");
+  uEl.className = "msg-user";
+  uEl.textContent = msg;
+  thread.appendChild(uEl);
+
+  const bEl = document.createElement("div");
+  bEl.className = "msg-bot";
+  bEl.innerHTML = `<div class="meta"><span class="badge">Cercant dades oficials…</span></div><div class="answer"></div>`;
+  thread.appendChild(bEl);
+  window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
+
+  const ansEl = bEl.querySelector(".answer");
+  const metaEl = bEl.querySelector(".meta");
+
+  try {
+    const res = await fetch("/chat/stream", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ session: sid, message: msg, mode: "auto" })
+    });
+    const reader = res.body.getReader();
+    const dec = new TextDecoder();
+    let buf = "";
+    while (true) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      buf += dec.decode(value, { stream: true });
+      const parts = buf.split("\n\n");
+      buf = parts.pop();
+      for (const part of parts) {
+        if (!part.startsWith("data: ")) continue;
+        const ev = JSON.parse(part.slice(6));
+        if (ev.type === "text") {
+          ansEl.textContent += ev.delta;
+        } else if (ev.type === "turn") {
+          ansEl.textContent = ev.text || ansEl.textContent;
+          const isMcp = ev.route === "mcp";
+          const serviceLabel = { municipal: "Servei municipal", housing: "Habitatge protegit" }[ev.route] || "Tràmit oficial";
+          const label = ev.card?.kind === "pagina" ? "Font oficial" : serviceLabel;
+          const ms = ev.timings?.first_sentence_ms || ev.timings?.total_ms || 0;
+          metaEl.innerHTML = `
+            <span class="badge ${isMcp ? 'mcp' : 'tramits'}">${isMcp ? 'Servei públic en viu' : label}</span>
+            ${ev.pas && !isMcp ? `<span class="badge ok">${esc(ev.pas)}</span>` : ""}
+            <span>${(ms / 1000).toFixed(2)}s</span>
+          `;
+          bEl.insertAdjacentHTML("beforeend", renderCard(ev));
+          if (ev.chips && ev.chips.length) {
+            const f = document.createElement("div");
+            f.className = "followups";
+            ev.chips.forEach(ch => {
+              const btn = document.createElement("button");
+              btn.type = "button";
+              btn.className = "chip";
+              btn.textContent = ch;
+              btn.addEventListener("click", () => send(ch));
+              f.appendChild(btn);
+            });
+            bEl.appendChild(f);
+          }
+        } else if (ev.type === "error") {
+          ansEl.textContent = "Error: " + ev.message;
+        }
+      }
+      window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
+    }
+  } catch (err) {
+    ansEl.textContent = "No s'ha pogut connectar amb el servidor: " + err.message;
+  } finally {
+    busy = false;
+    dockForm.querySelector("button").disabled = false;
+    dockInput.focus();
+  }
+}
+</script>
+</body>
+</html>

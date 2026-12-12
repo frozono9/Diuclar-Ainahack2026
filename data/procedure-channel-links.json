@@ -1,0 +1,2767 @@
+{
+  "catalogue": "2026-11-25",
+  "checked": "2026-11-25",
+  "procedures": {
+    "21542": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/21542_-_Donacio-organs-teixits?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Fer-se el carnet de donant",
+            "url": "http://trasplantaments.gencat.cat/web/.content/minisite/trasplantament/la_donacio/fer_se_donant/AF_carnet_donant_tz_editable.pdf"
+          },
+          {
+            "titol": "Formulari de contacte",
+            "url": "http://trasplantaments.gencat.cat/ca/contacte/"
+          }
+        ]
+      }
+    ],
+    "21535": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Sollicitar_dades_registrals_societats_laborals?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "La meva carpeta",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do"
+          },
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?reqCode=list&set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Fer el pagament"
+      },
+      {
+        "modalitat": 2,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Sollicitar_dades_registrals_societats_laborals?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [
+          {
+            "titol": "La meva carpeta",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do"
+          },
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?reqCode=list&set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Fer el pagament"
+      },
+      {
+        "modalitat": 3,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Sollicitar_dades_registrals_societats_laborals?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [
+          {
+            "titol": "La meva carpeta",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do"
+          },
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?reqCode=list&set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "6640": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Certificacio-de-denominacio-social-de-cooperativa?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "20360": [
+      {
+        "modalitat": 1,
+        "pas": 3,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Distintiu-per-als-establiments-de-venda-dartesania-catalana?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [],
+        "titol_pas": "Descarregar disseny i normativa gràfica"
+      }
+    ],
+    "22149": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/9-ajuts-per-al-financament-de-projectes-de-recerca-en-el-marc-de-la-convocatoria-Replegar-se-per-creixer-limpacte-de-les-pandemies-en-un-mon-sense-fronteres-visibles-PANDEMIES-2020.?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "condicions tècniques necessàries",
+            "url": "http://web.gencat.cat/ca/tramits/sobre-tramits-gencat/com-tramitar-en-linia/"
+          }
+        ],
+        "titol_pas": "Sol·licitar"
+      }
+    ],
+    "8144": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/8144_-_Targeta_sanitaria_individual_TSI?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "formulari de sol·licitud",
+            "url": "https://salut.gencat.cat/pls/rca/RCAPKTSI.SOLICITAR_TSI"
+          }
+        ],
+        "titol_pas": "Sol·licitud de la primera TSI"
+      }
+    ],
+    "6637": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Legalitzacio-dels-llibres-de-cooperatives?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Àrea privada de Canal Empresa",
+            "url": "https://carpeta.canalempresa.gencat.cat/canalempresa/AppJava/autenticat/el_meu_espai.xhtml?set-locale=ca_ES"
+          },
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?reqCode=list&set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "8906": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Control-Metrologic-empreses-fabricants-importadores-comercialitzadores-arrendadores-i-reparadores-dinstruments-de-mesura?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      },
+      {
+        "modalitat": 2,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Control-Metrologic-empreses-fabricants-importadores-comercialitzadores-arrendadores-i-reparadores-dinstruments-de-mesura?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "201": [
+      {
+        "modalitat": 2,
+        "pas": 1,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Escoles-deducacio-en-el-lleure-infantil-i-juvenil?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [],
+        "titol_pas": "Sol·licitar"
+      },
+      {
+        "modalitat": 3,
+        "pas": 1,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Escoles-deducacio-en-el-lleure-infantil-i-juvenil?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [],
+        "titol_pas": "Notificar"
+      }
+    ],
+    "3937": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Cercador-dempreses-i-professionals-de-la-llengua?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "Notificacions electròniques",
+            "url": "http://web.gencat.cat/ca/tramits/com-tramitar-en-linia/acces-a-les-notificacions-electroniques/index.html"
+          }
+        ],
+        "titol_pas": "Resposta de l'Administració"
+      },
+      {
+        "modalitat": 2,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Cercador-dempreses-i-professionals-de-la-llengua?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [
+          {
+            "titol": "Notificacions electròniques",
+            "url": "http://web.gencat.cat/ca/tramits/com-tramitar-en-linia/acces-a-les-notificacions-electroniques/index.html"
+          }
+        ],
+        "titol_pas": "Resposta de l'Administració"
+      },
+      {
+        "modalitat": 3,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Cercador-dempreses-i-professionals-de-la-llengua?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [
+          {
+            "titol": "Notificacions electròniques",
+            "url": "http://web.gencat.cat/ca/tramits/com-tramitar-en-linia/acces-a-les-notificacions-electroniques/index.html"
+          }
+        ],
+        "titol_pas": "Resposta de l'Administració"
+      },
+      {
+        "modalitat": 4,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Cercador-dempreses-i-professionals-de-la-llengua?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=4",
+        "enllacos": [
+          {
+            "titol": "Notificacions electròniques",
+            "url": "http://web.gencat.cat/ca/tramits/com-tramitar-en-linia/acces-a-les-notificacions-electroniques/index.html"
+          }
+        ],
+        "titol_pas": "Resposta de l'Administració"
+      },
+      {
+        "modalitat": 5,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Cercador-dempreses-i-professionals-de-la-llengua?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=5",
+        "enllacos": [
+          {
+            "titol": "Notificacions electròniques",
+            "url": "http://web.gencat.cat/ca/tramits/com-tramitar-en-linia/acces-a-les-notificacions-electroniques/index.html"
+          }
+        ],
+        "titol_pas": "Reposta de l'Administració"
+      },
+      {
+        "modalitat": 6,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Cercador-dempreses-i-professionals-de-la-llengua?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=6",
+        "enllacos": [
+          {
+            "titol": "Notificacions electròniques",
+            "url": "http://web.gencat.cat/ca/tramits/com-tramitar-en-linia/acces-a-les-notificacions-electroniques/index.html"
+          }
+        ],
+        "titol_pas": "Resposta de l'Administració"
+      }
+    ],
+    "20977": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Ajuts-economics-per-a-la-installacio-destacions-dacces-public-de-recarrega-rapida-00003?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "La meva carpeta",
+            "url": "http://web.gencat.cat/ca/tramits/sobre-tramits-gencat/com-tramitar-en-linia/acces-meva-carpeta/"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      },
+      {
+        "modalitat": 2,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Ajuts-economics-per-a-la-installacio-destacions-dacces-public-de-recarrega-rapida-00003?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "La meva carpeta",
+            "url": "http://web.gencat.cat/ca/tramits/sobre-tramits-gencat/com-tramitar-en-linia/acces-meva-carpeta/"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      },
+      {
+        "modalitat": 3,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Ajuts-economics-per-a-la-installacio-destacions-dacces-public-de-recarrega-rapida-00003?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "La meva carpeta",
+            "url": "http://web.gencat.cat/ca/tramits/sobre-tramits-gencat/com-tramitar-en-linia/acces-meva-carpeta/"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "21645": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Subvencions-del-programa-dincentius-a-la-mobilitat-eficient-i-sostenible-Programa-MOVES?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "La meva carpeta",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCode=list"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      },
+      {
+        "modalitat": 3,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Subvencions-del-programa-dincentius-a-la-mobilitat-eficient-i-sostenible-Programa-MOVES?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "La meva carpeta",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do?set-locale=ca_ES"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "22198": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/22198-Pla-MOVES-II-Incentius-a-la-mobilitat-eficient-i-sostenible-2020?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "Consulteu les condicions tècniques necessàries per a fer tràmits en línia a Tràmits gencat",
+            "url": "http://web.gencat.cat/ca/tramits/sobre-tramits-gencat/com-tramitar-en-linia/index.html"
+          }
+        ],
+        "titol_pas": "Sol·licitar"
+      }
+    ],
+    "23029": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Ajuts-termica-renovable-sectors-productius?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "La meva carpeta",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do"
+          },
+          {
+            "titol": "Estat de les meves gestions\"",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?reqCode=list&set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Rebre resposta"
+      }
+    ],
+    "21238": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Subvencions-per-a-sistemes-demmagatzematge-denergia-electrica-amb-bateries-associats-a-installacions-fotovoltaiques-dautoconsum?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "La meva carpeta",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "22856": [
+      {
+        "modalitat": 3,
+        "pas": 3,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Ajuts-a-inversions-empresarials-dalt-impacte-any-2022?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [
+          {
+            "titol": "La meva carpeta",
+            "url": "https://idp4-gicar.gencat.cat/siteminderagent/forms/canalEmpresa/html/login_gicar.fcc?TYPE=33554433&REALMOID=06-c7f326bd-b82e-4760-bce9-521440b84261&GUID=&SMAUTHREASON=0&METHOD=GET&SMAGENTNAME=-SM-0CYLpnQlsC5o3AlnEfOVHI7V7iuZHph4H79NL8DZ5caMI%2bLQ%2fms7RX7VqPHLLp0P&TARGET=-SM-HTTP%3a%2f%2fcarpeta%2ecanalempresa%2egencat%2ecat%2fcanalempresa%2fAppJava%2fautenticat%2fel_meu_espai%2exhtml%3fset--locale%3dca_ES"
+          }
+        ],
+        "titol_pas": "Rebre la resposta de l'Administració"
+      }
+    ],
+    "22027": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/ajuts-autonoms-afectats-coronavirus?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "l'idCat Mòbil per internet",
+            "url": "https://web.gencat.cat/ca/tramits/que-cal-fer-si/Vull-identificar-me-digitalment/idcat-mobil/#bloc2"
+          },
+          {
+            "titol": "Bústia de contacte",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/generic/conqxsGeneric.do?topicLevel1.id=500&topicLevel2.id=24318&topicLevel3.id=28510&webFormId=391&set-locale=ca_ES"
+          },
+          {
+            "titol": "Consulteu les condicions tècniques per a fer tràmits en línia",
+            "url": "http://web.gencat.cat/ca/tramits/com-tramitar-en-linia/"
+          }
+        ],
+        "titol_pas": "Sol·licitar"
+      }
+    ],
+    "11090": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "cal_municipi",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Consulta-previa-de-classificacio-de-lactivitat-00001?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "instruccio": "Introdueix el teu municipi per obtenir els passos/tràmits a seguir. Si l'ajuntament és FUE podreu iniciar el tràmit. En cas contrari, us adreçarem al web de l'ajuntament."
+      }
+    ],
+    "21585": [
+      {
+        "modalitat": 1,
+        "pas": 3,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Informe-de-professorat-contractat-no-permanent-Pla-Serra-Hunter?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "Àrea Privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&reqCode=list&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "22157": [
+      {
+        "modalitat": 3,
+        "pas": 1,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Control-dels-laboratoris-farmaceutics?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "23438": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/23438-Solarcoop?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "La meva carpeta",
+            "url": "http://web.gencat.cat/ca/tramits/sobre-tramits-gencat/com-tramitar-en-linia/acces-meva-carpeta/"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      },
+      {
+        "modalitat": 1,
+        "pas": 3,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/23438-Solarcoop?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "Tauler electrònic de l’Administració de la Generalitat de Catalunya",
+            "url": "https://seu.gencat.cat/ca/informacio-publica.html"
+          }
+        ],
+        "titol_pas": "Rebre resposta de l'administració"
+      }
+    ],
+    "23648": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_descripcio_pas",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/mediacio-civil-mediador?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "bústia de contacte",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/generic/conqxsGeneric.do?webFormId=391&topicLevel1.id=1235&topicLevel2.id=18088&topicLevel3.id=0&set-locale=ca_ES"
+          }
+        ],
+        "titol_pas": "Consultar l'estat de la sol·licitud"
+      }
+    ],
+    "11010": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "cal_municipi",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Comunicacio-previa-ambiental-Annex-III?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "instruccio": "Introdueix el teu municipi per obtenir els passos/tràmits a seguir. Si l'ajuntament és FUE podreu iniciar el tràmit. En cas contrari, us adreçarem al web de l'ajuntament."
+      }
+    ],
+    "11082": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "cal_municipi",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Comunicacio-previa-dobertura-00001?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "instruccio": "Introdueix el teu municipi per obtenir els passos/tràmits a seguir. Si l'ajuntament és FUE podreu iniciar el tràmit. En cas contrari, us adreçarem al web de l'ajuntament."
+      }
+    ],
+    "11089": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "cal_municipi",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Comunicacio-dinici-i-modificacio-substancial-dactivitat-en-un-establiment-amb-certificat-tecnic?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "instruccio": "Introdueix el teu municipi per obtenir els passos/tràmits a seguir. Si l'ajuntament és FUE podreu iniciar el tràmit. En cas contrari, us adreçarem al web de l'ajuntament."
+      }
+    ],
+    "11091": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "cal_municipi",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Informe-de-prevencio-i-seguretat-en-materia-dincendis-durant-la-tramitacio-dobres-o-dactivitats?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "instruccio": "Introdueix el teu municipi per obtenir els passos/tràmits a seguir. Si l'ajuntament és FUE podreu iniciar el tràmit. En cas contrari, us adreçarem al web de l'ajuntament."
+      }
+    ],
+    "11093": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "cal_municipi",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Informe-urbanistic-associat-a-la-tramitacio-dactivitats-00001?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "instruccio": "Introdueix el teu municipi per obtenir els passos/tràmits a seguir. Si l'ajuntament és FUE podreu iniciar el tràmit. En cas contrari, us adreçarem al web de l'ajuntament."
+      }
+    ],
+    "11257": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "cal_municipi",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Llicencia-municipal-destabliments-fixos-oberts-al-public-despectacles-publics-i-activitats-recreatives-ordinaries-00001?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "instruccio": "Introdueix el teu municipi per obtenir els passos/tràmits a seguir. Si l'ajuntament és FUE podreu iniciar el tràmit. En cas contrari, us adreçarem al web de l'ajuntament."
+      }
+    ],
+    "11341": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "cal_municipi",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Comunicacio-de-transmissio-de-llicencia-o-dels-efectes-duna-comunicacio-previa-00001?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "instruccio": "Introdueix el teu municipi per obtenir els passos/tràmits a seguir. Si l'ajuntament és FUE podreu iniciar el tràmit. En cas contrari, us adreçarem al web de l'ajuntament."
+      }
+    ],
+    "11346": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "cal_municipi",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Comunicacio-previa-municipal-destabliments-fixos-oberts-al-public-despectacles-publics-i-activitats-recreatives-ordinaries?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "instruccio": "Introdueix el teu municipi per obtenir els passos/tràmits a seguir. Si l'ajuntament és FUE podreu iniciar el tràmit. En cas contrari, us adreçarem al web de l'ajuntament."
+      }
+    ],
+    "11348": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "cal_municipi",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Llicencia-municipal-destabliments-oberts-al-public-en-regim-especial?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "instruccio": "Introdueix el teu municipi per obtenir els passos/tràmits a seguir. Si l'ajuntament és FUE podreu iniciar el tràmit. En cas contrari, us adreçarem al web de l'ajuntament."
+      }
+    ],
+    "11349": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "cal_municipi",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Comunicacio-previa-municipal-destabliments-no-permanents-desmuntables?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "instruccio": "Introdueix el teu municipi per obtenir els passos/tràmits a seguir. Si l'ajuntament és FUE podreu iniciar el tràmit. En cas contrari, us adreçarem al web de l'ajuntament."
+      }
+    ],
+    "11352": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "cal_municipi",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Llicencia-municipal-per-a-espectacles-publics-o-activitats-recreatives-de-caracter-extraordinari?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "instruccio": "Introdueix el teu municipi per obtenir els passos/tràmits a seguir. Si l'ajuntament és FUE podreu iniciar el tràmit. En cas contrari, us adreçarem al web de l'ajuntament."
+      }
+    ],
+    "11353": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "cal_municipi",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Comunicacio-previa-municipal-per-a-espectacles-publics-o-activitats-recreatives-de-caracter-extraordinari?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "instruccio": "Introdueix el teu municipi per obtenir els passos/tràmits a seguir. Si l'ajuntament és FUE podreu iniciar el tràmit. En cas contrari, us adreçarem al web de l'ajuntament."
+      }
+    ],
+    "11354": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "cal_municipi",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Declaracio-responsable-en-materia-de-salut-alimentaria?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "instruccio": "Introdueix el teu municipi per obtenir els passos/tràmits a seguir. Si l'ajuntament és FUE podreu iniciar el tràmit. En cas contrari, us adreçarem al web de l'ajuntament."
+      }
+    ],
+    "11381": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "cal_municipi",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Comunicacio-previa-de-modificacio-no-substancial-dun-establiment-i-dun-espectacle-o-activitat?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "instruccio": "Introdueix el teu municipi per obtenir els passos/tràmits a seguir. Si l'ajuntament és FUE podreu iniciar el tràmit. En cas contrari, us adreçarem al web de l'ajuntament."
+      }
+    ],
+    "23086": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "cal_municipi",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Peticio-dinformacio-durbanisme-i-planejament-urbanistic?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "instruccio": "Introdueix el teu municipi per obtenir els passos/tràmits a seguir. Si l'ajuntament és FUE podreu iniciar el tràmit. En cas contrari, us adreçarem al web de l'ajuntament."
+      }
+    ],
+    "10051": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Actes-de-les-Societats-Laborals-inscriptibles-al-Registre-Administratiu-de-Societats-Laborals-i-sollicitud-de-dades-registrals?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "10053": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Actes-de-les-cooperatives-inscriptibles-en-el-Registre-General-de-Cooperatives?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "web de \"CaixaBank\"",
+            "url": "https://portal.lacaixa.es/pagos/impuestosrecibosmatriculas_ca.html"
+          },
+          {
+            "titol": "OGE",
+            "url": "http://canalempresa.gencat.cat/ca/tramits-i-formularis/taxes/"
+          }
+        ],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "21808": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/21808-sollicitud-acces-documents-dades-CEB?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do"
+          }
+        ],
+        "titol_pas": "Rebre la resposta de l'Administració"
+      }
+    ],
+    "22615": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Constitucio-duna-societat-cooperativa-00004?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      },
+      {
+        "modalitat": 2,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Constitucio-duna-societat-cooperativa-00004?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "6456": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Constitucio-de-societats-laborals?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "apartat de taxes",
+            "url": "http://canalempresa.gencat.cat/ca/tramits-i-formularis/taxes/"
+          }
+        ],
+        "titol_pas": "Fer el pagament"
+      },
+      {
+        "modalitat": 2,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Constitucio-de-societats-laborals?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [
+          {
+            "titol": "apartat de taxes",
+            "url": "https://canalempresa.gencat.cat/ca/tramits-i-formularis/taxes/"
+          }
+        ],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "10277": [
+      {
+        "modalitat": 2,
+        "pas": 3,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Presentacio-del-pla-de-gestio-de-dissolvents?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [
+          {
+            "titol": "Àrea privada",
+            "url": "http://web.gencat.cat/ca/tramits/sobre-tramits-gencat/com-tramitar-en-linia/acces-meva-carpeta/"
+          },
+          {
+            "titol": "Notificacions electròniques",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/nottel/notificationPassKey.do?reqCode=chooseAcces&set-locale=ca_ES&portalId=1"
+          },
+          {
+            "titol": "certificats acceptats",
+            "url": "http://web.gencat.cat/ca/tramits/sobre-tramits-gencat/com-tramitar-en-linia/identificacio-digital/certificacio-digital/certificats-acceptats/"
+          }
+        ],
+        "titol_pas": "Rebre resposta de l'Administració"
+      },
+      {
+        "modalitat": 3,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Presentacio-del-pla-de-gestio-de-dissolvents?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [
+          {
+            "titol": "Àrea privada",
+            "url": "http://web.gencat.cat/ca/tramits/sobre-tramits-gencat/com-tramitar-en-linia/acces-meva-carpeta/"
+          },
+          {
+            "titol": "Notificacions electròniques",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/nottel/notificationPassKey.do?reqCode=chooseAcces&set-locale=ca_ES&portalId=1"
+          },
+          {
+            "titol": "certificats acceptats",
+            "url": "http://web.gencat.cat/ca/tramits/sobre-tramits-gencat/com-tramitar-en-linia/identificacio-digital/certificacio-digital/certificats-acceptats/"
+          }
+        ],
+        "titol_pas": "Rebre resposta de l'Administració"
+      }
+    ],
+    "23733": [
+      {
+        "modalitat": 3,
+        "pas": 1,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/23733-Ajuts-a-obres-installacions-per-a-la-injeccio-de-biometa-2023-2025?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [],
+        "titol_pas": "Justificar"
+      }
+    ],
+    "21529": [
+      {
+        "modalitat": 2,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Sollicitar_dades_registrals_cooperatives?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [
+          {
+            "titol": "La meva carpeta",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do"
+          },
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?reqCode=list&set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Fer el pagament"
+      },
+      {
+        "modalitat": 3,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Sollicitar_dades_registrals_cooperatives?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [
+          {
+            "titol": "La meva carpeta",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do"
+          },
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?reqCode=list&set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Fer el pagament"
+      },
+      {
+        "modalitat": 4,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Sollicitar_dades_registrals_cooperatives?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=4",
+        "enllacos": [
+          {
+            "titol": "La meva carpeta",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do"
+          },
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?reqCode=list&set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "10259": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Dissolucio-duna-federacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "21601": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Entitats-docents-en-materia-de-seguretat-industrial?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "9793": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Matriculacio-de-prototipus-o-preseries-de-vehicles?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Canal Empresa",
+            "url": "http://canalempresa.gencat.cat/"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "21966": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Duplicat-dinstallacions-de-seguretat-industrial?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "21540": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Installacions-de-proteccio-contra-incendis?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      },
+      {
+        "modalitat": 2,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Installacions-de-proteccio-contra-incendis?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      },
+      {
+        "modalitat": 3,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Installacions-de-proteccio-contra-incendis?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "22452": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/22452-servei_segona_oportunitat?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "formulari de contacte",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/generic/conqxsGeneric.do?webFormId=12&set-locale=ca_ES"
+          },
+          {
+            "titol": "cita prèvia",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/citpre/citpre.do?reqCode=simpleSearch&idTemaN2=30792&idTemaN3=30932&idOficina=3701"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del trámit"
+      }
+    ],
+    "219": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Reconeixement-oficial-i-inscripcio-en-el-Registre-de-comunitats-catalanes-a-lexterior?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "http://web.gencat.cat/ca/tramits/",
+            "url": "http://web.gencat.cat/ca/tramits/"
+          }
+        ],
+        "titol_pas": "Aportar documentació"
+      },
+      {
+        "modalitat": 2,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Reconeixement-oficial-i-inscripcio-en-el-Registre-de-comunitats-catalanes-a-lexterior?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [
+          {
+            "titol": "http://web.gencat.cat/ca/tramits/",
+            "url": "http://web.gencat.cat/ca/tramits/"
+          }
+        ],
+        "titol_pas": "Aportar documentació"
+      }
+    ],
+    "6682": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Certificat-de-competencia-professional-dinstallador-a-de-gas-categoria-A-B-i-C?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "8904": [
+      {
+        "modalitat": 3,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Autoritzacio-dus-i-installacio-a-la-xarxa-electrica-dequips-de-mesura?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "21227": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Programa-de-suport-per-a-lobertura-reforma-i-millora-destabliments-incloses-les-parades-dels-mercats-municipals.-Tambe-de-suport-a-loptimitzacio-de-lus-de-laigua-als-establiments-comercials-de-serveis-i-a-les-parades-de-mercats-municipals.?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "La meva carpeta",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do?set-locale=ca_ES"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "9097": [
+      {
+        "modalitat": 3,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Activitat-Minera.-Plans-de-labors?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "9159": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Inscripcio-a-la-prova-dacces-a-la-universitat-per-a-mes-grans-de-45-anys?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Portal d'accés a la universitat",
+            "url": "https://accesuniversitat.gencat.cat/"
+          }
+        ],
+        "titol_pas": "Fer el pagament"
+      },
+      {
+        "modalitat": 1,
+        "pas": 3,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Inscripcio-a-la-prova-dacces-a-la-universitat-per-a-mes-grans-de-45-anys?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Portal d'accés a la universitat",
+            "url": "https://accesuniversitat.gencat.cat/"
+          }
+        ],
+        "titol_pas": "Consultar els resultats de la prova"
+      }
+    ],
+    "11453": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Presentacio-de-la-declaracio-responsable-per-a-installacions-petroliferes-per-al-consum-a-la-mateixa-installacio-posada-en-servei-modificacions-i-baixa?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      },
+      {
+        "modalitat": 2,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Presentacio-de-la-declaracio-responsable-per-a-installacions-petroliferes-per-al-consum-a-la-mateixa-installacio-posada-en-servei-modificacions-i-baixa?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      },
+      {
+        "modalitat": 3,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Presentacio-de-la-declaracio-responsable-per-a-installacions-petroliferes-per-al-consum-a-la-mateixa-installacio-posada-en-servei-modificacions-i-baixa?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "8541": [
+      {
+        "modalitat": 2,
+        "pas": 3,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/8541_Titol-de-capita-ana-de-iot?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [],
+        "titol_pas": "Rebre la resposta de l’Administració"
+      }
+    ],
+    "8562": [
+      {
+        "modalitat": 2,
+        "pas": 3,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/8562_Titol-de-patro-ona-dembarcacions-desbarjo?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [],
+        "titol_pas": "Rebre la resposta de l’Administració"
+      },
+      {
+        "modalitat": 3,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/8562_Titol-de-patro-ona-dembarcacions-desbarjo?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "22722": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Copia-de-certificat-de-superacio-de-prova-de-competencia-professional-en-lambit-de-la-seguretat-industrial?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "11397": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Presentacio-de-la-declaracio-responsable-per-a-ascensors?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      },
+      {
+        "modalitat": 2,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Presentacio-de-la-declaracio-responsable-per-a-ascensors?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      },
+      {
+        "modalitat": 3,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Presentacio-de-la-declaracio-responsable-per-a-ascensors?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      },
+      {
+        "modalitat": 4,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Presentacio-de-la-declaracio-responsable-per-a-ascensors?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=4",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      },
+      {
+        "modalitat": 5,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Presentacio-de-la-declaracio-responsable-per-a-ascensors?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=5",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "8879": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Empresa-installadora-mantenidora-i-o-reparadora-dinstallacions-industrials?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      },
+      {
+        "modalitat": 2,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Empresa-installadora-mantenidora-i-o-reparadora-dinstallacions-industrials?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "22045": [
+      {
+        "modalitat": 1,
+        "pas": 4,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Autoritzacio-dinstallacions-electriques-de-transport-i-distribucio-de-mes-de-66-kV?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Canal Empresa",
+            "url": "https://identitats.aoc.cat/o/oauth2/auth?scope=autenticacio_usuari&state=state&redirect_uri=https://ovt.gencat.cat/gsitfc/AppJava/redirectservlet&response_type=code&client_id=gsit.gencat.cat&approval_prompt=auto"
+          }
+        ],
+        "titol_pas": "Sol·licitar l’autorització administrativa d’explotació"
+      }
+    ],
+    "9241": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/9241_-_Certificat_de_l_estat_de_salut?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "La Meva Salut",
+            "url": "https://lamevasalut.gencat.cat"
+          }
+        ],
+        "titol_pas": "Demanar"
+      }
+    ],
+    "23231": [
+      {
+        "modalitat": 3,
+        "pas": 1,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/23231-ajut-sectors-ramaders-industries-crisi-ucraina?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [
+          {
+            "titol": "idCATMòbil",
+            "url": "http://web.gencat.cat/ca/tramits/sobre-tramits-gencat/com-tramitar-en-linia/identificacio-digital/id-cat-mobil/"
+          },
+          {
+            "titol": "certificat digital",
+            "url": "http://web.gencat.cat/ca/tramits/sobre-tramits-gencat/com-tramitar-en-linia/identificacio-digital/certificacio-digital/"
+          },
+          {
+            "titol": "Sol·licitud de l'ajut.",
+            "url": "https://ovt.gencat.cat/gsitgf/AppJava/traint/renderitzar.do?reqCode=inicial&set-locale=ca_ES&idioma=ca_ES&idServei=AGR220SOLC"
+          }
+        ],
+        "titol_pas": "Sol·licitar l'ajut"
+      }
+    ],
+    "6969": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Rendicio-de-comptes-anuals-de-les-associacions-o-federacions-declarades-dutilitat-publica?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do?set-locale=ca_ES"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "23598": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Control-del-compliment-de-les-bones-practiques-de-la-farmacovigilancia-BPFV?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?reqCode=list&set-locale=ca_ES&portalId=1"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do?set-locale=ca_ES"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "10257": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_descripcio_pas",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Certificacio-de-dades-registrals-duna-associacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Àrea privada .",
+            "url": "https://ovt.gencat.cat/carpetaciutadana360#/acces"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "10260": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Modificacio-dels-estatuts-duna-associacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "l’Àrea privada.",
+            "url": "https://ovt.gencat.cat/carpetaciutadana360#/acces"
+          }
+        ],
+        "titol_pas": "Consultar l’estat del tràmit"
+      }
+    ],
+    "2002": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Constitucio-duna-federacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "l’Àrea privada",
+            "url": "https://ovt.gencat.cat/carpetaciutadana360#/acces"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "21626": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/21626-Organs-de-govern-dun-consell-de-collegi-professional?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "21715": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/2175-delegacio-funcions-apoderaments-collegi-professional?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "21716": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/21716-delegacio-funcions-consells-collegis?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "2652": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Escissio-duna-fundacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "5504": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_descripcio_pas",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Modificacio-dels-estatuts-duna-federacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "l’Àrea privada.",
+            "url": "https://ovt.gencat.cat/carpetaciutadana360#/acces"
+          }
+        ],
+        "titol_pas": "Consultar l’estat del tràmit"
+      }
+    ],
+    "5508": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Modificacio-destatuts-duna-fundacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l’estat del tràmit"
+      }
+    ],
+    "5513": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Organs-de-govern-dun-collegi-professional?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do?set-locale=ca_ES"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "6358": [
+      {
+        "modalitat": 1,
+        "pas": 3,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Actes-amb-contingut-economic-duna-fundacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do?set-locale=ca_ES"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "6361": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Fusio-de-fundacions?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      },
+      {
+        "modalitat": 2,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Fusio-de-fundacions?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "6364": [
+      {
+        "modalitat": 1,
+        "pas": 3,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Declaracions-responsables-duna-fundacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      },
+      {
+        "modalitat": 2,
+        "pas": 3,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Declaracions-responsables-duna-fundacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      },
+      {
+        "modalitat": 3,
+        "pas": 3,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Declaracions-responsables-duna-fundacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "La meva carpeta",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do?set-locale=ca_ES"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "6366": [
+      {
+        "modalitat": 1,
+        "pas": 3,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/establiment-delegacions-fundacions-nacionals?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "6375": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Notes-simples-i-copies-certificades-dun-collegi-professional?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do?set-locale=ca_ES"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "6376": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Llistats-de-collegis-professionals?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do?set-locale=ca_ES"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "6378": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Segregacio-de-collegis-professionals?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do?set-locale=ca_ES"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "6496": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Fotocopies-dels-comptes-anuals-duna-associacio-o-federacio-declarades-dutilitat-publica?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/carpetaciutadana360#/inici"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      },
+      {
+        "modalitat": 2,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Fotocopies-dels-comptes-anuals-duna-associacio-o-federacio-declarades-dutilitat-publica?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/carpetaciutadana360#/inici"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "8351": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/establiment-delegacions-fundacions-estrangeres-a-catalunya?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "23639": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/homologacio-formacio-mediacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat de la sol·licitud"
+      },
+      {
+        "modalitat": 2,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/homologacio-formacio-mediacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat de la sol·licitud"
+      }
+    ],
+    "9869": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Certificat-dempresa-per-la-manipulacio-de-gasos-fluorats?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "9025": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Certificat-de-competencia-professional-doperador-a-industrial-de-calderes?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "20415": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/20415?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do?set-locale=ca_ES"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "21624": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/21624-Certificacio-de-dades-registrals-dun-consell-de-collegi-professional?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "5499": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_descripcio_pas",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Certificacio-de-dades-registrals-duna-federacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "6385": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Dissolucio-de-collegis-professionals?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do?set-locale=ca_ES"
+          }
+        ],
+        "titol_pas": "Consultar l’estat del tràmit"
+      }
+    ],
+    "8400": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Inscripcio-dels-organs-de-govern-duna-federacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "l’Àrea privada.",
+            "url": "https://ovt.gencat.cat/carpetaciutadana360#/acces"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "5501": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Canvi-de-domicili-social-duna-federacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "5510": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Extincio-duna-fundacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l’estat del tràmit"
+      }
+    ],
+    "5502": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Dissolucio-duna-associacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l’estat del tràmit"
+      }
+    ],
+    "10258": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Canvi-de-domicili-social-duna-associacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "20207": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/20207-Trasllat-fundacions?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "22423": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Autoritzacio-de-reduccio-de-la-categoria-dun-magatzem-ITC-MIE-APQ-5-Emmagatzematge-de-gasos-en-recipients-de-pressio-mobils?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "11428": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Presentacio-de-la-declaracio-responsable-per-a-installacions-electriques-de-baixa-tensio-posada-en-servei-modificacions-i-baixa?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      },
+      {
+        "modalitat": 2,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Presentacio-de-la-declaracio-responsable-per-a-installacions-electriques-de-baixa-tensio-posada-en-servei-modificacions-i-baixa?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      },
+      {
+        "modalitat": 3,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Presentacio-de-la-declaracio-responsable-per-a-installacions-electriques-de-baixa-tensio-posada-en-servei-modificacions-i-baixa?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      },
+      {
+        "modalitat": 5,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Presentacio-de-la-declaracio-responsable-per-a-installacions-electriques-de-baixa-tensio-posada-en-servei-modificacions-i-baixa?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=5",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "9047": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Certificat-de-competencia-professional-dinstallador-a-mantenidor-a-dinstallacions-termiques-en-els-edificis-ITE?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      },
+      {
+        "modalitat": 3,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Certificat-de-competencia-professional-dinstallador-a-mantenidor-a-dinstallacions-termiques-en-els-edificis-ITE?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "23645": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/mediacio-civil-ciutada?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "bústia de contacte",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/generic/conqxsGeneric.do?webFormId=391&topicLevel1.id=1235&topicLevel2.id=18088&topicLevel3.id=0&set-locale=ca_ES"
+          }
+        ],
+        "titol_pas": "Consultar l'estat de la sol·licitud"
+      }
+    ],
+    "5511": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Certificacio-de-dades-registrals-dun-collegi-professional?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "22382": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Acreditacio-de-centres-datencio-hospitalaria-aguda-a-Catalunya?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Àrea privada'",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do?set-locale=ca_ES"
+          },
+          {
+            "titol": "Estat de les meves gestions'",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?reqCode=list&set-locale=ca_ES&portalId=1"
+          },
+          {
+            "titol": "Des d'aquí",
+            "url": "https://www1.caixabank.es/apl/pagos/index_cat.html?CODCPR=9050794"
+          },
+          {
+            "titol": "Consulta tota la informació sobre com pagar un tràmit",
+            "url": "https://web.gencat.cat/ca/tramits/suport-tramitacio/durant-la-tramitacio/pagament-tramits/"
+          }
+        ],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "24698": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Ambit-4-del-Programa-de-suport-per-a-lobertura-reforma-i-millora-destabliments-incloses-les-parades-dels-mercats-municipals.?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "La meva carpeta",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do?set-locale=ca_ES"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "23386": [
+      {
+        "modalitat": 2,
+        "pas": 1,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/23386-sancio-circulacio-motoritzada-medi-natural?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [
+          {
+            "titol": "petició genèrica",
+            "url": "https://web.gencat.cat/web/shared/OVT/Departaments/PRE/DGSEC/_Formularis_pdf/peticio_generica_CAT.pdf"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/carpetaciutadana360#/acces"
+          },
+          {
+            "titol": "certificat digital",
+            "url": "http://web.gencat.cat/ca/tramits/com-tramitar-en-linia/identificacio-digital/certificacio-digital/"
+          },
+          {
+            "titol": "CATMòbil",
+            "url": "http://web.gencat.cat/ca/tramits/com-tramitar-en-linia/identificacio-digital/id-cat-mobil/"
+          }
+        ],
+        "titol_pas": "Presentar al·legacions"
+      },
+      {
+        "modalitat": 3,
+        "pas": 1,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/23386-sancio-circulacio-motoritzada-medi-natural?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [
+          {
+            "titol": "petició genèrica",
+            "url": "https://web.gencat.cat/web/shared/OVT/Departaments/PRE/DGSEC/_Formularis_pdf/peticio_generica_CAT.pdf"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/carpetaciutadana360#/acces"
+          }
+        ],
+        "titol_pas": "Presentar recurs"
+      }
+    ],
+    "8947": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Autoritzacio-sanitaria-dempreses-fabricants-de-productes-sanitaris-ortoprotetics-a-mida?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "Àrea privada'",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do?set-locale=ca_ES"
+          },
+          {
+            "titol": "Estat de les meves gestions'",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?reqCode=list&set-locale=ca_ES&portalId=1"
+          },
+          {
+            "titol": "Des d'aquí",
+            "url": "https://www1.caixabank.es/apl/pagos/index_cat.html?CODCPR=9050794"
+          },
+          {
+            "titol": "Consulta tota la informació sobre com pagar un tràmit",
+            "url": "https://web.gencat.cat/ca/tramits/suport-tramitacio/durant-la-tramitacio/pagament-tramits/"
+          }
+        ],
+        "titol_pas": "Fer el pagament"
+      },
+      {
+        "modalitat": 2,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Autoritzacio-sanitaria-dempreses-fabricants-de-productes-sanitaris-ortoprotetics-a-mida?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [
+          {
+            "titol": "Àrea privada'",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do?set-locale=ca_ES"
+          },
+          {
+            "titol": "Estat de les meves gestions'",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?reqCode=list&set-locale=ca_ES&portalId=1"
+          },
+          {
+            "titol": "Des d'aquí",
+            "url": "https://www1.caixabank.es/apl/pagos/index_cat.html?CODCPR=9050794"
+          },
+          {
+            "titol": "Consulta tota la informació sobre com pagar un tràmit",
+            "url": "https://web.gencat.cat/ca/tramits/suport-tramitacio/durant-la-tramitacio/pagament-tramits/"
+          }
+        ],
+        "titol_pas": "Fer el pagament"
+      },
+      {
+        "modalitat": 3,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Autoritzacio-sanitaria-dempreses-fabricants-de-productes-sanitaris-ortoprotetics-a-mida?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [
+          {
+            "titol": "Àrea privada'",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do?set-locale=ca_ES"
+          },
+          {
+            "titol": "Estat de les meves gestions'",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?reqCode=list&set-locale=ca_ES&portalId=1"
+          },
+          {
+            "titol": "Des d'aquí",
+            "url": "https://www1.caixabank.es/apl/pagos/index_cat.html?CODCPR=9050794"
+          },
+          {
+            "titol": "Consulta tota la informació sobre com pagar un tràmit",
+            "url": "https://web.gencat.cat/ca/tramits/suport-tramitacio/durant-la-tramitacio/pagament-tramits/"
+          }
+        ],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "22533": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/placa-residencia-campus-educatiu-tarragona?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "11244": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Sollicitud-dautoritzacio-dexempcio-de-norma-a-les-installacions?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      },
+      {
+        "modalitat": 2,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Sollicitud-dautoritzacio-dexempcio-de-norma-a-les-installacions?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "9051": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Activitat-Minera-Pous?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "22193": [
+      {
+        "modalitat": 3,
+        "pas": 1,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Control-dels-fabricants-de-principis-actius-farmaceutics-PAF.?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?reqCode=list&set-locale=ca_ES&portalId=1"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do?set-locale=ca_ES"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "20179": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "cal_municipi",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/20179-Comunicacio-previa-de-modificacio-no-substancial-duna-activitat-amb-o-sense-efectes-sobre-les-persones-o-el-medi-ambient?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "instruccio": "Introdueix el teu municipi per obtenir els passos/tràmits a seguir. Si l'ajuntament és FUE podreu iniciar el tràmit. En cas contrari, us adreçarem al web de l'ajuntament."
+      }
+    ],
+    "9093": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Aprovacio-de-projectes-dus-dexplosius-per-a-la-realitzacio-de-voladures-especials?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [],
+        "titol_pas": "Fer el pagament"
+      }
+    ],
+    "23325": [
+      {
+        "modalitat": 1,
+        "pas": 3,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/23325-Subvencions-per-a-la-correccio-de-les-linies-dalta-tensio-que-suposen-perill-per-a-lavifauna-ca?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [],
+        "titol_pas": "Rebre la resposta de l'Administració"
+      }
+    ],
+    "23592": [
+      {
+        "modalitat": 2,
+        "pas": 3,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/23592-inscripcio-al-registre-de-finques-amb-iniciatives-de-conservacio-del-patrimoni-natural-i-la-biodiversitat?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [],
+        "titol_pas": "Rebre resposta de l'Administració"
+      }
+    ],
+    "8561": [
+      {
+        "modalitat": 2,
+        "pas": 3,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/8561_Titol-de-patro-ona-de-iot?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [],
+        "titol_pas": "Rebre la resposta de l'Administració"
+      },
+      {
+        "modalitat": 3,
+        "pas": 3,
+        "estat": "sense_enllac_publicat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/8561_Titol-de-patro-ona-de-iot?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [],
+        "titol_pas": "Rebre la resposta de l'Administració"
+      }
+    ],
+    "8576": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Cursos-de-catala-per-a-adults-del-Consorci-per-a-la-Normalitzacio-Lingueistica-CPNL?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "plataforma d’inscripció als cursos de català",
+            "url": "https://inscripcions.cpnl.cat/"
+          }
+        ],
+        "titol_pas": "Determinar el nivell d'accés"
+      }
+    ],
+    "20189": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Inscripcio-dels-organs-de-govern-duna-associacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "l’Àrea privada",
+            "url": "https://ovt.gencat.cat/carpetaciutadana360#/acces"
+          }
+        ],
+        "titol_pas": "Consultar l’estat del tràmit"
+      }
+    ],
+    "23751": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/promocio-retributiva-docent-ceb?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/carpetaciutadana360#/acces"
+          }
+        ],
+        "titol_pas": "Rebre resposta de l'Administració"
+      }
+    ],
+    "6395": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Notes-simples-i-copies-certificades-de-les-academies?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do?set-locale=ca_ES"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "6394": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Certificacio-de-dades-registrals-de-les-academies?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do?set-locale=ca_ES"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "6396": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Llistats-de-les-academies?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do?set-locale=ca_ES"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "10179": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Inscripcio-de-la-delegacio-duna-associacio-o-federacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "l’Àrea privada.",
+            "url": "https://ovt.gencat.cat/carpetaciutadana360#/acces"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "23090": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/23090-Sollicitud-de-participacio-a-la-convocatoria-de-xarxes-dunitats-dexpertesa-clinica-en-malalties-minoritaries-respiratories?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Formulari de sol·licitud",
+            "url": "https://catsalut.gencat.cat/web/.content/minisite/catsalut/proveidors_professionals/unitats-expertesa-clinica/convocatories/MM-convocatoria-01-2022-respiratories.pdf"
+          }
+        ],
+        "titol_pas": "Sol·licitar"
+      }
+    ],
+    "23091": [
+      {
+        "modalitat": 1,
+        "pas": 1,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/23091-Sollicitud-de-participacio-a-la-convocatoria-de-xarxes-dunitats-dexpertesa-clinica-en-malalties-cognitivoconductuals-de-base-genetica-en-ledat-adulta?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Formulari de sol·licitud",
+            "url": "https://catsalut.gencat.cat/web/.content/minisite/catsalut/proveidors_professionals/unitats-expertesa-clinica/convocatories/MM-convocatoria-02-2022-MCC-adult.pdf"
+          }
+        ]
+      }
+    ],
+    "2656": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Presentacio-dels-comptes-anuals-duna-fundacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "6390": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Inscripcio-de-la-composicio-de-les-juntes-de-govern-duna-academia?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do?set-locale=ca_ES"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "6391": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Adequacio-a-la-legalitat-dels-estatuts-de-les-academies?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/inicial.do?set-locale=ca_ES"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "23384": [
+      {
+        "modalitat": 2,
+        "pas": 1,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/23384-tramits-incompliment-comunicacio-installacio-equips-gasos-fluorats?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [
+          {
+            "titol": "petició genèrica",
+            "url": "https://web.gencat.cat/web/shared/OVT/Departaments/PRE/DGSEC/_Formularis_pdf/peticio_generica_CAT.pdf"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/carpetaciutadana360#/acces"
+          },
+          {
+            "titol": "certificat digital",
+            "url": "http://web.gencat.cat/ca/tramits/com-tramitar-en-linia/identificacio-digital/certificacio-digital/"
+          },
+          {
+            "titol": "idCAT Mòbil",
+            "url": "http://web.gencat.cat/ca/tramits/com-tramitar-en-linia/identificacio-digital/id-cat-mobil/"
+          }
+        ],
+        "titol_pas": "Presentar al·legacions"
+      },
+      {
+        "modalitat": 3,
+        "pas": 1,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/23384-tramits-incompliment-comunicacio-installacio-equips-gasos-fluorats?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [
+          {
+            "titol": "petició genèrica",
+            "url": "https://web.gencat.cat/web/shared/OVT/Departaments/PRE/DGSEC/_Formularis_pdf/peticio_generica_CAT.pdf"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/carpetaciutadana360#/acces"
+          }
+        ],
+        "titol_pas": "Presentar recurs"
+      }
+    ],
+    "1345": [
+      {
+        "modalitat": 2,
+        "pas": 2,
+        "estat": "pas_no_identificat",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Prova-dacces-a-la-universitat-per-a-alumnat-de-batxillerat-de-cicle-formatiu-de-grau-superior-CFGS-i-amb-titols-equivalents-de-sistemes-educatius-estrangers?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": []
+      }
+    ],
+    "22698": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/22698_P2_ajuts_renovables_ICAEN?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "La meva carpeta",
+            "url": "http://web.gencat.cat/ca/tramits/sobre-tramits-gencat/com-tramitar-en-linia/acces-meva-carpeta/"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "22700": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/22700_P3_ajuts_renovables_ICAEN?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "La meva carpeta",
+            "url": "http://web.gencat.cat/ca/tramits/sobre-tramits-gencat/com-tramitar-en-linia/acces-meva-carpeta/"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "22701": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/22701_P1_ajuts_renovables_ICAEN?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "La meva carpeta",
+            "url": "http://web.gencat.cat/ca/tramits/sobre-tramits-gencat/com-tramitar-en-linia/acces-meva-carpeta/"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "6354": [
+      {
+        "modalitat": 1,
+        "pas": 3,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Obtencio-de-dades-registrals-duna-fundacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      },
+      {
+        "modalitat": 2,
+        "pas": 3,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Obtencio-de-dades-registrals-duna-fundacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=2",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      },
+      {
+        "modalitat": 3,
+        "pas": 3,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Obtencio-de-dades-registrals-duna-fundacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      },
+      {
+        "modalitat": 4,
+        "pas": 3,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Obtencio-de-dades-registrals-duna-fundacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=4",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "6362": [
+      {
+        "modalitat": 1,
+        "pas": 3,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Fons-especials-duna-fundacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      },
+      {
+        "modalitat": 3,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Fons-especials-duna-fundacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=3",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "6363": [
+      {
+        "modalitat": 1,
+        "pas": 3,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Inscripcio-de-la-delegacio-de-facultats-duna-fundacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ],
+    "6353": [
+      {
+        "modalitat": 1,
+        "pas": 3,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Modificacio-del-patronat-duna-fundacio?category=ee0cc0f1-a875-11e3-8023-000c29052e2c",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/startauth.do?set-locale=ca_ES&portalId=1"
+          }
+        ],
+        "titol_pas": "Consultar l’estat del tràmit"
+      }
+    ],
+    "6329": [
+      {
+        "modalitat": 1,
+        "pas": 2,
+        "estat": "enllacos_publicats",
+        "font": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Llistats-dassociacions-o-federacions?category=ee0cc0f1-a875-11e3-8023-000c29052e2c&moda=1",
+        "enllacos": [
+          {
+            "titol": "Estat de les meves gestions",
+            "url": "https://ovt.gencat.cat/gsitfc/AppJava/tramit/quepro.do?set-locale=ca_ES&page=%2Fquepro.do%3FreqCode%3Dlist&prefix=%2Ftramit&reqCodeChangeLanguage=list&reqCodeChangeLanguage=list"
+          },
+          {
+            "titol": "Àrea privada",
+            "url": "https://ovt.gencat.cat/carpetaciutadana360#/inici"
+          }
+        ],
+        "titol_pas": "Consultar l'estat del tràmit"
+      }
+    ]
+  }
+}

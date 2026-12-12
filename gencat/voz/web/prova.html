@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prova 012</title>
+<style>
+  :root {
+    --bg: #f6f5f2; --panel: #ffffff; --ink: #1d1d1b; --muted: #6b6a66; --line: #e3e1dc;
+    --accent: #b3261e; --accent-ink: #ffffff; --ok: #1f7a4d; --tool: #3b5bab; --warn: #9a6200;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #161615; --panel: #201f1e; --ink: #ecebe8; --muted: #a09e99; --line: #34332f;
+            --accent: #e5544b; --accent-ink: #160b0a; --ok: #4cc38a; --tool: #8ea7ff; --warn: #e0a84a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { padding: 14px 16px; border-bottom: 1px solid var(--line); display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+  header h1 { font-size: 17px; margin: 0; }
+  header span { color: var(--muted); font-size: 13px; }
+  main { display: grid; grid-template-columns: 300px 1fr; gap: 16px; padding: 16px; max-width: 1100px; margin: 0 auto; }
+  @media (max-width: 760px) { main { grid-template-columns: 1fr; } }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px; }
+  .tabs { display: flex; gap: 6px; margin-bottom: 12px; }
+  .tabs button { flex: 1; padding: 8px; border: 1px solid var(--line); background: transparent; color: var(--ink); border-radius: 8px; cursor: pointer; }
+  .tabs button[aria-selected="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .call { width: 100%; padding: 12px; font-size: 16px; border: 0; border-radius: 8px; background: var(--ok); color: #fff; cursor: pointer; }
+  .call.on { background: var(--accent); color: var(--accent-ink); }
+  .status { color: var(--muted); font-size: 13px; margin: 10px 0; min-height: 1.4em; }
+  .keypad { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 8px; }
+  .keypad button { padding: 12px 0; font-size: 18px; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: var(--ink); cursor: pointer; }
+  .keypad button:disabled { opacity: .4; cursor: default; }
+  .meter { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; margin-top: 10px; }
+  .meter i { display: block; height: 100%; width: 0; background: var(--ok); transition: width .08s; }
+  .hint { color: var(--muted); font-size: 12px; margin-top: 10px; }
+  textarea { width: 100%; min-height: 70px; padding: 8px; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: var(--ink); font: inherit; resize: vertical; }
+  .send { margin-top: 8px; width: 100%; padding: 10px; border: 0; border-radius: 8px; background: var(--ink); color: var(--bg); cursor: pointer; }
+  #log { display: flex; flex-direction: column; gap: 8px; max-height: calc(100vh - 140px); overflow-y: auto; }
+  .msg { padding: 8px 10px; border-radius: 8px; max-width: 85%; white-space: pre-wrap; }
+  .ciutada { align-self: flex-end; background: var(--ink); color: var(--bg); }
+  .agent { align-self: flex-start; border: 1px solid var(--line); }
+  .meta { align-self: flex-start; font-size: 12px; color: var(--muted); font-family: ui-monospace, monospace; }
+  .meta.tool { color: var(--tool); }
+  .meta.err { color: var(--accent); }
+  .meta.keys { color: var(--warn); }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Prova de l'assistent 012</h1>
+  <span id="model">Salamandra 7B + LoRA v2 · verificador · telefon_mcp</span>
+</header>
+<main>
+  <section class="panel">
+    <div class="tabs" role="tablist">
+      <button role="tab" id="tab-tel" aria-selected="true">Telèfon</button>
+      <button role="tab" id="tab-text" aria-selected="false">Text</button>
+    </div>
+    <div id="pane-tel">
+      <button class="call" id="call">Truca</button>
+      <div class="status" id="status">Amb auriculars, millor: el micròfon no ha de sentir l'altaveu.</div>
+      <div class="meter"><i id="level"></i></div>
+      <div class="keypad" id="keypad"></div>
+      <div class="hint">El mateix canal que un telèfon: μ-law a 8 kHz. Quan l'assistent demani el DNI, el codi postal o l'IBAN, tecleja'l i acaba amb #.</div>
+    </div>
+    <div id="pane-text" hidden>
+      <textarea id="text" placeholder="Escriu com si truquessis… (Intro per enviar)"></textarea>
+      <button class="send" id="send">Envia</button>
+      <button class="send" id="new" style="background:transparent;color:var(--ink);border:1px solid var(--line)">Conversa nova</button>
+      <div class="hint">El mateix agent i les mateixes eines, sense veu ni teclat.</div>
+    </div>
+  </section>
+  <section class="panel"><div id="log"></div></section>
+</main>
+<script type="module">
+import { PhoneLine } from "./web/linia.js";
+const $ = (id) => document.getElementById(id);
+const log = $("log");
+function add(cls, text) {
+  const d = document.createElement("div");
+  d.className = cls; d.textContent = text;
+  log.appendChild(d); log.scrollTop = log.scrollHeight;
+}
+function show(ev) {
+  if (ev.ciutada) add("msg ciutada", ev.ciutada);
+  else if (ev.agent) add("msg agent", ev.agent);
+  else if (ev.teclat !== undefined) add("meta keys", `teclat: ${ev.teclat}${ev.ok ? "" : " (no vàlid)"}`);
+  else if (ev.fi) add("meta", `fi de la trucada: ${ev.fi}`);
+  else if (ev.error) add("meta err", ev.error);
+  else if (ev.torn) {
+    for (const c of ev.torn.tool_calls || [])
+      add("meta tool", `${c.ok ? "✓" : "✗"} ${c.name}(${JSON.stringify(c.args || {})})${c.error_code ? " → " + c.error_code : ""}`);
+    if (ev.torn.first_sentence_ms != null) add("meta", `primera frase: ${ev.torn.first_sentence_ms} ms · total ${ev.torn.total_ms} ms`);
+  }
+}
+
+// ---------------------------------------------------------------- tabs
+for (const [tab, pane] of [["tab-tel", "pane-tel"], ["tab-text", "pane-text"]]) {
+  $(tab).onclick = () => {
+    for (const t of ["tab-tel", "tab-text"]) $(t).setAttribute("aria-selected", t === tab);
+    $("pane-tel").hidden = pane !== "pane-tel"; $("pane-text").hidden = pane !== "pane-text";
+  };
+}
+
+// ---------------------------------------------------------------- phone (the engine is web/linia.js)
+let call = null;
+const keys = ["1","2","3","4","5","6","7","8","9","*","0","#"];
+for (const k of keys) {
+  const b = document.createElement("button");
+  b.textContent = k; b.disabled = true;
+  b.onclick = () => call && call.digit(k);
+  $("keypad").appendChild(b);
+}
+const setKeys = (on) => { for (const b of $("keypad").children) b.disabled = !on; };
+const STATUS = { "capture": "Preparant l’àudio…", "mic": "Demanant el micròfon…", "mic-slow": "Accepta el permís del micròfon (a la barra d'adreces del navegador).",
+                 "connecting": "Micròfon a punt. Connectant…" };
+
+async function startCall() {
+  log.innerHTML = "";
+  // the audio context is created inside the click (Safari only plays audio from a context started by a gesture)
+  const ctx = new AudioContext();
+  ctx.resume();
+  call = new PhoneLine({
+    events: true,
+    onStatus: (s) => { $("status").textContent = STATUS[s]; },
+    onEvent: show,
+    onLevel: (peak) => { $("level").style.width = Math.min(100, peak * 140) + "%"; },
+    onOpen: () => {
+      $("status").textContent = "En línia. Parla quan acabi el salut.";
+      $("call").textContent = "Penja"; $("call").classList.add("on"); setKeys(true);
+    },
+    onClose: (info) => {
+      setTimeout(() => ctx.close(), 4000);  // the last audio still plays
+      call = null;
+      $("call").textContent = "Truca"; $("call").classList.remove("on"); setKeys(false);
+      $("level").style.width = "0";
+      $("status").textContent = info.why === "hangup" ? "Has penjat."
+        : info.why === "timeout" ? "No s'obre la connexió de veu. Prova amb Chrome, o recarrega la pàgina."
+        : info.why === "error" ? "No s'ha pogut connectar amb el servidor de veu."
+        : info.why === "mic" ? info.message
+        : !info.failed ? "L'assistent ha penjat." : `La connexió s'ha tancat (${info.code}).`;
+    },
+  });
+  await call.start(ctx);
+  call.connect();
+}
+
+$("call").onclick = () => {
+  if (call) call.close({ why: "hangup" });
+  else startCall().catch((e) => {
+    const message = "Error: " + e.message + (location.protocol !== "https:" ? " (el micròfon necessita HTTPS)" : "");
+    if (call) call.close({ why: "mic", message }); else $("status").textContent = message;
+  });
+};
+
+// ---------------------------------------------------------------- text chat
+let chatSid = crypto.randomUUID().slice(0, 12), fresh = true;
+async function send() {
+  const text = $("text").value.trim();
+  if (!text && !fresh) return;
+  if (fresh) { log.innerHTML = ""; }
+  if (text) add("msg ciutada", text);
+  $("text").value = ""; $("send").disabled = true;
+  try {
+    const res = await fetch("prova/chat", { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ sid: chatSid, text, reset: fresh && !text }) });
+    fresh = false;
+    const reader = res.body.getReader(), dec = new TextDecoder();
+    let buf = "";
+    for (;;) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      buf += dec.decode(value, { stream: true });
+      let i;
+      while ((i = buf.indexOf("\n\n")) >= 0) {
+        const chunk = buf.slice(0, i); buf = buf.slice(i + 2);
+        if (chunk.startsWith("data: ")) show(JSON.parse(chunk.slice(6)));
+      }
+    }
+  } catch (e) { add("meta err", "Error: " + e.message); }
+  $("send").disabled = false; $("text").focus();
+}
+$("send").onclick = send;
+$("text").onkeydown = (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(); } };
+$("new").onclick = () => { chatSid = crypto.randomUUID().slice(0, 12); fresh = true; log.innerHTML = ""; send(); };
+$("tab-text").addEventListener("click", () => { if (fresh) send(); });
+</script>
+</body>
+</html>
